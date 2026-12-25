@@ -225,6 +225,44 @@
         "https://pier2.khcc.gov.tw/transport/"
       ],
       "checked": "2026-12-25"
+    },
+    {
+      "id": "place-chimei",
+      "name": "奇美博物館",
+      "category": "rainy",
+      "interests": [
+        "exhibit",
+        "park"
+      ],
+      "city": "臺南市",
+      "district": "仁德區",
+      "road": "文華路二段66號",
+      "lat": 22.9344589,
+      "lon": 120.226462,
+      "hours": {
+        "mon": "09:30-17:30",
+        "tue": "09:30-17:30",
+        "wed": "closed",
+        "thu": "09:30-17:30",
+        "fri": "09:30-17:30",
+        "sat": "09:30-17:30",
+        "sun": "09:30-17:30"
+      },
+      "hoursNote": "16:30停售；戶外園區到18:30",
+      "mrt": "台鐵保安站",
+      "parking": "館區有多處停車場",
+      "price": "常設展200元",
+      "tags": [
+        "雨天可去",
+        "推車友善"
+      ],
+      "intro": "像歐洲宮殿的博物館，裡面有名畫、樂器和動物標本，戶外園區免費參觀。",
+      "tripLine": "到了宮殿門口，爸爸堅持大家要叫他國王。",
+      "sources": [
+        "https://www.chimeimuseum.org/visit",
+        "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
+      ],
+      "checked": "2026-12-25"
     }
   ],
   "removed": []
