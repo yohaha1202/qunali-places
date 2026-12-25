@@ -2096,6 +2096,109 @@
     "https://mobile.nstm.gov.tw/Tour?id=2F-1&page=1"
    ],
    "checked": "2026-12-25"
+  },
+  {
+   "id": "place-yehliu",
+   "name": "野柳地質公園",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "新北市",
+   "district": "萬里區",
+   "road": "野柳里港東路167-1號",
+   "lat": 25.2113474,
+   "lon": 121.6963751,
+   "hours": {
+    "mon": "08:00-17:00",
+    "tue": "08:00-17:00",
+    "wed": "08:00-17:00",
+    "thu": "08:00-17:00",
+    "fri": "08:00-17:00",
+    "sat": "08:00-17:00",
+    "sun": "08:00-17:00"
+   },
+   "hoursNote": "夏季開到18:00",
+   "price": "全票120元",
+   "tags": [
+    "推車友善"
+   ],
+   "intro": "海浪和風刻出來的石頭公園，女王頭、仙女鞋都在這裡，邊走邊猜像什麼。",
+   "tripLine": "女王頭的脖子好細，爸爸找了好久，找不到自己的脖子。",
+   "sources": [
+    "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice",
+    "https://www.ylgeopark.org.tw/ServeAndShopView/Accessibility"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-alishan",
+   "name": "阿里山森林遊樂區",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "嘉義縣",
+   "district": "阿里山鄉",
+   "road": "中正村",
+   "lat": 23.511294,
+   "lon": 120.80367,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "旅客中心08:00-17:00",
+   "mrt": "阿里山車站",
+   "price": "國人200元；搭客運來150元",
+   "tags": [],
+   "intro": "坐小火車看日出、走進巨木森林，雲海常常就在腳下，記得多帶一件外套。",
+   "tripLine": "天還沒亮就起床，太陽出來的時候，爸爸又睡著了。",
+   "sources": [
+    "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001",
+    "https://www.taiwan.net.tw/m1.aspx?id=10949&sNo=0001116"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-nmmba",
+   "name": "海洋生物博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "nature"
+   ],
+   "city": "屏東縣",
+   "district": "車城鄉",
+   "road": "後灣路2號",
+   "lat": 22.0457531,
+   "lon": 120.6993341,
+   "hours": {
+    "mon": "09:00-17:00",
+    "tue": "closed",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:00停售；暑假天天到18:00",
+   "parking": "小客車50元",
+   "price": "全票450元",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "從海底隧道抬頭看，魚從頭上游過去，還有企鵝可以看，館外就是墾丁的海。",
+   "tripLine": "企鵝排隊走路，妹妹很自然地排到最後面。",
+   "sources": [
+    "https://www.nmmba.gov.tw/cp.aspx?n=A6476B49BA86BBD5&s=B3CCAAE6060F5DB7",
+    "https://www.taiwan.net.tw/m1.aspx?id=2242&sNo=0001122"
+   ],
+   "checked": "2026-12-25"
   }
  ],
  "removed": []
