@@ -1,269 +1,1931 @@
 {
-  "places": [
-    {
-      "id": "place-nmmst",
-      "name": "海洋科技博物館",
-      "category": "rainy",
-      "interests": [
-        "exhibit",
-        "handsOn"
-      ],
-      "city": "基隆市",
-      "district": "中正區",
-      "road": "北寧路367號",
-      "lat": 25.1425177,
-      "lon": 121.8002307,
-      "hours": {
-        "mon": "closed",
-        "tue": "09:00-17:00",
-        "wed": "09:00-17:00",
-        "thu": "09:00-17:00",
-        "fri": "09:00-17:00",
-        "sat": "09:00-17:00",
-        "sun": "09:00-17:00"
-      },
-      "hoursNote": "16:00停售；暑假天天開",
-      "mrt": "台鐵海科館站",
-      "tags": [
-        "雨天可去"
-      ],
-      "intro": "八斗子海邊的海洋博物館，從深海生物看到大船，雨天也能玩一整天。",
-      "tripLine": "爸爸當上船長，全家馬上暈船，船還沒開。",
-      "sources": [
-        "https://www.nmmst.gov.tw/"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-daxi",
-      "name": "大溪老街",
-      "category": "photo",
-      "interests": [
-        "oldStreet"
-      ],
-      "city": "桃園市",
-      "district": "大溪區",
-      "road": "和平路",
-      "lat": 24.8839914,
-      "lon": 121.2893258,
-      "hoursNote": "各店家時間不一",
-      "tags": [
-        "免費"
-      ],
-      "intro": "和平路上整排雕花立面的老街屋，抬頭看比低頭吃還忙，豆干是必買伴手禮。",
-      "tripLine": "一人說好只試吃一塊，最後扛了一整箱豆干回家。",
-      "sources": [
-        "https://www.taiwan.net.tw/m1.aspx?sNo=0001107&id=2488"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-hsinchu-zoo",
-      "name": "新竹市立動物園",
-      "category": "family",
-      "interests": [
-        "nature",
-        "park"
-      ],
-      "city": "新竹市",
-      "district": "東區",
-      "road": "食品路66號",
-      "lat": 24.8006876,
-      "lon": 120.9794837,
-      "hours": {
-        "mon": "closed",
-        "tue": "09:00-17:00",
-        "wed": "09:00-17:00",
-        "thu": "09:00-17:00",
-        "fri": "09:00-17:00",
-        "sat": "09:00-17:00",
-        "sun": "09:00-17:00"
-      },
-      "hoursNote": "16:20停售；連假週一開園",
-      "price": "全票50元",
-      "tags": [
-        "推車友善"
-      ],
-      "intro": "大樹很多、走一圈剛剛好的動物園，小小孩也逛得完，園內可以借嬰兒推車。",
-      "tripLine": "爸爸在門口學大象，後面排隊的人都以為是表演。",
-      "sources": [
-        "https://zoo.hccg.gov.tw/newzoo/app/artwebsite?module=artwebsite&id=40&serno=null"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-lanyang",
-      "name": "蘭陽博物館",
-      "category": "rainy",
-      "interests": [
-        "exhibit"
-      ],
-      "city": "宜蘭縣",
-      "district": "頭城鎮",
-      "road": "青雲路三段750號",
-      "lat": 24.868806,
-      "lon": 121.8326766,
-      "hours": {
-        "mon": "09:00-17:00",
-        "tue": "09:00-17:00",
-        "wed": "closed",
-        "thu": "09:00-17:00",
-        "fri": "09:00-17:00",
-        "sat": "09:00-17:00",
-        "sun": "09:00-17:00"
-      },
-      "hoursNote": "16:30停售；逢國定假日照開",
-      "mrt": "台鐵頭城站",
-      "walkFromMRT": 20,
-      "parking": "館外收費停車場",
-      "price": "常設展100元",
-      "tags": [
-        "雨天可去"
-      ],
-      "intro": "像一塊大石頭從水邊斜斜長出來的博物館，裡面從山上一路逛到海邊，把宜蘭走一遍。",
-      "tripLine": "房子是斜的，全家也跟著斜了一個下午。",
-      "sources": [
-        "https://www.lym.gov.tw/ch/audience-service/visit/",
-        "https://www.lym.gov.tw/ch/audience-service/traffic/"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-nmns",
-      "name": "自然科學博物館",
-      "category": "rainy",
-      "interests": [
-        "exhibit",
-        "handsOn"
-      ],
-      "city": "臺中市",
-      "district": "北區",
-      "road": "館前路1號",
-      "lat": 24.1573158,
-      "lon": 120.6667607,
-      "hours": {
-        "mon": "closed",
-        "tue": "09:00-17:00",
-        "wed": "09:00-17:00",
-        "thu": "09:00-17:00",
-        "fri": "09:00-17:00",
-        "sat": "09:00-17:00",
-        "sun": "09:00-17:00"
-      },
-      "hoursNote": "16:30停售；逢假日週一照開",
-      "parking": "三處停車場，持票有優惠",
-      "tags": [
-        "雨天可去",
-        "推車友善"
-      ],
-      "intro": "會動的恐龍、太空和人體一次看個夠的科學博物館，旁邊還有熱帶雨林溫室植物園。",
-      "tripLine": "恐龍叫了一聲，全家抱在一起，只有妹妹問牠叫什麼名字。",
-      "sources": [
-        "https://www.nmns.edu.tw/ch/visit/hours/",
-        "https://www.nmns.edu.tw/ch/visit/traffic/"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-gaomei",
-      "name": "高美濕地",
-      "category": "photo",
-      "interests": [
-        "nature"
-      ],
-      "city": "臺中市",
-      "district": "清水區",
-      "road": "美堤街",
-      "lat": 24.3118699,
-      "lon": 120.551175,
-      "hoursNote": "木棧道看潮汐開放，日落前到",
-      "parking": "美堤街沿路有停車場",
-      "tags": [
-        "免費"
-      ],
-      "intro": "走上木棧道，腳下是螃蟹，前面是風車和夕陽，水面會把天空整個倒過來。",
-      "tripLine": "螃蟹橫著走，爸爸也橫著走，最後大家都橫著走。",
-      "sources": [
-        "https://www.taiwan.net.tw/m1.aspx?sNo=0001112&id=R117",
-        "https://gaomei.com.tw/gaomei-wetland/opening-hours/",
-        "https://gaomei.com.tw/faq/traffic-parking/"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-pier2",
-      "name": "駁二藝術特區",
-      "category": "photo",
-      "interests": [
-        "exhibit",
-        "shopping"
-      ],
-      "city": "高雄市",
-      "district": "鹽埕區",
-      "road": "大勇路1號",
-      "lat": 22.619526,
-      "lon": 120.2816179,
-      "hours": {
-        "mon": "10:00-18:00",
-        "tue": "10:00-18:00",
-        "wed": "10:00-18:00",
-        "thu": "10:00-18:00",
-        "fri": "10:00-20:00",
-        "sat": "10:00-20:00",
-        "sun": "10:00-20:00"
-      },
-      "hoursNote": "國定假日開到20:00；除夕休",
-      "mrt": "鹽埕埔站 1 號出口",
-      "walkFromMRT": 5,
-      "tags": [
-        "免費"
-      ],
-      "intro": "港邊的舊倉庫變成藝術園區，到處都是大型裝置，走到哪裡拍到哪裡。",
-      "tripLine": "哥哥說他是藝術品，站了五分鐘，真的有人來拍。",
-      "sources": [
-        "https://pier2.khcc.gov.tw/",
-        "https://pier2.khcc.gov.tw/transport/"
-      ],
-      "checked": "2026-12-25"
-    },
-    {
-      "id": "place-chimei",
-      "name": "奇美博物館",
-      "category": "rainy",
-      "interests": [
-        "exhibit",
-        "park"
-      ],
-      "city": "臺南市",
-      "district": "仁德區",
-      "road": "文華路二段66號",
-      "lat": 22.9344589,
-      "lon": 120.226462,
-      "hours": {
-        "mon": "09:30-17:30",
-        "tue": "09:30-17:30",
-        "wed": "closed",
-        "thu": "09:30-17:30",
-        "fri": "09:30-17:30",
-        "sat": "09:30-17:30",
-        "sun": "09:30-17:30"
-      },
-      "hoursNote": "16:30停售；戶外園區到18:30",
-      "mrt": "台鐵保安站",
-      "parking": "館區有多處停車場",
-      "price": "常設展200元",
-      "tags": [
-        "雨天可去",
-        "推車友善"
-      ],
-      "intro": "像歐洲宮殿的博物館，裡面有名畫、樂器和動物標本，戶外園區免費參觀。",
-      "tripLine": "到了宮殿門口，爸爸堅持大家要叫他國王。",
-      "sources": [
-        "https://www.chimeimuseum.org/visit",
-        "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
-      ],
-      "checked": "2026-12-25"
-    }
-  ],
-  "removed": []
+ "places": [
+  {
+   "id": "Attraction_379000000A_000351",
+   "name": "兒童新樂園",
+   "category": "family",
+   "interests": [
+    "park",
+    "handsOn"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "承德路五段55號",
+   "lat": 25.097239,
+   "lon": 121.514947,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-18:00",
+    "sun": "09:00-18:00"
+   },
+   "hoursNote": "寒暑假連假延長至20:00",
+   "parking": "汽車442格，平日30元/時",
+   "price": "入園30元，一日券200元",
+   "tags": [
+    "推車友善"
+   ],
+   "intro": "有十多項大型遊樂設施的親子樂園，入園與設施分開收費，也可買一日券。",
+   "sources": [
+    "https://www.tcap.taipei/",
+    "https://www.tcap.taipei/cp.aspx?n=EE083F2DED91AB99",
+    "https://www.tcap.taipei/cp.aspx?n=1E39E09B4D64425C",
+    "https://www.tcap.taipei/cp.aspx?n=D3D2F0E62AC1A565"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "坐了三次一樣的，因為第一次閉著眼睛。"
+  },
+  {
+   "id": "Attraction_379000000A_000021",
+   "name": "臺灣科學教育館",
+   "category": "family",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "士商路189號",
+   "lat": 25.095592,
+   "lon": 121.516643,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-18:00",
+    "sun": "09:00-18:00"
+   },
+   "hoursNote": "寒暑假天天開至18:00",
+   "parking": "地下停車場457格",
+   "price": "常設展全票120元",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "可動手操作的科學展館，常設展在3到8樓，另有主題特展。",
+   "sources": [
+    "https://www.ntsec.gov.tw/",
+    "https://www.ntsec.gov.tw/article/detail.aspx?a=22"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "摸了靜電球，全家變成四朵蒲公英。"
+  },
+  {
+   "id": "Attraction_379000000A_002217",
+   "name": "華山大草原遊戲場",
+   "category": "family",
+   "interests": [
+    "park"
+   ],
+   "city": "臺北市",
+   "district": "中正區",
+   "road": "北平東路30號",
+   "lat": 25.04612,
+   "lon": 121.52683,
+   "parking": "附近有停車場",
+   "price": "免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "中央藝文公園內的遊戲場，有煙囪遊戲塔、滑索和沙坑。",
+   "sources": [
+    "https://travel.yam.com/article/139900",
+    "https://travel.yam.com/article/118704"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸坐滑索，屁股一路拖到底。"
+  },
+  {
+   "id": "Attraction_379000000A_002214",
+   "name": "天母夢想樂園",
+   "category": "family",
+   "interests": [
+    "park"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "忠誠路二段77號",
+   "lat": 25.114688,
+   "lon": 121.533709,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "price": "免費",
+   "tags": [
+    "免費",
+    "推車友善"
+   ],
+   "intro": "天母運動公園內的棒球主題遊戲場，有高大的滑梯和沙坑。",
+   "sources": [
+    "https://travel.yam.com/article/139900",
+    "https://travel.yam.com/article/118963",
+    "https://playing.ltn.com.tw/article/7762/1"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸揮棒很帥，球還在原地。"
+  },
+  {
+   "id": "Attraction_379000000A_002250",
+   "name": "舞蝶共融遊戲場",
+   "category": "family",
+   "interests": [
+    "park"
+   ],
+   "city": "臺北市",
+   "district": "中山區",
+   "road": "中山北路三段181號",
+   "lat": 25.06871,
+   "lon": 121.524023,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "mrt": "圓山站 1 號出口",
+   "price": "免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "花博美術園區的共融遊戲場，有蝴蝶造型遊具和輪椅鞦韆。",
+   "sources": [
+    "https://travel.yam.com/article/139900",
+    "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23",
+    "https://www.expopark.taipei/cp.aspx?n=96"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "蝴蝶停在爸爸鼻子上，他好久都不敢呼吸。"
+  },
+  {
+   "id": "Attraction_382000000A_402867",
+   "name": "幸運草地景溜滑梯",
+   "category": "family",
+   "interests": [
+    "park",
+    "nature"
+   ],
+   "city": "新北市",
+   "district": "三重區",
+   "road": "疏洪東路一段",
+   "lat": 25.05676,
+   "lon": 121.48119,
+   "hoursNote": "遊戲場照明22:00熄燈",
+   "mrt": "三重站 1A 出口",
+   "parking": "公園停車場約20至30元/時",
+   "price": "免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "新北大都會公園內的共融遊戲場，有約七公尺高的地景溜滑梯。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/402867",
+    "https://www.hrcm.ntpc.gov.tw/Topic/Assets/%E7%89%B9%E8%89%B2%E9%81%8A%E6%88%B2%E5%A0%B4/%E5%B9%B8%E9%81%8B%E8%8D%89%E6%BA%9C%E6%BB%91%E6%A2%AF",
+    "https://travel.yam.com/article/112215"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "從最高的地方滑下來，叫最大聲的是大人。"
+  },
+  {
+   "id": "Attraction_382000000A_109607",
+   "name": "十三行博物館",
+   "category": "family",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "新北市",
+   "district": "八里區",
+   "road": "博物館路200號",
+   "lat": 25.15688,
+   "lon": 121.40485,
+   "hours": {
+    "mon": "09:30-17:00",
+    "tue": "09:30-17:00",
+    "wed": "09:30-17:00",
+    "thu": "09:30-17:00",
+    "fri": "09:30-17:00",
+    "sat": "09:30-18:00",
+    "sun": "09:30-18:00"
+   },
+   "closedOn": [
+    "mon#1"
+   ],
+   "hoursNote": "每月第一個週一休館",
+   "price": "全票80元",
+   "tags": [
+    "推車友善",
+    "尿布台",
+    "雨天可去"
+   ],
+   "intro": "以十三行遺址為主題的考古博物館，服務台可借嬰兒車。",
+   "sources": [
+    "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244537366769376687",
+    "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244537677948124632",
+    "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244557578561230886",
+    "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G245566982604740685"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "挖了一下午，挖出爸爸不見的眼鏡。"
+  },
+  {
+   "id": "Attraction_382000000A_109616",
+   "name": "鶯歌陶瓷博物館",
+   "category": "family",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "新北市",
+   "district": "鶯歌區",
+   "road": "文化路200號",
+   "lat": 24.94925,
+   "lon": 121.35203,
+   "hours": {
+    "mon": "09:30-17:00",
+    "tue": "09:30-17:00",
+    "wed": "09:30-17:00",
+    "thu": "09:30-17:00",
+    "fri": "09:30-17:00",
+    "sat": "09:30-18:00",
+    "sun": "09:30-18:00"
+   },
+   "closedOn": [
+    "mon#1"
+   ],
+   "hoursNote": "每月第一個週一休館",
+   "mrt": "陶瓷老街站",
+   "walkFromMRT": 7,
+   "parking": "本館小型車26格",
+   "price": "全票80元",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "介紹臺灣陶瓷發展的專題博物館，戶外陶瓷藝術園區免費。",
+   "sources": [
+    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0L196418676818644838&sid=0L196422589861814951",
+    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0L196418676818644838&sid=0L196423054308732923",
+    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0G289653561917500445",
+    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J151645318736764443"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸的碗塌掉了，背後還多了一排小手印。"
+  },
+  {
+   "id": "Attraction_379000000A_000190",
+   "name": "大安森林公園",
+   "category": "family",
+   "interests": [
+    "park",
+    "nature"
+   ],
+   "city": "臺北市",
+   "district": "大安區",
+   "road": "新生南路二段1號",
+   "lat": 25.03244,
+   "lon": 121.5349,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "parking": "公園地下有停車場",
+   "tags": [
+    "免費"
+   ],
+   "intro": "市中心的大型公園，有生態池和「森林之王」兒童遊戲場。",
+   "sources": [
+    "https://travel.yam.com/place/3347/",
+    "https://travel.yam.com/article/123373",
+    "https://taiwanderers.com/daan-forest-park-taipei/"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "在池塘邊看了好久，鳥不動，我們也不動。"
+  },
+  {
+   "id": "Attraction_379000000A_000019",
+   "name": "故宮博物院",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "至善路二段221號",
+   "lat": 25.10236,
+   "lon": 121.54849,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:30停售；部分週一開館",
+   "parking": "院區停車區及周邊停車場",
+   "price": "全票350元",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "收藏大量歷代中華文物的博物院，適合花半天慢慢看。",
+   "sources": [
+    "https://travel.yam.com/post/2479",
+    "https://travel.yam.com/article/140869",
+    "https://theme.npm.edu.tw/npm100/visit/traffic",
+    "https://theme.npm.edu.tw/children/art/faq"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "看了好多寶物，最記得的還是餓。"
+  },
+  {
+   "id": "Attraction_379000000A_000030",
+   "name": "北美館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "臺北市",
+   "district": "中山區",
+   "road": "中山北路三段181號",
+   "lat": 25.07196,
+   "lon": 121.52437,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:30-17:30",
+    "wed": "09:30-17:30",
+    "thu": "09:30-17:30",
+    "fri": "09:30-17:30",
+    "sat": "09:30-20:30",
+    "sun": "09:30-17:30"
+   },
+   "hoursNote": "春節開休館另行公告",
+   "mrt": "圓山站 1 號出口",
+   "parking": "臨停場89格，30元/時起",
+   "price": "普通票30元",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "臺灣第一座現代美術館，週六開到晚上八點半。",
+   "sources": [
+    "https://www.tfam.museum/",
+    "https://www.tfam.museum/Common/editor.aspx?id=230",
+    "https://www.tfam.museum/Common/editor.aspx?id=63",
+    "https://www.tfam.museum/kid/Common/editor.aspx?id=247&ddlLang=zh-tw"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "站在一張畫前面想了很久，結論是：很大張。"
+  },
+  {
+   "id": "Attraction_379000000A_002576",
+   "name": "臺博館鐵道部園區",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "大同區",
+   "road": "延平北路一段2號",
+   "lat": 25.048834,
+   "lon": 121.511383,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:30-17:00",
+    "wed": "09:30-17:00",
+    "thu": "09:30-17:00",
+    "fri": "09:30-17:00",
+    "sat": "09:30-17:00",
+    "sun": "09:30-17:00"
+   },
+   "hoursNote": "閉館前30分停止售票",
+   "mrt": "北門站 2 號出口",
+   "price": "全票100元",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "由日治時期鐵道部廳舍修復的展館，可看古蹟和鐵道文物。",
+   "sources": [
+    "https://www.ntm.gov.tw/",
+    "https://www.ntm.gov.tw/cp.aspx?n=5465",
+    "https://www.ntm.gov.tw/cp.aspx?n=5466",
+    "https://www.ntm.gov.tw/News_Toggle.aspx?n=5630&sms=14311"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸說他是火車頭，開到一半就沒力了。"
+  },
+  {
+   "id": "Attraction_379000000A_000057",
+   "name": "袖珍博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "臺北市",
+   "district": "中山區",
+   "road": "建國北路一段96號B1",
+   "lat": 25.05035,
+   "lon": 121.53614,
+   "hours": {
+    "mon": "closed",
+    "tue": "10:00-18:00",
+    "wed": "10:00-18:00",
+    "thu": "10:00-18:00",
+    "fri": "10:00-18:00",
+    "sat": "10:00-18:00",
+    "sun": "10:00-18:00"
+   },
+   "hoursNote": "17:00停售；除夕及前一天休",
+   "mrt": "松江南京站 4 或 5 號出口",
+   "walkFromMRT": 8,
+   "price": "全票250元",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "專門收藏袖珍藝術品的博物館，能細看迷你房屋與場景。",
+   "sources": [
+    "https://www.mmot.com.tw/"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "房子好小，冰箱好小，裡面的蛋糕也好小。"
+  },
+  {
+   "id": "Attraction_382000000A_402791",
+   "name": "臺灣圖書館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "新北市",
+   "district": "中和區",
+   "road": "中安街85號",
+   "lat": 25.00143,
+   "lon": 121.51249,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-21:00",
+    "wed": "09:00-21:00",
+    "thu": "09:00-21:00",
+    "fri": "09:00-21:00",
+    "sat": "09:00-21:00",
+    "sun": "09:00-21:00"
+   },
+   "hoursNote": "國定假日休館(含12/25)",
+   "mrt": "永安市場站",
+   "walkFromMRT": 5,
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "四號公園內的國立圖書館，一樓設有親子資料中心。",
+   "sources": [
+    "https://www.ntl.edu.tw/",
+    "https://www.ntl.edu.tw/ct?xItem=58536&ctNode=1711&mp=1",
+    "https://www.ntl.edu.tw/ct?xItem=12776&ctNode=2906&mp=1"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "我們都很安靜，最大聲的是爸爸打呼。"
+  },
+  {
+   "id": "Attraction_382000000A_403560",
+   "name": "新北市美術館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "新北市",
+   "district": "鶯歌區",
+   "road": "館前路300號",
+   "lat": 24.95349,
+   "lon": 121.35823,
+   "hours": {
+    "mon": "closed",
+    "tue": "10:00-17:30",
+    "wed": "10:00-17:30",
+    "thu": "10:00-17:30",
+    "fri": "10:00-17:30",
+    "sat": "10:00-18:00",
+    "sun": "10:00-18:00"
+   },
+   "hoursNote": "週一遇國定假日改隔天休",
+   "mrt": "鶯歌車站（三鶯線）",
+   "parking": "有地下停車場",
+   "price": "全票100元",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "鶯歌溪畔的市立美術館，新北市民平日免票。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/403560",
+    "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0G289653561917500445",
+    "https://ntcart.museum/info.aspx"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "房子長得像蘆葦，爸爸學了一下就閃到腰。"
+  },
+  {
+   "id": "Attraction_379000000A_000394",
+   "name": "三創生活",
+   "category": "rainy",
+   "interests": [
+    "shopping"
+   ],
+   "city": "臺北市",
+   "district": "中正區",
+   "road": "市民大道三段2號",
+   "lat": 25.04535,
+   "lon": 121.53111,
+   "hours": {
+    "mon": "11:00-21:30",
+    "tue": "11:00-21:30",
+    "wed": "11:00-21:30",
+    "thu": "11:00-21:30",
+    "fri": "11:00-22:00",
+    "sat": "11:00-22:00",
+    "sun": "11:00-21:30"
+   },
+   "hoursNote": "國定假日前夕開至22:00",
+   "mrt": "忠孝新生站 1 號出口",
+   "walkFromMRT": 5,
+   "parking": "454格，30元/半小時",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "以3C與動漫、科技體驗為主的商場，鄰近光華商場。",
+   "sources": [
+    "https://www.syntrend.com.tw/",
+    "https://www.syntrend.com.tw/traffic.html",
+    "https://www.syntrend.com.tw/service.html"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸戴上頭盔就說有恐龍，我們什麼都沒看到。"
+  },
+  {
+   "id": "Attraction_382000000A_403309",
+   "name": "林口三井 Outlet",
+   "category": "rainy",
+   "interests": [
+    "shopping"
+   ],
+   "city": "新北市",
+   "district": "林口區",
+   "road": "文化三路一段356號",
+   "lat": 25.07092,
+   "lon": 121.36372,
+   "hours": {
+    "mon": "11:00-21:30",
+    "tue": "11:00-21:30",
+    "wed": "11:00-21:30",
+    "thu": "11:00-21:30",
+    "fri": "11:00-22:00",
+    "sat": "10:30-22:00",
+    "sun": "10:30-22:00"
+   },
+   "hoursNote": "假日10:30開，前夕到22:00",
+   "mrt": "林口站（A9）",
+   "walkFromMRT": 5,
+   "parking": "汽車停車位逾3000格",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "兩館相連的暢貨商場，有品牌店、餐廳和電影院。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/403309",
+    "https://travel.yam.com/article/136080",
+    "https://mitsui-shopping-park.com/tw/mop/special/linkou/"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "走了一萬步，買了一雙襪子。"
+  },
+  {
+   "id": "Attraction_379000000A_001557",
+   "name": "誠品 R79",
+   "category": "rainy",
+   "interests": [
+    "shopping"
+   ],
+   "city": "臺北市",
+   "district": "大同區",
+   "road": "南京西路16號B1",
+   "lat": 25.054986,
+   "lon": 121.520577,
+   "hours": {
+    "mon": "10:00-21:30",
+    "tue": "10:00-21:30",
+    "wed": "10:00-21:30",
+    "thu": "10:00-21:30",
+    "fri": "10:00-21:30",
+    "sat": "10:00-21:30",
+    "sun": "10:00-21:30"
+   },
+   "hoursNote": "各店時間可能不同",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "中山到雙連之間的地下書街，下雨天可以邊走邊看書。",
+   "sources": [
+    "https://travel.yam.com/place/10739",
+    "https://www.bnext.com.tw/article/92882/eslite-zhongshan-mrt-station-store-2027"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸看得好認真，書是反的。"
+  },
+  {
+   "id": "Attraction_379000000A_001809",
+   "name": "松山文創園區",
+   "category": "photo",
+   "interests": [
+    "exhibit",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "信義區",
+   "road": "光復南路133號",
+   "lat": 25.04385,
+   "lon": 121.56064,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "室內空間 08:00-22:00",
+   "mrt": "國父紀念館站 5 號出口",
+   "parking": "臺北文創地下停車場",
+   "price": "免費",
+   "tags": [
+    "推車友善",
+    "尿布台",
+    "寵物友善",
+    "免費"
+   ],
+   "intro": "舊菸廠改成的園區，紅磚廠房、長廊和水池都好拍，戶外空間全天開放。",
+   "sources": [
+    "https://www.songshanculturalpark.org/",
+    "https://www.songshanculturalpark.org/about",
+    "https://www.songshanculturalpark.org/service/qa"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "在長廊走過來又走過去，假裝在拍電影。"
+  },
+  {
+   "id": "Attraction_379000000A_001592",
+   "name": "華山1914文創園區",
+   "category": "photo",
+   "interests": [
+    "exhibit",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "中正區",
+   "road": "八德路一段1號",
+   "lat": 25.04413,
+   "lon": 121.5294,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "戶外全天，店家展覽各異",
+   "mrt": "忠孝新生站 1 號出口",
+   "walkFromMRT": 3,
+   "parking": "園區 24 小時停車場",
+   "tags": [
+    "免費"
+   ],
+   "intro": "日治酒廠改建的園區，老廠房、草地和展覽適合散步拍照。",
+   "sources": [
+    "https://www.huashan1914.com/w/huashan1914/Traffic",
+    "https://www.huashan1914.com/w/huashan1914/FAQ"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "草地剛好，太陽剛好，躺下去就不想起來。"
+  },
+  {
+   "id": "Attraction_379000000A_000045",
+   "name": "四四南村",
+   "category": "photo",
+   "interests": [
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "信義區",
+   "road": "松勤街50號",
+   "lat": 25.03131,
+   "lon": 121.56197,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "眷村展示館；國定假日休",
+   "mrt": "台北101/世貿站 2 號出口",
+   "parking": "信義國小地下停車場",
+   "price": "展示館免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "保留下來的眷村房舍，背景就是台北101，新舊同框很好拍。",
+   "sources": [
+    "https://xydo.gov.taipei/ct.asp?xItem=1126886&CtNode=37744&mp=124091",
+    "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸拍了好多張，就是沒辦法把 101 拍完整。"
+  },
+  {
+   "id": "Attraction_382000000A_109659",
+   "name": "淡水漁人碼頭",
+   "category": "photo",
+   "interests": [
+    "nature",
+    "nightView"
+   ],
+   "city": "新北市",
+   "district": "淡水區",
+   "road": "觀海路199號",
+   "lat": 25.18339,
+   "lon": 121.41147,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "商家約 11:00-20:00",
+   "parking": "港區有停車場",
+   "tags": [
+    "免費"
+   ],
+   "intro": "淡水河口的漁港，傍晚看夕陽，情人橋是最常入鏡的地標。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/109659",
+    "https://bobbytravel.tw/fishermans-wharf/",
+    "https://udn.com/news/story/7323/9408630"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "哥哥的霜淇淋被海鷗搶走了，妹妹笑了一整路。"
+  },
+  {
+   "id": "Attraction_379000000A_000185",
+   "name": "象山親山步道",
+   "category": "photo",
+   "interests": [
+    "nature",
+    "nightView"
+   ],
+   "city": "臺北市",
+   "district": "信義區",
+   "road": "信義路五段150巷",
+   "lat": 25.027381,
+   "lon": 121.570952,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "部分路段施工，依改道走",
+   "mrt": "象山站 2 號出口",
+   "walkFromMRT": 10,
+   "tags": [
+    "免費"
+   ],
+   "intro": "爬一小段階梯就能從高處拍台北101和信義區夜景。",
+   "sources": [
+    "https://travel.yam.com/article/125073",
+    "https://www.geo.gov.taipei/News_Content.aspx?n=23285747C0511EC4&sms=72544237BBE4C5F6&s=C7E739E2932D3C51",
+    "https://www.gov.taipei/News_Content.aspx?n=D0042A87C2F0270A&sms=78D644F2755ACCAA&s=8826D23D548E4171",
+    "https://news.ltn.com.tw/news/life/breakingnews/5612320",
+    "https://life.tw/article/%E5%9B%9B%E7%8D%B8%E5%B1%B1%E8%B7%A8%E5%B9%B4%E7%85%99%E7%81%AB%E8%BF%8E2027-%E8%A7%80%E6%99%AF%E5%B9%B3%E8%87%BA12%E6%9C%8825%E6%97%A5%E9%96%8B%E6%94%BE-3270758",
+    "https://www.tripool.app/zh-HK/articles/taiwan-taipei-elephant-mountain"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "樓梯好多，爸爸後來是用爬的。"
+  },
+  {
+   "id": "Attraction_379000000A_000087",
+   "name": "剝皮寮歷史街區",
+   "category": "photo",
+   "interests": [
+    "oldStreet",
+    "exhibit"
+   ],
+   "city": "臺北市",
+   "district": "萬華區",
+   "road": "康定路173巷",
+   "lat": 25.03666,
+   "lon": 121.50327,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-21:00",
+    "wed": "09:00-21:00",
+    "thu": "09:00-21:00",
+    "fri": "09:00-21:00",
+    "sat": "09:00-21:00",
+    "sun": "09:00-21:00"
+   },
+   "hoursNote": "室內展間到 18:00",
+   "mrt": "龍山寺站 3 號出口",
+   "walkFromMRT": 3,
+   "parking": "艋舺公園地下停車場",
+   "price": "免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "清代街型的紅磚老街屋，騎樓和窗框很適合拍照，也有展覽。",
+   "sources": [
+    "https://www.bopiliao.taipei/",
+    "https://www.bopiliao.taipei/Information",
+    "https://www.bopiliao.taipei/Information/Traffic"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "爸爸說他很會打陀螺，然後把自己綁起來了。"
+  },
+  {
+   "id": "Attraction_379000000A_001740",
+   "name": "新北投車站",
+   "category": "photo",
+   "interests": [
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "北投區",
+   "road": "七星街1號",
+   "lat": 25.13665,
+   "lon": 121.50346,
+   "hours": {
+    "mon": "closed",
+    "tue": "10:00-18:00",
+    "wed": "10:00-18:00",
+    "thu": "10:00-18:00",
+    "fri": "10:00-18:00",
+    "sat": "10:00-18:00",
+    "sun": "10:00-18:00"
+   },
+   "hoursNote": "颱風停班時休館",
+   "mrt": "新北投站",
+   "parking": "七星公園地下停車場",
+   "price": "免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "百年木造車站遷回北投重組，可以看老車廂和屋頂老虎窗。",
+   "sources": [
+    "https://www.xbths.taipei/info.php"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "火車沒有開，爸爸還是站不穩。"
+  },
+  {
+   "id": "Attraction_382000000A_109990",
+   "name": "九份老街",
+   "category": "photo",
+   "interests": [
+    "oldStreet",
+    "nightView"
+   ],
+   "city": "新北市",
+   "district": "瑞芳區",
+   "road": "基山街",
+   "lat": 25.10987,
+   "lon": 121.84518,
+   "hours": {
+    "mon": "08:00-19:00",
+    "tue": "08:00-19:00",
+    "wed": "08:00-19:00",
+    "thu": "08:00-19:00",
+    "fri": "08:00-22:00",
+    "sat": "08:00-22:00",
+    "sun": "08:00-22:00"
+   },
+   "hoursNote": "各店家時間不一",
+   "parking": "附近有停車場",
+   "price": "免費",
+   "tags": [
+    "免費"
+   ],
+   "intro": "山城窄巷和石階，傍晚點起紅燈籠後最好拍，還能遠望海景。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/109990",
+    "https://travel.yam.com/place/818"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "才爬到一半，哥哥就融化了，妹妹拉都拉不動。"
+  },
+  {
+   "id": "Attraction_379000000A_000231",
+   "name": "白石湖吊橋",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "臺北市",
+   "district": "內湖區",
+   "road": "碧山路24號",
+   "lat": 25.09917,
+   "lon": 121.58711,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "山區，建議白天前往",
+   "parking": "碧山巖停車場",
+   "tags": [
+    "免費"
+   ],
+   "intro": "淡紫色龍骨造型吊橋橫跨山谷，走上去可看山景和田園。",
+   "sources": [
+    "https://travel.yam.com/place/6065",
+    "https://bobowin.blog/p4155/",
+    "https://newtalk.tw/news/view/2025-11-14/1004555",
+    "https://nhdo.gov.taipei/ct.asp?xItem=68028702&ctNode=69261&mp=124051",
+    "https://www.geo.gov.taipei/News_Content.aspx?n=23285747C0511EC4&s=2D0E58B9515B8C93",
+    "https://www.funtime.com.tw/blog/funtime/taiwan-drawbridge"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "橋會晃，爸爸抱著欄杆走完全程。"
+  },
+  {
+   "id": "Attraction_379000000A_000246",
+   "name": "擎天崗",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "菁山路101巷246號",
+   "lat": 25.16727,
+   "lon": 121.57419,
+   "hoursNote": "服務站 09:00-16:30",
+   "parking": "付費停車場，假日易滿",
+   "tags": [
+    "免費"
+   ],
+   "intro": "陽明山上的大草原，能看到牛隻和山稜線，晴天視野開闊。",
+   "sources": [
+    "https://travel.yam.com/article/121537",
+    "https://travel.yam.com/article/127974",
+    "https://en.wikivoyage.org/wiki/Yangmingshan_National_Park"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "牛不吃妹妹的草，吃的是爸爸的襯衫。"
+  },
+  {
+   "id": "Attraction_379000000A_001536",
+   "name": "士林夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "基河路",
+   "lat": 25.08787,
+   "lon": 121.52408,
+   "hours": {
+    "mon": "17:00-24:00",
+    "tue": "17:00-24:00",
+    "wed": "17:00-24:00",
+    "thu": "17:00-24:00",
+    "fri": "17:00-24:00",
+    "sat": "17:00-24:00",
+    "sun": "17:00-24:00"
+   },
+   "hoursNote": "各攤時間不一",
+   "mrt": "劍潭站",
+   "tags": [],
+   "intro": "台北規模很大的夜市，小吃、服飾和遊戲攤集中在劍潭站附近。",
+   "sources": [
+    "https://www.tcma.gov.taipei/News_Content.aspx?n=9B6A9939FFA87091&s=DC5787F870F8AB1E&sms=635C98D675173C4C"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "說好只吃一樣，爸爸抱回來一座山。"
+  },
+  {
+   "id": "Attraction_379000000A_001538",
+   "name": "饒河街夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "臺北市",
+   "district": "松山區",
+   "road": "饒河街",
+   "lat": 25.05091,
+   "lon": 121.57754,
+   "hours": {
+    "mon": "17:00-24:00",
+    "tue": "17:00-24:00",
+    "wed": "17:00-24:00",
+    "thu": "17:00-24:00",
+    "fri": "17:00-24:00",
+    "sat": "17:00-24:00",
+    "sun": "17:00-24:00"
+   },
+   "hoursNote": "官方列無固定公休",
+   "mrt": "松山站 1 號出口",
+   "walkFromMRT": 3,
+   "tags": [],
+   "intro": "一條直直的夜市街，一端是松山慈祐宮，攤位集中好逛。",
+   "sources": [
+    "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=0CFD6ED2C96E9CC4"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "從頭吃到尾，爸爸是用滾的回家。"
+  },
+  {
+   "id": "Attraction_379000000A_001560",
+   "name": "寧夏夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "臺北市",
+   "district": "大同區",
+   "road": "寧夏路",
+   "lat": 25.056681,
+   "lon": 121.515364,
+   "hours": {
+    "mon": "18:00-24:00",
+    "tue": "18:00-24:00",
+    "wed": "18:00-24:00",
+    "thu": "18:00-24:00",
+    "fri": "18:00-24:00",
+    "sat": "18:00-24:00",
+    "sun": "18:00-24:00"
+   },
+   "hoursNote": "官方列無固定公休",
+   "mrt": "中山站 5 號出口",
+   "walkFromMRT": 8,
+   "tags": [],
+   "intro": "以傳統台灣小吃為主的夜市，距離短，適合專程去吃。",
+   "sources": [
+    "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=0C985156C3DB7335"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "路不長，爸爸的釦子先飛出去了。"
+  },
+  {
+   "id": "Attraction_379000000A_001562",
+   "name": "臨江街夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "臺北市",
+   "district": "大安區",
+   "road": "臨江街",
+   "lat": 25.0302,
+   "lon": 121.55424,
+   "hours": {
+    "mon": "18:00-24:00",
+    "tue": "18:00-24:00",
+    "wed": "18:00-24:00",
+    "thu": "18:00-24:00",
+    "fri": "18:00-24:00",
+    "sat": "18:00-24:00",
+    "sun": "18:00-24:00"
+   },
+   "hoursNote": "官方列無固定公休",
+   "mrt": "信義安和站 4 號出口",
+   "walkFromMRT": 10,
+   "tags": [],
+   "intro": "又叫通化夜市，藏在住宅區裡，小吃和日常用品都有。",
+   "sources": [
+    "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=9A5FBF2E607D28CA"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "減肥從明天開始，每次都是明天。"
+  },
+  {
+   "id": "Attraction_379000000A_001564",
+   "name": "南機場夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "臺北市",
+   "district": "中正區",
+   "road": "中華路二段315巷",
+   "lat": 25.02916,
+   "lon": 121.50591,
+   "hoursNote": "攤商多傍晚起，各攤不一",
+   "tags": [],
+   "intro": "國宅旁的在地夜市，以台式小吃聞名，離捷運站有段距離。",
+   "sources": [
+    "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=8B537F8C6C708E0E"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "為了排第一個，我們到的時候攤子還沒開。"
+  },
+  {
+   "id": "Attraction_379000000A_001567",
+   "name": "遼寧街夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "臺北市",
+   "district": "中山區",
+   "road": "遼寧街",
+   "lat": 25.0491,
+   "lon": 121.54216,
+   "hours": {
+    "mon": "18:00-24:00",
+    "tue": "18:00-24:00",
+    "wed": "18:00-24:00",
+    "thu": "18:00-24:00",
+    "fri": "18:00-24:00",
+    "sat": "18:00-24:00",
+    "sun": "18:00-24:00"
+   },
+   "hoursNote": "官方列無固定公休",
+   "mrt": "南京復興站 2 號出口",
+   "walkFromMRT": 4,
+   "tags": [],
+   "intro": "長度不長的在地夜市，以小吃和海鮮熱炒為主。",
+   "sources": [
+    "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=378B3348E6FD63C5"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "那隻蝦誰都不讓，牠就自己飛走了。"
+  },
+  {
+   "id": "Attraction_382000000A_107161",
+   "name": "樂華夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "新北市",
+   "district": "永和區",
+   "road": "永平路",
+   "lat": 25.00842,
+   "lon": 121.51173,
+   "hours": {
+    "mon": "16:00-24:00",
+    "tue": "16:00-24:00",
+    "wed": "16:00-24:00",
+    "thu": "16:00-24:00",
+    "fri": "16:00-24:00",
+    "sat": "16:00-24:00",
+    "sun": "16:00-24:00"
+   },
+   "hoursNote": "官方列全年無休",
+   "mrt": "頂溪站",
+   "tags": [],
+   "intro": "永和的大型夜市，小吃在永平路兩端，中段多服飾鞋店。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/107161"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "說好來買襪子，爸爸買了五頂帽子。"
+  },
+  {
+   "id": "Attraction_382000000A_109711",
+   "name": "湳雅觀光夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "新北市",
+   "district": "板橋區",
+   "road": "南雅東路",
+   "lat": 25.00665,
+   "lon": 121.45415,
+   "hours": {
+    "mon": "17:00-02:00",
+    "tue": "17:00-02:00",
+    "wed": "17:00-02:00",
+    "thu": "17:00-02:00",
+    "fri": "17:00-02:00",
+    "sat": "17:00-02:00",
+    "sun": "17:00-02:00"
+   },
+   "hoursNote": "官方列全年無休",
+   "mrt": "府中站",
+   "tags": [],
+   "intro": "板橋老字號夜市，又叫南雅夜市，適合吃宵夜。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/109711"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "妹妹睡著了，嘴巴還在吃。"
+  },
+  {
+   "id": "Attraction_382000000A_110341",
+   "name": "三和夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "新北市",
+   "district": "三重區",
+   "road": "中央北路",
+   "lat": 25.06357,
+   "lon": 121.50112,
+   "hours": {
+    "mon": "17:00-24:00",
+    "tue": "17:00-24:00",
+    "wed": "17:00-24:00",
+    "thu": "17:00-24:00",
+    "fri": "17:00-24:00",
+    "sat": "17:00-24:00",
+    "sun": "17:00-24:00"
+   },
+   "hoursNote": "官方列全年無休",
+   "mrt": "台北橋站",
+   "walkFromMRT": 2,
+   "tags": [],
+   "intro": "三重的在地夜市，老字號小吃多，離台北橋站很近。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/110341"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "吃完去量體重，爸爸說是機器壞了。"
+  },
+  {
+   "id": "Attraction_382000000A_107424",
+   "name": "蘆洲廟口夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "新北市",
+   "district": "蘆洲區",
+   "road": "得勝街",
+   "lat": 25.08336,
+   "lon": 121.47164,
+   "hours": {
+    "mon": "15:00-23:00",
+    "tue": "15:00-23:00",
+    "wed": "15:00-23:00",
+    "thu": "15:00-23:00",
+    "fri": "15:00-23:00",
+    "sat": "15:00-23:00",
+    "sun": "15:00-23:00"
+   },
+   "hoursNote": "各攤公休不一",
+   "tags": [],
+   "intro": "湧蓮寺周邊的小吃商圈，切仔麵很有名。",
+   "sources": [
+    "https://newtaipei.travel/zh-tw/attractions/detail/107424"
+   ],
+   "checked": "2026-12-24",
+   "tripLine": "吃到一半才發現，四個人吃的是同一條麵。"
+  },
+  {
+   "id": "cafe-astoria",
+   "name": "明星咖啡館",
+   "category": "cafe",
+   "interests": [
+    "coffee",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "中正區",
+   "road": "武昌街一段5號2樓",
+   "lat": 25.0441531,
+   "lon": 121.5127817,
+   "hours": {
+    "mon": "11:30-20:30",
+    "tue": "11:30-20:30",
+    "wed": "11:30-20:30",
+    "thu": "11:30-20:30",
+    "fri": "11:30-21:00",
+    "sat": "11:30-21:00",
+    "sun": "11:30-20:30"
+   },
+   "hoursNote": "打烊時間偶有調整",
+   "tags": [],
+   "intro": "武昌街的老咖啡館，有俄式點心，窗邊適合兩個人慢慢坐。",
+   "sources": [
+    "https://www.astoria.com.tw/astoria/public/public/page/14/",
+    "https://www.astoria.com.tw/astoria/",
+    "https://icecreamcat.tw/astoria/",
+    "https://nominatim.openstreetmap.org/search?format=json&q=Astoria%2C%20%E4%B8%AD%E6%AD%A3%E5%8D%80%2C%20%E5%8F%B0%E5%8C%97"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "cafe-qingtian76",
+   "name": "青田七六",
+   "category": "cafe",
+   "interests": [
+    "coffee",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "大安區",
+   "road": "青田街7巷6號",
+   "lat": 25.0280246,
+   "lon": 121.5325236,
+   "hours": {
+    "mon": "11:30-21:00",
+    "tue": "11:30-21:00",
+    "wed": "11:30-21:00",
+    "thu": "11:30-21:00",
+    "fri": "11:30-21:00",
+    "sat": "11:30-21:00",
+    "sun": "11:30-21:00"
+   },
+   "closedOn": [
+    "mon#1"
+   ],
+   "hoursNote": "每月第一個週一公休",
+   "mrt": "東門站 5 號出口",
+   "walkFromMRT": 15,
+   "parking": "周邊收費停車場",
+   "tags": [],
+   "intro": "日式老屋裡用餐喝下午茶，入內請穿襪子。",
+   "sources": [
+    "https://www.qingtian76.tw/%e7%87%9f%e6%a5%ad%e8%88%87%e4%ba%a4%e9%80%9a%e8%b3%87%e8%a8%8a/",
+    "https://vita.tw/%E7%9F%B3%E7%89%86%E7%95%B6%E6%95%99%E6%9D%90-%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD%E7%94%A8%E9%A4%90%E4%B9%9F%E8%83%BD%E5%AD%B8%E5%9C%B0%E8%B3%AA/",
+    "https://nominatim.openstreetmap.org/search?format=json&q=%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "cafe-sanformosan-dadaocheng",
+   "name": "森高砂咖啡館 大稻埕",
+   "category": "cafe",
+   "interests": [
+    "coffee",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "大同區",
+   "road": "延平北路二段1號",
+   "lat": 25.0540819,
+   "lon": 121.5118929,
+   "hours": {
+    "mon": "12:00-19:00",
+    "tue": "12:00-19:00",
+    "wed": "12:00-19:00",
+    "thu": "12:00-19:00",
+    "fri": "12:00-19:00",
+    "sat": "12:00-19:00",
+    "sun": "12:00-19:00"
+   },
+   "hoursNote": "春節看公告",
+   "price": "低消一杯飲料，另收 10%",
+   "tags": [
+    "不限時",
+    "寵物友善"
+   ],
+   "intro": "老屋裡喝台灣咖啡，空間不大，寵物不能落地。",
+   "sources": [
+    "https://sancoffee.shop/shop-dadaocheng/",
+    "https://sancoffee.shop/coffeeshop/",
+    "https://www.iceo.tw/2026/09/blog-post_73.html",
+    "https://nominatim.openstreetmap.org/search?format=json&q=%E6%A3%AE%E9%AB%98%E7%A0%82%E5%92%96%E5%95%A1%E9%A4%A8"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "cafe-kishuan",
+   "name": "紀州庵風格茶館",
+   "category": "cafe",
+   "interests": [
+    "coffee",
+    "oldStreet"
+   ],
+   "city": "臺北市",
+   "district": "中正區",
+   "road": "同安街107號",
+   "lat": 25.0215345,
+   "lon": 121.5206219,
+   "hours": {
+    "mon": "closed",
+    "tue": "11:00-18:00",
+    "wed": "11:00-18:00",
+    "thu": "11:00-18:00",
+    "fri": "11:00-21:00",
+    "sat": "11:00-21:00",
+    "sun": "11:00-18:00"
+   },
+   "hoursNote": "供餐到17:00，五六到20:00",
+   "mrt": "古亭站 2 號出口",
+   "walkFromMRT": 10,
+   "parking": "水源路收費停車場",
+   "tags": [],
+   "intro": "文學森林裡的茶館，也有咖啡，旁邊有日式古蹟可看。",
+   "sources": [
+    "https://kishuan.org.tw/aboutus_detail12.htm",
+    "https://kishuan.org.tw/aboutus_detail14.htm",
+    "https://kishuan.org.tw/teashop37.htm",
+    "https://kishuan.org.tw/news.htm",
+    "https://travel.udn.com/travel/story/7205/9713457",
+    "https://nominatim.openstreetmap.org/search?format=json&q=%E7%B4%80%E5%B7%9E%E5%BA%B5%E6%96%87%E5%AD%B8%E6%A3%AE%E6%9E%97"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "brunch-toasteria-yongkang",
+   "name": "Toasteria Cafe 永康店",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "臺北市",
+   "district": "大安區",
+   "road": "信義路二段200號",
+   "lat": 25.0334765,
+   "lon": 121.5303061,
+   "hours": {
+    "mon": "09:00-24:00",
+    "tue": "09:00-24:00",
+    "wed": "09:00-24:00",
+    "thu": "09:00-24:00",
+    "fri": "09:00-24:00",
+    "sat": "09:00-24:00",
+    "sun": "09:00-24:00"
+   },
+   "hoursNote": "最後點餐 23:00",
+   "price": "低消一樣單品",
+   "tags": [
+    "寵物友善"
+   ],
+   "intro": "地中海風味的烤起司料理，早午餐時段也能吃，店內提供嬰兒座椅。",
+   "sources": [
+    "https://www.toasteriacafe.com/location",
+    "https://restaurant-week.flavornews.com.tw/en/restaurant/62",
+    "https://www.toasteriacafe.com/about-us-1"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "brunch-thediner-nangang",
+   "name": "樂子 南港店",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "臺北市",
+   "district": "南港區",
+   "road": "經貿二路166號A棟2樓",
+   "lat": 25.0583871,
+   "lon": 121.6158199,
+   "hours": {
+    "mon": "11:00-21:00",
+    "tue": "11:00-21:00",
+    "wed": "11:00-21:00",
+    "thu": "11:00-21:00",
+    "fri": "11:00-21:00",
+    "sat": "10:00-21:00",
+    "sun": "10:00-21:00"
+   },
+   "hoursNote": "供餐至 20:00",
+   "tags": [],
+   "intro": "美式早午餐品牌的南港分店，供應班尼迪克蛋和漢堡。",
+   "sources": [
+    "https://thediner.com.tw/",
+    "https://www.ttfb-admin.com/bs/api/v1/web/thediner/tw/shop",
+    "https://baliman.tw/blog/post/thediner-menu",
+    "https://maps.app.goo.gl/YAMaP9Fgwd5aKGqX9"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "brunch-acme-tpac",
+   "name": "ACME 北藝中心",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "臺北市",
+   "district": "士林區",
+   "road": "劍潭路1號7樓",
+   "lat": 25.0853775,
+   "lon": 121.5242938,
+   "hours": {
+    "mon": "closed",
+    "tue": "12:00-21:00",
+    "wed": "12:00-21:00",
+    "thu": "12:00-21:00",
+    "fri": "12:00-21:00",
+    "sat": "12:00-21:00",
+    "sun": "12:00-21:00"
+   },
+   "hoursNote": "中午才開門",
+   "tags": [],
+   "intro": "位在臺北表演藝術中心七樓，全天供應早午餐，適合看展演前後坐坐。",
+   "sources": [
+    "https://acmetaipei.com/pages/acme-cafe-bar-restaurant_",
+    "https://supertaste.tvbs.com.tw/food/354107",
+    "https://goo.gl/maps/fQRs322nhTJRJA4c6"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "brunch-littletree-nanshan",
+   "name": "小小樹食 微風南山",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "臺北市",
+   "district": "信義區",
+   "road": "松智路17號6樓",
+   "lat": 25.0344052,
+   "lon": 121.567424,
+   "hours": {
+    "mon": "11:00-21:30",
+    "tue": "11:00-21:30",
+    "wed": "11:00-21:30",
+    "thu": "11:00-22:00",
+    "fri": "11:00-22:00",
+    "sat": "11:00-22:00",
+    "sun": "11:00-21:30"
+   },
+   "tags": [],
+   "intro": "蔬食餐廳的信義分店，有大早餐盤等早午餐，看得到台北101。",
+   "sources": [
+    "https://www.littletreefood.com/contactus",
+    "https://supertaste.tvbs.com.tw/food/354107",
+    "https://www.bella.tw/articles/travel&foodies/48162"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "brunch-secondfloor-tamsui",
+   "name": "貳樓 淡水站前店",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "新北市",
+   "district": "淡水區",
+   "road": "中山路8號6樓",
+   "lat": 25.169177,
+   "lon": 121.44491,
+   "hours": {
+    "mon": "11:00-22:00",
+    "tue": "11:00-22:00",
+    "wed": "11:00-22:00",
+    "thu": "11:00-22:00",
+    "fri": "11:00-22:00",
+    "sat": "11:00-22:00",
+    "sun": "11:00-22:00"
+   },
+   "hoursNote": "最後點餐 21:00",
+   "mrt": "淡水站 1 號出口",
+   "walkFromMRT": 3,
+   "price": "低消任一品項",
+   "tags": [
+    "寵物友善"
+   ],
+   "intro": "在大都會廣場六樓的早午餐店，離淡水站近，逛老街前後都方便。",
+   "sources": [
+    "https://www.secondfloorcafe.com/%E6%B7%A1%E6%B0%B4%E7%AB%99%E5%89%8D%E5%BA%97.php",
+    "https://supertaste.tvbs.com.tw/food/358246",
+    "https://goo.gl/maps/WYDfqoWbPhKPJwYQ8"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "brunch-toasteria-linkou",
+   "name": "Toasteria Cafe 林口三井店",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "新北市",
+   "district": "林口區",
+   "road": "文化三路一段356號2樓",
+   "lat": 25.0704313,
+   "lon": 121.3650009,
+   "hours": {
+    "mon": "11:00-21:30",
+    "tue": "11:00-21:30",
+    "wed": "11:00-21:30",
+    "thu": "11:00-21:30",
+    "fri": "11:00-22:00",
+    "sat": "10:30-22:00",
+    "sun": "10:30-22:00"
+   },
+   "hoursNote": "打烊前 1 小時停止點餐",
+   "price": "低消一樣單品",
+   "tags": [
+    "寵物友善"
+   ],
+   "intro": "在林口三井 Outlet 裡的地中海風味早午餐，逛街時順道用餐。",
+   "sources": [
+    "https://www.toasteriacafe.com/location",
+    "https://restaurant-week.flavornews.com.tw/en/restaurant/62",
+    "https://maps.app.goo.gl/DJ1rAxXrkehP322Y6"
+   ],
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "place-nmmst",
+   "name": "海洋科技博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "基隆市",
+   "district": "中正區",
+   "road": "北寧路367號",
+   "lat": 25.1425177,
+   "lon": 121.8002307,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:00停售；暑假天天開",
+   "mrt": "台鐵海科館站",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "八斗子海邊的海洋博物館，從深海生物看到大船，雨天也能玩一整天。",
+   "tripLine": "爸爸當上船長，全家馬上暈船，船還沒開。",
+   "sources": [
+    "https://www.nmmst.gov.tw/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-daxi",
+   "name": "大溪老街",
+   "category": "photo",
+   "interests": [
+    "oldStreet"
+   ],
+   "city": "桃園市",
+   "district": "大溪區",
+   "road": "和平路",
+   "lat": 24.8839914,
+   "lon": 121.2893258,
+   "hoursNote": "各店家時間不一",
+   "tags": [
+    "免費"
+   ],
+   "intro": "和平路上整排雕花立面的老街屋，抬頭看比低頭吃還忙，豆干是必買伴手禮。",
+   "tripLine": "一人說好只試吃一塊，最後扛了一整箱豆干回家。",
+   "sources": [
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001107&id=2488"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-hsinchu-zoo",
+   "name": "新竹市立動物園",
+   "category": "family",
+   "interests": [
+    "nature",
+    "park"
+   ],
+   "city": "新竹市",
+   "district": "東區",
+   "road": "食品路66號",
+   "lat": 24.8006876,
+   "lon": 120.9794837,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:20停售；連假週一開園",
+   "price": "全票50元",
+   "tags": [
+    "推車友善"
+   ],
+   "intro": "大樹很多、走一圈剛剛好的動物園，小小孩也逛得完，園內可以借嬰兒推車。",
+   "tripLine": "爸爸在門口學大象，後面排隊的人都以為是表演。",
+   "sources": [
+    "https://zoo.hccg.gov.tw/newzoo/app/artwebsite?module=artwebsite&id=40&serno=null"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-lanyang",
+   "name": "蘭陽博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "宜蘭縣",
+   "district": "頭城鎮",
+   "road": "青雲路三段750號",
+   "lat": 24.868806,
+   "lon": 121.8326766,
+   "hours": {
+    "mon": "09:00-17:00",
+    "tue": "09:00-17:00",
+    "wed": "closed",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:30停售；逢國定假日照開",
+   "mrt": "台鐵頭城站",
+   "walkFromMRT": 20,
+   "parking": "館外收費停車場",
+   "price": "常設展100元",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "像一塊大石頭從水邊斜斜長出來的博物館，裡面從山上一路逛到海邊，把宜蘭走一遍。",
+   "tripLine": "房子是斜的，全家也跟著斜了一個下午。",
+   "sources": [
+    "https://www.lym.gov.tw/ch/audience-service/visit/",
+    "https://www.lym.gov.tw/ch/audience-service/traffic/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-nmns",
+   "name": "自然科學博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "臺中市",
+   "district": "北區",
+   "road": "館前路1號",
+   "lat": 24.1573158,
+   "lon": 120.6667607,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:30停售；逢假日週一照開",
+   "parking": "三處停車場，持票有優惠",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "會動的恐龍、太空和人體一次看個夠的科學博物館，旁邊還有熱帶雨林溫室植物園。",
+   "tripLine": "恐龍叫了一聲，全家抱在一起，只有妹妹問牠叫什麼名字。",
+   "sources": [
+    "https://www.nmns.edu.tw/ch/visit/hours/",
+    "https://www.nmns.edu.tw/ch/visit/traffic/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-gaomei",
+   "name": "高美濕地",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "臺中市",
+   "district": "清水區",
+   "road": "美堤街",
+   "lat": 24.3118699,
+   "lon": 120.551175,
+   "hoursNote": "木棧道看潮汐開放，日落前到",
+   "parking": "美堤街沿路有停車場",
+   "tags": [
+    "免費"
+   ],
+   "intro": "走上木棧道，腳下是螃蟹，前面是風車和夕陽，水面會把天空整個倒過來。",
+   "tripLine": "螃蟹橫著走，爸爸也橫著走，最後大家都橫著走。",
+   "sources": [
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001112&id=R117",
+    "https://gaomei.com.tw/gaomei-wetland/opening-hours/",
+    "https://gaomei.com.tw/faq/traffic-parking/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-pier2",
+   "name": "駁二藝術特區",
+   "category": "photo",
+   "interests": [
+    "exhibit",
+    "shopping"
+   ],
+   "city": "高雄市",
+   "district": "鹽埕區",
+   "road": "大勇路1號",
+   "lat": 22.619526,
+   "lon": 120.2816179,
+   "hours": {
+    "mon": "10:00-18:00",
+    "tue": "10:00-18:00",
+    "wed": "10:00-18:00",
+    "thu": "10:00-18:00",
+    "fri": "10:00-20:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-20:00"
+   },
+   "hoursNote": "國定假日開到20:00；除夕休",
+   "mrt": "鹽埕埔站 1 號出口",
+   "walkFromMRT": 5,
+   "tags": [
+    "免費"
+   ],
+   "intro": "港邊的舊倉庫變成藝術園區，到處都是大型裝置，走到哪裡拍到哪裡。",
+   "tripLine": "哥哥說他是藝術品，站了五分鐘，真的有人來拍。",
+   "sources": [
+    "https://pier2.khcc.gov.tw/",
+    "https://pier2.khcc.gov.tw/transport/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-chimei",
+   "name": "奇美博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "park"
+   ],
+   "city": "臺南市",
+   "district": "仁德區",
+   "road": "文華路二段66號",
+   "lat": 22.9344589,
+   "lon": 120.226462,
+   "hours": {
+    "mon": "09:30-17:30",
+    "tue": "09:30-17:30",
+    "wed": "closed",
+    "thu": "09:30-17:30",
+    "fri": "09:30-17:30",
+    "sat": "09:30-17:30",
+    "sun": "09:30-17:30"
+   },
+   "hoursNote": "16:30停售；戶外園區到18:30",
+   "mrt": "台鐵保安站",
+   "parking": "館區有多處停車場",
+   "price": "常設展200元",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "像歐洲宮殿的博物館，裡面有名畫、樂器和動物標本，戶外園區免費參觀。",
+   "tripLine": "到了宮殿門口，爸爸堅持大家要叫他國王。",
+   "sources": [
+    "https://www.chimeimuseum.org/visit",
+    "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
+   ],
+   "checked": "2026-12-25"
+  }
+ ],
+ "removed": []
 }
