@@ -2296,6 +2296,39 @@
     "https://www.taiwan.net.tw/m1.aspx?id=147&sNo=0001119"
    ],
    "checked": "2026-12-25"
+  },
+  {
+   "id": "place-xitou",
+   "name": "溪頭自然教育園區",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "南投縣",
+   "district": "鹿谷鄉",
+   "road": "森林巷9號",
+   "lat": 23.674517,
+   "lon": 120.79725,
+   "hours": {
+    "mon": "07:00-17:00",
+    "tue": "07:00-17:00",
+    "wed": "07:00-17:00",
+    "thu": "07:00-17:00",
+    "fri": "07:00-17:00",
+    "sat": "07:00-17:00",
+    "sun": "07:00-17:00"
+   },
+   "hoursNote": "17:00後停止入園",
+   "price": "全票250元",
+   "tags": [],
+   "intro": "高高的杉樹和竹林把太陽遮得剛剛好，大學池上的竹橋是一定要走的。",
+   "tripLine": "走過竹橋的時候，水裡也有四個人在走。",
+   "sources": [
+    "https://www.exfo.ntu.edu.tw/xitou/page.php?id=16",
+    "https://www.exfo.ntu.edu.tw/xitou/page.php?id=5",
+    "https://www.taiwan.net.tw/m1.aspx?id=2101&sNo=0001114"
+   ],
+   "checked": "2026-12-26"
   }
  ],
  "removed": []
