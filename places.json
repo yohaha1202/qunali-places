@@ -1925,6 +1925,177 @@
     "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
    ],
    "checked": "2026-12-25"
+  },
+  {
+   "id": "place-taipei-zoo",
+   "name": "臺北市立動物園",
+   "category": "family",
+   "interests": [
+    "nature",
+    "park"
+   ],
+   "city": "臺北市",
+   "district": "文山區",
+   "road": "新光路二段30號",
+   "lat": 24.9953546,
+   "lon": 121.5861491,
+   "hours": {
+    "mon": "09:00-17:00",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:00停止入園；各館週一輪休",
+   "mrt": "動物園站",
+   "price": "全票100元，臺北市民60元",
+   "tags": [
+    "推車友善"
+   ],
+   "intro": "從大貓熊、企鵝到穿山甲，走一整天也看不完，園裡還有遊客列車可以坐。",
+   "tripLine": "大貓熊翻了一個身，我們在外面跟著翻了四個。",
+   "sources": [
+    "https://www.zoo.gov.taipei/cp.aspx?n=7D54CBE2525F75B8",
+    "https://www.laws.taipei.gov.tw/Law/File/0000124923"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-heping-island",
+   "name": "和平島地質公園",
+   "category": "photo",
+   "interests": [
+    "nature",
+    "park"
+   ],
+   "city": "基隆市",
+   "district": "中正區",
+   "road": "平一路360號",
+   "lat": 25.1602959,
+   "lon": 121.7695029,
+   "hours": {
+    "mon": "08:00-18:00",
+    "tue": "08:00-18:00",
+    "wed": "08:00-18:00",
+    "thu": "08:00-18:00",
+    "fri": "08:00-18:00",
+    "sat": "08:00-18:00",
+    "sun": "08:00-18:00"
+   },
+   "hoursNote": "17:00停售；5到10月到19:00",
+   "price": "全票120元",
+   "tags": [],
+   "intro": "蕈狀岩和豆腐岩排在海邊，天氣好的時候，連海都藍得很認真。",
+   "tripLine": "海風好大，爸爸的毛全部往右邊跑。",
+   "sources": [
+    "https://www.hpigeopark.org/hours-admission"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-ntmofa",
+   "name": "國立臺灣美術館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "臺中市",
+   "district": "西區",
+   "road": "五權西路一段2號",
+   "lat": 24.1414905,
+   "lon": 120.663268,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-18:00",
+    "sun": "09:00-18:00"
+   },
+   "hoursNote": "除夕、初一休館",
+   "tags": [
+    "雨天可去",
+    "推車友善",
+    "免費"
+   ],
+   "intro": "不用門票的大美術館，看完畫還有雕塑公園可以散步，也能借娃娃車。",
+   "tripLine": "妹妹問這張畫在畫什麼，爸爸想了很久，說：星期三。",
+   "sources": [
+    "https://www.ntmofa.gov.tw/cp.aspx?n=1420",
+    "https://www.ntmofa.gov.tw/cp.aspx?n=1421"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-sunmoonlake",
+   "name": "日月潭向山",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "南投縣",
+   "district": "魚池鄉",
+   "road": "中山路599號",
+   "lat": 23.8520452,
+   "lon": 120.9021197,
+   "hours": {
+    "mon": "09:00-17:00",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "遊客中心時間；下雨屋頂不開放",
+   "parking": "有停車場",
+   "tags": [],
+   "intro": "兩道彎彎的清水模像手一樣抱著湖，旁邊就是環湖自行車道。",
+   "tripLine": "說好騎車環湖，爸爸騎到第一棵樹就說到了。",
+   "sources": [
+    "https://www.sunmoonlake.gov.tw/attractions/Attractions?A=20&Id=78",
+    "https://www.taiwan.net.tw/m1.aspx?id=412&sNo=0001114"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-nstm",
+   "name": "科學工藝博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "高雄市",
+   "district": "三民區",
+   "road": "九如一路720號",
+   "lat": 22.6415996,
+   "lon": 120.3226858,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:00停售；除夕、初一休館",
+   "price": "全票120元",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "從工業機器到氣候變遷，好幾層樓的科技展覽，還有大銀幕電影院。",
+   "tripLine": "齒輪轉一圈，爸爸的眼睛也轉一圈。",
+   "sources": [
+    "https://www.nstm.gov.tw/",
+    "https://www.nstm.gov.tw/Reference/VisitorInformation/Price.htm",
+    "https://mobile.nstm.gov.tw/Tour?id=2F-1&page=1"
+   ],
+   "checked": "2026-12-25"
   }
  ],
  "removed": []
