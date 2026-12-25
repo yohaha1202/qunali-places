@@ -1,0 +1,21 @@
+[
+  {"venue": "國立臺灣藝術教育館", "hours": "09:00～17:00", "closed": "週一休館", "closedWeekdays": [2], "holidays": "open", "closedDates": ["2027-02-05", "2027-02-06"], "source": "https://www.arte.gov.tw/pro1_exh_vist.asp", "checked": "2026-12-25"},
+  {"venue": "國立歷史博物館", "hours": "10:00～18:00", "closed": "週一休館", "closedWeekdays": [2], "holidays": "open", "closedDates": ["2027-02-05", "2027-02-06"], "source": "https://www.nmh.gov.tw/cp.aspx?n=7145", "checked": "2026-12-25"},
+  {"venue": "臺北當代工藝設計分館", "hours": "09:30～17:30", "closed": "週一休館", "closedWeekdays": [2], "holidays": "open", "closedDates": ["2027-02-05", "2027-02-06"], "source": "https://www.ntcri.gov.tw/home/zh-tw/taipeidesign", "checked": "2026-12-25"},
+  {"title": "托雷多美術館珍藏展", "hours": "11:00～18:00", "source": "https://mediasphere.com.tw/exhibitions/125", "checked": "2026-12-25"},
+  {"venue": "得忌利士洋行", "hours": "10:00～18:00", "closed": "週二休館", "closedWeekdays": [3], "holidays": "open", "closedDates": ["2027-02-05", "2027-02-06"], "source": "https://www.chipolin.org/chipolin-space", "checked": "2026-12-25"},
+  {"venue": "十三行博物館", "hours": "平日 09:30～17:00、假日 09:30～18:00", "closed": "每月第一個週一休館", "closedMonthly": "firstMonday", "holidays": "open", "closedDates": ["2027-02-05", "2027-02-06", "2027-04-07"], "source": "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244537366769376687", "checked": "2026-12-25"},
+  {"venue": "林本源園邸", "hours": "09:00～17:00", "closed": "每月第一個週一休園", "closedMonthly": "firstMonday", "holidays": "open", "closedDates": ["2027-02-05", "2027-02-06"], "source": "https://www.linfamily.ntpc.gov.tw/xmdoc/cont?xsmsid=0G245356561322447606", "checked": "2026-12-25"},
+  {"venue": "新北市立圖書館淡水分館", "hours": "週日、週一 08:30～17:00、其他天 08:30～21:00", "closed": "國定假日休館", "closedMonthly": "lastThursday", "holidays": "closed", "source": "https://www.library.ntpc.gov.tw/singlehtml/be937c4bcb74427ca3d3c8fd5b4704b9", "checked": "2026-12-25"},
+  {"venue": "新北市美術館", "hours": "週二至週五 10:00～17:30、週末 10:00～18:00", "closed": "週一休館", "closedWeekdays": [2], "source": "https://taiwan.net.tw/m1.aspx?id=A12-00627&sNo=0001016", "checked": "2026-12-25"},
+  {"venue": "新莊文化藝術中心", "hours": "09:00～17:00", "closed": "每月第一個週一、國定假日休館", "closedMonthly": "firstMonday", "holidays": "closed", "source": "https://www.culture.ntpc.gov.tw/culture_chi/xmdoc/cont?xsmsid=0G265611134938284113&sid=0G265643700181412833", "checked": "2026-12-25"},
+  {"venue": "朱銘美術館", "hours": "10:00～17:00", "closed": "週一休館", "closedWeekdays": [2], "holidays": "open", "closedDates": ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"], "source": "https://www.juming.org.tw/main/modules/MySpace/index.php?sn=ec&pg=ZC143727", "checked": "2026-12-25"},
+  {"venue": "文山劇場", "hours": "09:00～17:00", "closed": "週一休館", "closedWeekdays": [2], "closedDates": ["2027-02-06"], "source": "https://www.tapo.gov.taipei/News_Content.aspx?n=CEDE938182D9017F&sms=A4E6E8DBA30EF49D&s=57F98784AE94CB2B", "checked": "2026-12-25"},
+  {"venue": "臺北流行音樂中心文化館", "hours": "10:00～18:00", "closed": "週一休館", "closedWeekdays": [2], "closedDates": ["2027-02-05", "2027-02-06"], "source": "https://www.opentix.life/program/1997861121855938561", "checked": "2026-12-25"},
+  {"venue": "郵政博物館", "hours": "09:00～17:00", "closed": "週一休館", "closedWeekdays": [2], "closedDates": ["2027-02-05", "2027-02-06", "2027-02-07"], "source": "https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=141", "checked": "2026-12-25"},
+  {"title": "排球少年!!動畫10週年紀念展", "hours": "10:00～18:00", "closedDates": ["2027-02-05"], "source": "https://www.opentix.life/program/2114976362824007681", "checked": "2026-12-25"},
+  {"title": "膽大黨 Animation Works展", "hours": "10:00～18:00", "closedDates": ["2027-02-05"], "source": "https://www.opentix.life/program/2117081547899428865", "checked": "2026-12-25"},
+  {"title": "早午餐兄弟BRUNCH CAFÉ", "hours": "11:00～19:00", "source": "https://www.huashan1914.com/exhibition/%E6%97%A9%E5%8D%88%E9%A4%90%E5%85%84%E5%BC%9FBRUNCH%20CAF%C3%89%20%E6%94%BE%E7%A9%BA%E6%89%80", "checked": "2026-12-25"},
+  {"title": "最強台灣媽", "hours": "10:00～18:00", "source": "https://www.opentix.life/program/2115274531652624385", "checked": "2026-12-25"},
+  {"title": "流光藝境", "hours": "10:00～21:00", "closedDates": ["2027-02-05"], "source": "https://www.opentix.life/program/2112542232877936641", "checked": "2026-12-25"}
+]
