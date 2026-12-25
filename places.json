@@ -2264,6 +2264,38 @@
     "https://tourism.chcg.gov.tw/AttractionsContent.aspx?id=152&chk=a85eda86-370a-434e-b612-b04b3dc848ab"
    ],
    "checked": "2026-12-25"
+  },
+  {
+   "id": "place-anping-fort",
+   "name": "安平古堡",
+   "category": "photo",
+   "interests": [
+    "oldStreet",
+    "exhibit"
+   ],
+   "city": "臺南市",
+   "district": "安平區",
+   "road": "國勝路82號",
+   "lat": 23.0016115,
+   "lon": 120.1605683,
+   "hours": {
+    "mon": "10:00-17:10",
+    "tue": "10:00-17:10",
+    "wed": "10:00-17:10",
+    "thu": "10:00-17:10",
+    "fri": "10:00-17:10",
+    "sat": "10:00-17:10",
+    "sun": "10:00-17:10"
+   },
+   "price": "全票70元，臺南市民免費",
+   "tags": [],
+   "intro": "紅磚平台上站著一座白色瞭望塔，旁邊還留著很久以前的老城牆。",
+   "tripLine": "爸爸說要守住城堡，守到一半就去買豆花了。",
+   "sources": [
+    "https://www.twtainan.net/zh-tw/attractions/detail/671/",
+    "https://www.taiwan.net.tw/m1.aspx?id=147&sNo=0001119"
+   ],
+   "checked": "2026-12-25"
   }
  ],
  "removed": []
