@@ -2199,6 +2199,71 @@
     "https://www.taiwan.net.tw/m1.aspx?id=2242&sNo=0001122"
    ],
    "checked": "2026-12-25"
+  },
+  {
+   "id": "place-ncfta-yilan",
+   "name": "傳藝中心宜蘭園區",
+   "category": "photo",
+   "interests": [
+    "oldStreet",
+    "handsOn"
+   ],
+   "city": "宜蘭縣",
+   "district": "五結鄉",
+   "road": "季新村五濱路二段201號",
+   "lat": 24.685587,
+   "lon": 121.82405,
+   "hours": {
+    "mon": "09:00-18:00",
+    "tue": "09:00-18:00",
+    "wed": "09:00-18:00",
+    "thu": "09:00-18:00",
+    "fri": "09:00-18:00",
+    "sat": "09:00-18:00",
+    "sun": "09:00-18:00"
+   },
+   "hoursNote": "夜間延長看官網公告",
+   "price": "普通票150元",
+   "tags": [],
+   "intro": "紅磚老街裡有工藝、手作和戲可以看，逛累了還能坐渡船吹吹風。",
+   "tripLine": "看完戲回家，每個人走路都還在踏台步。",
+   "sources": [
+    "https://www.px-sunmake.org.tw/info",
+    "https://www.taiwan.net.tw/m1.aspx?id=6679&sNo=0001106",
+    "https://www.px-sunmake.org.tw/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "place-lukang",
+   "name": "鹿港老街",
+   "category": "photo",
+   "interests": [
+    "oldStreet"
+   ],
+   "city": "彰化縣",
+   "district": "鹿港鎮",
+   "road": "瑤林街、埔頭街",
+   "lat": 24.055906,
+   "lon": 120.43289,
+   "hours": {
+    "mon": "10:00-18:00",
+    "tue": "10:00-18:00",
+    "wed": "10:00-18:00",
+    "thu": "10:00-18:00",
+    "fri": "10:00-18:00",
+    "sat": "10:00-18:00",
+    "sun": "10:00-18:00"
+   },
+   "hoursNote": "各店家時間不一",
+   "tags": [],
+   "intro": "彎彎的紅磚小巷和老房子，走慢一點，每個轉角都可以拍一張。",
+   "tripLine": "巷子窄窄的，爸爸吸了三次氣才走出來。",
+   "sources": [
+    "https://www.taiwan.net.tw/m1.aspx?id=C100_441&sNo=0001016",
+    "https://tourism.chcg.gov.tw/AttractionsContent.aspx?id=152&chk=a85eda86-370a-434e-b612-b04b3dc848ab"
+   ],
+   "checked": "2026-12-25"
   }
  ],
  "removed": []
