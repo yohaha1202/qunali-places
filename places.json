@@ -2329,6 +2329,274 @@
     "https://www.taiwan.net.tw/m1.aspx?id=2101&sNo=0001114"
    ],
    "checked": "2026-12-26"
+  },
+  {
+   "id": "place-flyingcow",
+   "name": "飛牛牧場",
+   "category": "family",
+   "interests": [
+    "nature",
+    "handsOn"
+   ],
+   "city": "苗栗縣",
+   "district": "通霄鎮",
+   "road": "南和里166號",
+   "lat": 24.441321,
+   "lon": 120.74131,
+   "hours": {
+    "mon": "08:00-19:00",
+    "tue": "08:00-19:00",
+    "wed": "08:00-19:00",
+    "thu": "08:00-19:00",
+    "fri": "08:00-19:00",
+    "sat": "08:00-19:00",
+    "sun": "08:00-19:00"
+   },
+   "parking": "小客車50元",
+   "price": "全票280元",
+   "tags": [
+    "尿布台",
+    "寵物友善"
+   ],
+   "intro": "大片草地上有乳牛和小鴨，可以餵小牛喝奶，門票還能換一杯乳製品。",
+   "tripLine": "小牛喝完奶打了一個嗝，爸爸也跟著打了一個。",
+   "sources": [
+    "https://www.flyingcow.com.tw/information/index.php?index_id=1",
+    "https://www.flyingcow.com.tw/information/index.php?index_id=3",
+    "https://www.flyingcow.com.tw/diy/index.php?index_m_id=2",
+    "https://www.flyingcow.com.tw/information/index.php?index_id=6",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=R109"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-hakka-museum",
+   "name": "臺灣客家文化館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "苗栗縣",
+   "district": "銅鑼鄉",
+   "road": "九湖村銅科南路6號",
+   "lat": 24.462385,
+   "lon": 120.77124,
+   "hours": {
+    "mon": "09:00-17:00",
+    "tue": "closed",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:50停止入館；週二遇連假照開",
+   "parking": "小客車122格，50元/次",
+   "price": "免費",
+   "tags": [
+    "雨天可去",
+    "推車友善",
+    "免費"
+   ],
+   "intro": "不用門票的大展館，有兒童館和客家生活展覽，下雨天也能慢慢逛。",
+   "tripLine": "爸爸說擂茶很簡單，後來整張臉都是綠的。",
+   "sources": [
+    "https://thcdc.hakka.gov.tw/1240/1241/1242/1243/110119/post",
+    "https://thcdc.hakka.gov.tw/1240/1241/1242/1246/1639/post",
+    "https://thcdc.hakka.gov.tw/1240/1241/1242/1244/123351/post",
+    "https://thcdc.hakka.gov.tw/1240/1241/1242/1247/1662/post",
+    "https://thcdc.hakka.gov.tw/1240/1241/1242/1250/112135/post",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00388"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-nanzhuang",
+   "name": "南庄老街",
+   "category": "photo",
+   "interests": [
+    "oldStreet"
+   ],
+   "city": "苗栗縣",
+   "district": "南庄鄉",
+   "road": "桂花巷",
+   "lat": 24.599318,
+   "lon": 120.99928,
+   "hoursNote": "老街全面開放，店家時間不一",
+   "tags": [],
+   "intro": "山城裡的小巷子，一路都是桂花湯圓和客家點心，走幾步就想停下來吃。",
+   "tripLine": "說好一人一碗湯圓，爸爸的那碗一直見底。",
+   "sources": [
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00259"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-chiayi-art-museum",
+   "name": "嘉義市立美術館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "嘉義市",
+   "district": "西區",
+   "road": "廣寧街101號",
+   "lat": 23.476819,
+   "lon": 120.44088,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:30停售",
+   "parking": "館方無停車場，附近有收費停車場",
+   "price": "全票50元，嘉義市民免費",
+   "tags": [
+    "雨天可去",
+    "推車友善"
+   ],
+   "intro": "圓弧轉角的老房子配上玻璃新館，還有讓小朋友邊玩邊看的藝術區。",
+   "tripLine": "我們坐在院子裡看房子，房子也彎彎地看著我們。",
+   "sources": [
+    "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13504",
+    "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13505",
+    "https://chiayiartmuseum.chiayi.gov.tw/News_Content.aspx?n=13516&s=940132",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001117&id=A12-00484"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-sicao",
+   "name": "四草綠色隧道",
+   "category": "photo",
+   "interests": [
+    "nature"
+   ],
+   "city": "臺南市",
+   "district": "安南區",
+   "road": "大眾路360號",
+   "lat": 23.01959,
+   "lon": 120.13633,
+   "hours": {
+    "mon": "08:00-16:00",
+    "tue": "08:00-16:00",
+    "wed": "08:00-16:00",
+    "thu": "08:00-16:00",
+    "fri": "08:00-16:00",
+    "sat": "08:00-16:00",
+    "sun": "08:00-16:00"
+   },
+   "tags": [],
+   "intro": "坐船慢慢開進紅樹林，樹在頭上手牽手，水裡還有一條一樣的隧道。",
+   "tripLine": "船伕說低頭，爸爸低得太認真，下船才抬起來。",
+   "sources": [
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001119&id=A12-00487",
+    "https://www.4grass.com/page.asp?orcaid={303DC2B3-C13A-4185-9871-6D98870888A4}"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-victory-village",
+   "name": "勝利星村",
+   "category": "photo",
+   "interests": [
+    "oldStreet",
+    "shopping"
+   ],
+   "city": "屏東縣",
+   "district": "屏東市",
+   "road": "青島街106號",
+   "lat": 22.678632,
+   "lon": 120.48449,
+   "hoursNote": "遊客中心9至17時，週二休；店家時間不一",
+   "parking": "園區有停車場",
+   "tags": [],
+   "intro": "一排排日式老房子變成小店，大樹下慢慢走，看到喜歡的就進去坐坐。",
+   "tripLine": "每一間院子都好像我們家，爸爸走進去三次。",
+   "sources": [
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=A12-00501"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-green-world",
+   "name": "綠世界生態農場",
+   "category": "family",
+   "interests": [
+    "nature",
+    "park"
+   ],
+   "city": "新竹縣",
+   "district": "北埔鄉",
+   "road": "大湖村尾隘子7鄰20號",
+   "lat": 24.698809,
+   "lon": 121.07109,
+   "hours": {
+    "mon": "08:30-17:30",
+    "tue": "08:30-17:30",
+    "wed": "08:30-17:30",
+    "thu": "08:30-17:30",
+    "fri": "08:30-17:30",
+    "sat": "08:30-17:30",
+    "sun": "08:30-17:30"
+   },
+   "hoursNote": "16:00停售",
+   "price": "全票440元",
+   "tags": [],
+   "intro": "一座山谷裡住著天鵝、草泥馬和好多鳥，還能走進空中步道看雨林。",
+   "tripLine": "鵜鶘的嘴巴好大，爸爸比了一下，還差一點點。",
+   "sources": [
+    "https://www.green-world.com.tw/ticket.php",
+    "https://www.green-world.com.tw/",
+    "https://www.green-world.com.tw/guide1.php",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001108&id=A12-00298"
+   ],
+   "checked": "2026-12-26"
+  },
+  {
+   "id": "place-redbarn",
+   "name": "紅頂穀創",
+   "category": "rainy",
+   "interests": [
+    "handsOn",
+    "exhibit"
+   ],
+   "city": "高雄市",
+   "district": "左營區",
+   "road": "民族一路709號",
+   "lat": 22.676027,
+   "lon": 120.31715,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:00停止入園；週一遇連假照開",
+   "parking": "有地下停車場",
+   "price": "全票100元，DIY 160元起",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "看得到產線的穀物工廠，能自己推石磨做沖泡包，還有好多畫滿牆的房間。",
+   "tripLine": "石磨轉了一百圈，爸爸也跟著轉了一百圈。",
+   "sources": [
+    "https://www.redbarn709.com/about.php?id=24419",
+    "https://www.redbarn709.com/about.php?id=24420",
+    "https://www.redbarn709.com/fun.php?id=24423",
+    "https://www.redbarn709.com/environment.php",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00615"
+   ],
+   "checked": "2026-12-26"
   }
  ],
  "removed": []
