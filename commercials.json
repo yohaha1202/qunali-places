@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "commercials": [
+  {
+   "id": "giraffe",
+   "lines": [
+    "想長高？相信專業。",
+    "一天一瓶，一路高到底。",
+    "有效。"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-giraffe-1.jpg",
+    "tv-ad-giraffe-2.jpg",
+    "tv-ad-giraffe-3.jpg"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "sloth",
+   "lines": [
+    "累了嗎？我懂。",
+    "一口，立刻清醒。",
+    "效果因動物而異。"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-sloth-1.jpg",
+    "tv-ad-sloth-2.jpg",
+    "tv-ad-sloth-3.jpg"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "snake",
+   "lines": [
+    "我沒有腰，但我很懂腰帶。",
+    "貼合每一種腰。",
+    "腰帶沒問題，是腰的問題。"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-snake-1.jpg",
+    "tv-ad-snake-2.jpg",
+    "tv-ad-snake-3.jpg"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "mole",
+   "lines": [
+    "護眼，請聽專業的。",
+    "看，是不是亮多了？",
+    "這位客人，您說對吧？"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-mole-1.jpg",
+    "tv-ad-mole-2.jpg",
+    "tv-ad-mole-3.jpg"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "rooster",
+   "lines": [
+    "睡不好？換顆枕頭。",
+    "一覺到天亮。",
+    "還附鬧鐘。"
+   ],
+   "ink": "cream",
+   "pictures": [
+    "tv-ad-rooster-1.jpg",
+    "tv-ad-rooster-2.jpg",
+    "tv-ad-rooster-3.jpg"
+   ],
+   "revision": 1
+  }
+ ]
+}
