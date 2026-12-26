@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<title>去哪狸的邀請</title>
+<meta property="og:title" content="去哪狸的邀請">
+<meta property="og:description" content="點這裡打開去哪狸">
+<meta property="og:image" content="https://yohaha1202.github.io/qunali-places/icon.png">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 28px 20px; background: #f3cb91; color: #5c3d29; font: 18px/1.6 "Huninn", "jf-openhuninn-2.0", ui-rounded, "PingFang TC", "Noto Sans TC", sans-serif; -webkit-text-size-adjust: 100%; }
+main { position: relative; width: 100%; max-width: 380px; padding: 40px 24px 26px; text-align: center; background: #fffaed; border: 2.5px solid #704a2b; border-radius: 22px 17px 24px 16px / 17px 24px 16px 22px; box-shadow: 2px 6px 12px rgba(74, 52, 40, .3); }
+main::before { content: ""; position: absolute; top: -10px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: radial-gradient(circle at 35% 32%, #fff 0 14%, #e6786b 18%); border: 1px solid #704a2b; }
+img { width: 96px; height: 96px; border-radius: 22px; }
+h1 { margin: 14px 0 22px; font-size: 24px; line-height: 1.4; overflow-wrap: anywhere; font-weight: 600; }
+p { margin: 14px 0 0; }
+.button { display: block; width: 100%; margin-top: 12px; padding: 13px 16px; font: inherit; font-size: 20px; color: #5c3d29; text-decoration: none; background: #fff6da; border: 2.5px solid #704a2b; border-radius: 16px 20px 15px 19px / 19px 15px 20px 16px; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.main { color: #fff; background: #9e542e; }
+.button:active { transform: translateY(1px); }
+.small { font-size: 16px; }
+.whole { white-space: nowrap; }
+#code { font: 600 20px/1.4 ui-monospace, Menlo, monospace; letter-spacing: .04em; -webkit-user-select: all; user-select: all; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+<img src="icon.png" alt="">
+<h1 id="title">邀請你加入去哪狸的共用</h1>
+<a id="join" class="button main" hidden>打開去哪狸</a>
+<a class="button" id="store" href="https://apps.apple.com/tw/app/id6851919804">App Store 下載</a>
+<p id="after" class="small" hidden>下載好後，再點一次朋友給的連結</p>
+<div id="help" hidden>
+<p id="browser" class="small">打不開的話，選單裡按「用瀏覽器開啟」</p>
+<p class="small">也可以在「設定」→「帳號管理」→<span class="whole">「共用」輸入邀請碼</span></p>
+<p id="code"></p>
+<button id="copy" class="button" type="button">複製邀請碼</button>
+</div>
+<p id="missing" class="small" hidden>連結不完整，請朋友再傳一次</p>
+<noscript><p class="small">請用 Safari 打開這個連結</p></noscript>
+</main>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); }
+  var agent = navigator.userAgent, inside = /Line\/|FBAN|FBAV|FB_IAB|Messenger|Instagram|MicroMessenger/i.test(agent)
+  var limit = 40
+  // Anybody can write a link, so a name in it is one short line of plain text and nothing else.
+  function told(parts, key) {
+    var found = parts.filter(function (part) { return part.indexOf(key + '=') === 0 })[0], text = ''
+    try { text = decodeURIComponent((found || '').slice(key.length + 1)) } catch (error) {}
+    return Array.from(text.replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u061c\u200b\u200c\u200e\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').trim()).slice(0, limit).join('')
+  }
+  function show() {
+    // Behind the #, so none of it is ever sent to the server of this page.
+    var parts = (location.hash || '').slice(1).split('&'), code = parts[0].toUpperCase()
+    var isCode = /^[0-9A-Z]{4,64}$/.test(code), by = told(parts, 'by'), name = told(parts, 'name'), group = told(parts, 'group')
+    $('title').textContent = isCode && name ? (by ? by + ' ' : '') + '邀請你加入去哪狸的「' + name + '」' : '邀請你加入去哪狸的共用'
+    $('join').hidden = $('after').hidden = !isCode
+    $('missing').hidden = isCode
+    $('help').hidden = !(isCode && inside)
+    $('browser').hidden = !inside
+    if (!isCode) return
+    $('join').href = 'qunali://join?code=' + code + [['by', by], ['name', name], ['group', group]].map(function (pair) {
+      return pair[1] ? '&' + pair[0] + '=' + encodeURIComponent(pair[1]) : ''
+    }).join('')
+    $('code').textContent = code.replace(/(.{4})(?=.)/g, '$1 ')
+    $('copy').onclick = function () { copy(code) }
+  }
+  function copy(code) {
+    var done = function () { $('copy').textContent = '已複製' }
+    var old = function () {
+      var field = document.createElement('textarea')
+      field.value = code; field.readOnly = true; field.style.cssText = 'position:fixed;top:0;opacity:0'
+      document.body.appendChild(field); field.select(); field.setSelectionRange(0, code.length)
+      if (document.execCommand('copy')) done()
+      field.remove()
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(done, old); else old()
+  }
+  // Nothing says whether the app opened. If this page is still in sight, it probably did not.
+  $('join').addEventListener('click', function () {
+    setTimeout(function () { if (!document.hidden) $('help').hidden = false }, 1800)
+  })
+  addEventListener('hashchange', show)
+  show()
+})()
+</script>
+</body>
+</html>
