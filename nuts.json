@@ -1,0 +1,11 @@
+{
+  "perJob": 150,
+  "perDay": 10,
+  "perAd": 5,
+  "adsPerDay": 2,
+  "perOuting": 20,
+  "small": 30,
+  "medium": 60,
+  "large": 120,
+  "huge": 150
+}
