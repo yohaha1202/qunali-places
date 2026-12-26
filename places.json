@@ -2597,6 +2597,40 @@
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00615"
    ],
    "checked": "2026-12-26"
+  },
+  {
+   "id": "place-gongweixu-tunnel",
+   "name": "功維敘隧道",
+   "category": "photo",
+   "interests": [
+    "nature",
+    "oldStreet"
+   ],
+   "city": "苗栗縣",
+   "district": "苗栗市",
+   "road": "貓裏山公園旁",
+   "lat": 24.554356,
+   "lon": 120.81096,
+   "hours": {
+    "mon": "05:00-20:00",
+    "tue": "05:00-20:00",
+    "wed": "05:00-20:00",
+    "thu": "05:00-20:00",
+    "fri": "05:00-20:00",
+    "sat": "05:00-20:00",
+    "sun": "05:00-20:00"
+   },
+   "hoursNote": "旅客服務中心週一休",
+   "parking": "籃球場停車場150格",
+   "tags": [],
+   "intro": "百年的紅磚火車隧道，裡面燈光會變色，外面是樹很多的步道。",
+   "tripLine": "隧道裡的燈一直變色，爸爸也跟著變了七個顏色。",
+   "sources": [
+    "https://tunnel.work.idv.tw/news_show.php?id=59",
+    "https://tunnel.work.idv.tw/news_show.php?id=25",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00394"
+   ],
+   "checked": "2026-12-26"
   }
  ],
  "removed": []
