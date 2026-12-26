@@ -2631,6 +2631,40 @@
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00394"
    ],
    "checked": "2026-12-26"
+  },
+  {
+   "id": "place-hsinchu-glass",
+   "name": "玻璃工藝博物館",
+   "category": "rainy",
+   "interests": [
+    "exhibit"
+   ],
+   "city": "新竹市",
+   "district": "東區",
+   "road": "東大路一段2號",
+   "lat": 24.801313,
+   "lon": 120.97811,
+   "hours": {
+    "mon": "closed",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "16:30停止入館；春節、選舉日休",
+   "price": "全票50元，新竹市民免費",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "新竹公園裡的老房子，裝滿亮晶晶的玻璃作品，看完還能去公園散步。",
+   "tripLine": "爸爸忙著看玻璃魚，沒發現尾巴頂到花瓶了。",
+   "sources": [
+    "https://culture.hccg.gov.tw/ch/home.jsp?id=164&parentpath=0,145,146",
+    "https://www.taiwan.net.tw/m1.aspx?sNo=0001109&id=5486"
+   ],
+   "checked": "2026-12-26"
   }
  ],
  "removed": []
