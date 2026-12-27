@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8HKTQH5JM9.com.phoebe.qunali"],
+        "components": [
+          { "/": "/join" },
+          { "/": "/join.html" }
+        ]
+      }
+    ]
+  }
+}
