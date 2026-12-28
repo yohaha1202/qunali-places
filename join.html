@@ -12,9 +12,16 @@
 <meta property="og:image" content="https://qunaliapp.com/icon.png">
 <style>
 * { box-sizing: border-box; }
-body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 28px 20px; background: #f3cb91; color: #5c3d29; font: 18px/1.6 "Huninn", "jf-openhuninn-2.0", ui-rounded, "PingFang TC", "Noto Sans TC", sans-serif; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; justify-content: center; padding: 56px 20px 28px; background: #f3cb91; color: #5c3d29; font: 18px/1.6 "Huninn", "jf-openhuninn-2.0", ui-rounded, "PingFang TC", "Noto Sans TC", sans-serif; -webkit-text-size-adjust: 100%; }
 main { position: relative; width: 100%; max-width: 380px; padding: 40px 24px 26px; text-align: center; background: #fffaed; border: 2.5px solid #704a2b; border-radius: 22px 17px 24px 16px / 17px 24px 16px 22px; box-shadow: 2px 6px 12px rgba(74, 52, 40, .3); }
-main::before { content: ""; position: absolute; top: -10px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: radial-gradient(circle at 35% 32%, #fff 0 14%, #e6786b 18%); border: 1px solid #704a2b; }
+body { isolation: isolate; }
+main::before, main::after { content: ""; position: absolute; z-index: -1; top: -42.8px; width: 62px; height: 59px; background: url(invite-ear.png) center / 100% 100% no-repeat; }
+main::before { left: 26px; }
+main::after { right: 26px; transform: scaleX(-1); }
+.tail { position: absolute; z-index: -1; right: -15px; bottom: -43.7px; width: 112px; height: 67px; background: url(invite-tail.png) center / 100% 100% no-repeat; filter: drop-shadow(1px 3px 3px rgba(74, 52, 40, .3)); }
+.hand { position: absolute; top: 146px; left: -18.7px; width: 31px; height: 45px; background: url(invite-hand.png) center / 100% 100% no-repeat; filter: drop-shadow(1px 3px 3px rgba(74, 52, 40, .3)); }
+.hand + .hand { left: auto; right: -18.7px; transform: scaleX(-1); }
+.nose { position: absolute; top: -17px; left: 50%; width: 44px; height: 32px; margin-left: -22px; background: url(invite-nose.png) center / 100% 100% no-repeat; }
 img { width: 96px; height: 96px; border-radius: 22px; }
 h1, p { text-wrap: balance; }
 h1 { margin: 14px 0 18px; font-size: 24px; line-height: 1.4; overflow-wrap: anywhere; font-weight: 600; }
@@ -24,6 +31,8 @@ p { margin: 14px 0 0; overflow-wrap: anywhere; }
 .main { color: #fff; background: #9e542e; }
 .button:active { transform: translateY(1px); }
 .small { font-size: 16px; }
+#after { margin: 16px -14px 0; font-size: clamp(11px, calc((100vw - 65px) / 21.9), 16px); line-height: 1.5; letter-spacing: .06em; white-space: nowrap; text-wrap: initial; color: #704a2b; }
+#after b { display: block; margin-bottom: .35em; font-weight: inherit; }
 .whole { white-space: nowrap; }
 #code { font: 600 20px/1.4 ui-monospace, Menlo, monospace; letter-spacing: .04em; -webkit-user-select: all; user-select: all; }
 [hidden] { display: none !important; }
@@ -31,12 +40,15 @@ p { margin: 14px 0 0; overflow-wrap: anywhere; }
 </head>
 <body>
 <main>
+<i class="nose"></i>
+<i class="tail"></i>
+<i class="hand"></i><i class="hand"></i>
 <img src="icon.png" alt="">
 <h1 id="title">邀請你加入共用</h1>
 <p id="about" hidden></p>
 <a id="join" class="button main" hidden>打開去哪狸</a>
 <a class="button" id="store" href="https://apps.apple.com/tw/app/id6851919804">App Store 下載</a>
-<p id="after" class="small" hidden>下載好後打開 App，貼上連結就能加入<br>也可以再點一次朋友給的連結</p>
+<p id="after" class="small" hidden><b>還沒安裝去哪狸嗎？</b>下載完成後，再點一次朋友傳來的邀請連結，<br>就能加入囉！</p>
 <div id="help" hidden>
 <p id="browser" class="small">打不開的話，選單裡按「用瀏覽器開啟」</p>
 <p class="small">也可以在「設定」→<span class="whole">「帳號管理」→</span><span class="whole">「我有邀請碼」</span>輸入</p>
