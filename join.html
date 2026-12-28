@@ -60,30 +60,45 @@ p { margin: 14px 0 0; overflow-wrap: anywhere; }
   var $ = function (id) { return document.getElementById(id); }
   var agent = navigator.userAgent, inside = /Line\/|FBAN|FBAV|FB_IAB|Messenger|Instagram|MicroMessenger/i.test(agent)
   var limit = 40
-  // Anybody can write a link, so a name in it is one short line of plain text and nothing else.
-  function told(parts, key) {
-    var found = parts.filter(function (part) { return part.indexOf(key + '=') === 0 })[0], text = ''
-    try { text = decodeURIComponent((found || '').slice(key.length + 1)) } catch (error) {}
-    return Array.from(text.replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u061c\u200b\u200c\u200e\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').trim()).slice(0, limit).join('')
+  // This key may be known to everyone, the app carries it too.
+  var server = 'https://hgjdvzdhddjxupfagdzj.supabase.co/rest/v1/rpc/look_at_invite', key = 'sb_publishable_cncFKpgfpTvgDkBpqz8UAQ_Efig9sIE'
+  // People name themselves and their groups, so a name is one short line of plain text and nothing else.
+  function plain(text) {
+    return Array.from(String(text || '').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u061c\u200b\u200c\u200e\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').trim()).slice(0, limit).join('')
   }
-  function show() {
-    // Behind the #, so none of it is ever sent to the server of this page.
-    var parts = (location.hash || '').slice(1).split('&'), code = parts[0].toUpperCase()
-    var isCode = /^[0-9A-Z]{4,64}$/.test(code), by = told(parts, 'by'), name = told(parts, 'name'), group = told(parts, 'group')
-    $('title').textContent = isCode ? by + '邀請你加入' + (name ? ' ' + name : '共用') : '哎呀！這張邀請卡好像失效了 🌳'
-    $('about').textContent = '請麻煩' + (by ? ' ' + by + ' ' : '朋友') + '重新邀請'
-    $('about').hidden = isCode
-    $('join').hidden = $('after').hidden = !isCode
-    $('help').hidden = !(isCode && inside)
+  function name(by, group) { $('title').textContent = by + '邀請你加入' + (group ? ' ' + group : '共用') }
+  function say(isGood) {
+    if (isGood) name('', ''); else $('title').textContent = '哎呀！這張邀請卡好像失效了 🌳'
+    $('about').textContent = '請麻煩朋友重新邀請'
+    $('about').hidden = isGood
+    $('join').hidden = $('after').hidden = !isGood
+    $('help').hidden = !(isGood && inside)
     $('browser').hidden = !inside
+  }
+  // Without an answer the card stays without names, and the app finds out the rest.
+  function look(code) {
+    if (!window.fetch) return
+    fetch(server, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: key }, body: JSON.stringify({ p_code: code }) })
+      .then(function (answer) { return answer.ok ? answer.json() : undefined })
+      .then(function (told) {
+        if (told === undefined || code !== asked) return
+        if (told) name(plain(told.by), plain(told.group)); else say(false)
+      }).catch(function () {})
+  }
+  var asked
+  function show() {
+    // Behind the #, so none of it is ever sent to the server of this page. Links from before carry names too, which anybody could have written, so they are not shown.
+    var parts = (location.hash || '').slice(1).split('&'), code = parts[0].toUpperCase()
+    var isCode = /^[0-9A-Z]{4,64}$/.test(code), group = (parts.filter(function (part) { return /^group=[0-9a-f]{8}$/.test(part) })[0] || '')
+    asked = code
+    say(isCode)
     if (!isCode) return
-    $('join').href = 'qunali://join?code=' + code + [['by', by], ['name', name], ['group', group]].map(function (pair) {
-      return pair[1] ? '&' + pair[0] + '=' + encodeURIComponent(pair[1]) : ''
-    }).join('')
+    $('join').href = 'qunali://join?code=' + code + (group && '&' + group)
     $('code').textContent = code.replace(/(.{4})(?=.)/g, '$1 ')
     $('copy').onclick = function () { copy(code, function () { $('copy').textContent = '已複製' }) }
     // Whoever has to get the app first finds the invitation again by pasting it there.
     $('store').onclick = function () { copy(location.href, function () {}) }
+    look(code)
   }
   function copy(text, done) {
     var old = function () {
