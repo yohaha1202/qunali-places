@@ -38,7 +38,14 @@
    "checked": "2026-12-24",
    "tripLine": "坐了三次一樣的，因為第一次閉著眼睛。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -77,7 +84,13 @@
    "checked": "2026-12-24",
    "tripLine": "摸了靜電球，全家變成四朵蒲公英。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -105,7 +118,13 @@
    "checked": "2026-12-24",
    "tripLine": "爸爸坐滑索，屁股一路拖到底。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -143,7 +162,13 @@
    "checked": "2026-12-24",
    "tripLine": "爸爸揮棒很帥，球還在原地。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -181,7 +206,13 @@
    "checked": "2026-12-24",
    "tripLine": "蝴蝶停在爸爸鼻子上，他好久都不敢呼吸。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -213,7 +244,14 @@
    "checked": "2026-12-24",
    "tripLine": "從最高的地方滑下來，叫最大聲的是大人。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -257,7 +295,13 @@
    "checked": "2026-12-24",
    "tripLine": "挖了一下午，挖出爸爸不見的眼鏡。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -302,9 +346,16 @@
     "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J151645318736764443"
    ],
    "checked": "2026-12-24",
-   "tripLine": "爸爸的碗塌掉了，背後還多了一排小手印。",
+   "tripLine": "爸爸的花瓶站到一半，自己彎腰了。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -342,7 +393,14 @@
    "checked": "2026-12-24",
    "tripLine": "在池塘邊看了好久，鳥不動，我們也不動。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -383,7 +441,14 @@
    "checked": "2026-12-24",
    "tripLine": "看了好多寶物，最記得的還是餓。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -425,7 +490,14 @@
    "checked": "2026-12-24",
    "tripLine": "站在一張畫前面想了很久，結論是：很大張。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -465,9 +537,16 @@
     "https://www.ntm.gov.tw/News_Toggle.aspx?n=5630&sms=14311"
    ],
    "checked": "2026-12-24",
-   "tripLine": "爸爸說他是火車頭，開到一半就沒力了。",
+   "tripLine": "爸爸說要當站長，哨子一吹，大家都摀住耳朵。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -505,7 +584,13 @@
    "checked": "2026-12-24",
    "tripLine": "房子好小，冰箱好小，裡面的蛋糕也好小。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -544,7 +629,14 @@
    "checked": "2026-12-24",
    "tripLine": "我們都很安靜，最大聲的是爸爸打呼。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -583,9 +675,16 @@
     "https://ntcart.museum/info.aspx"
    ],
    "checked": "2026-12-24",
-   "tripLine": "房子長得像蘆葦，爸爸學了一下就閃到腰。",
+   "tripLine": "牆上那張爸爸畫得好醜，大家都說一模一樣。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -626,7 +725,14 @@
    "checked": "2026-12-24",
    "tripLine": "爸爸戴上頭盔就說有恐龍，我們什麼都沒看到。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -666,7 +772,13 @@
    "checked": "2026-12-24",
    "tripLine": "走了一萬步，買了一雙襪子。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -702,7 +814,14 @@
    "checked": "2026-12-24",
    "tripLine": "爸爸看得好認真，書是反的。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -746,7 +865,13 @@
    "checked": "2026-12-24",
    "tripLine": "在長廊走過來又走過去，假裝在拍電影。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -786,7 +911,14 @@
    "checked": "2026-12-24",
    "tripLine": "草地剛好，太陽剛好，躺下去就不想起來。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -823,7 +955,16 @@
     "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F"
    ],
    "checked": "2026-12-24",
-   "tripLine": "爸爸拍了好多張，就是沒辦法把 101 拍完整。"
+   "tripLine": "爸爸拍了好多張，就是沒辦法把 101 拍完整。",
+   "pictures": {
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
   },
   {
    "id": "Attraction_382000000A_109659",
@@ -861,7 +1002,14 @@
    "checked": "2026-12-24",
    "tripLine": "哥哥的霜淇淋被海鷗搶走了，妹妹笑了一整路。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -904,7 +1052,14 @@
    "checked": "2026-12-24",
    "tripLine": "樓梯好多，爸爸後來是用爬的。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -944,9 +1099,16 @@
     "https://www.bopiliao.taipei/Information/Traffic"
    ],
    "checked": "2026-12-24",
-   "tripLine": "爸爸說他很會打陀螺，然後把自己綁起來了。",
+   "tripLine": "爸爸寫毛筆字好認真，最大的一筆是尾巴畫的。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -984,7 +1146,14 @@
    "checked": "2026-12-24",
    "tripLine": "火車沒有開，爸爸還是站不穩。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1023,7 +1192,13 @@
    "checked": "2026-12-24",
    "tripLine": "才爬到一半，哥哥就融化了，妹妹拉都拉不動。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1064,7 +1239,13 @@
    "checked": "2026-12-24",
    "tripLine": "橋會晃，爸爸抱著欄杆走完全程。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1091,7 +1272,16 @@
     "https://en.wikivoyage.org/wiki/Yangmingshan_National_Park"
    ],
    "checked": "2026-12-24",
-   "tripLine": "牛不吃妹妹的草，吃的是爸爸的襯衫。"
+   "tripLine": "風好大，風箏差點把爸爸帶走。",
+   "pictures": {
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
   },
   {
    "id": "Attraction_379000000A_001536",
@@ -1124,7 +1314,14 @@
    "checked": "2026-12-24",
    "tripLine": "說好只吃一樣，爸爸抱回來一座山。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1157,9 +1354,16 @@
     "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=0CFD6ED2C96E9CC4"
    ],
    "checked": "2026-12-24",
-   "tripLine": "從頭吃到尾，爸爸是用滾的回家。",
+   "tripLine": "爸爸說胡椒餅要趁熱吃，舌頭先熱了。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1194,7 +1398,13 @@
    "checked": "2026-12-24",
    "tripLine": "路不長，爸爸的釦子先飛出去了。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1229,7 +1439,14 @@
    "checked": "2026-12-24",
    "tripLine": "減肥從明天開始，每次都是明天。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1253,7 +1470,13 @@
    "checked": "2026-12-24",
    "tripLine": "為了排第一個，我們到的時候攤子還沒開。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1288,7 +1511,13 @@
    "checked": "2026-12-24",
    "tripLine": "那隻蝦誰都不讓，牠就自己飛走了。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1322,7 +1551,14 @@
    "checked": "2026-12-24",
    "tripLine": "說好來買襪子，爸爸買了五頂帽子。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1356,7 +1592,13 @@
    "checked": "2026-12-24",
    "tripLine": "妹妹睡著了，嘴巴還在吃。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1391,7 +1633,14 @@
    "checked": "2026-12-24",
    "tripLine": "吃完去量體重，爸爸說是機器壞了。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1422,9 +1671,16 @@
     "https://newtaipei.travel/zh-tw/attractions/detail/107424"
    ],
    "checked": "2026-12-24",
-   "tripLine": "吃到一半才發現，四個人吃的是同一條麵。",
+   "tripLine": "麵一端上來，爸爸的眼鏡就起霧了。",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1804,7 +2060,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1824,13 +2087,20 @@
     "免費"
    ],
    "intro": "和平路上整排雕花立面的老街屋，抬頭看比低頭吃還忙，豆干是必買伴手禮。",
-   "tripLine": "一人說好只試吃一塊，最後扛了一整箱豆干回家。",
+   "tripLine": "爸爸的陀螺飛出去，最後在哥哥頭上轉。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001107&id=2488"
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1861,13 +2131,20 @@
     "推車友善"
    ],
    "intro": "大樹很多、走一圈剛剛好的動物園，小小孩也逛得完，園內可以借嬰兒推車。",
-   "tripLine": "爸爸在門口學大象，後面排隊的人都以為是表演。",
+   "tripLine": "全家要自拍，嘴巴最大的是河馬。",
    "sources": [
     "https://zoo.hccg.gov.tw/newzoo/app/artwebsite?module=artwebsite&id=40&serno=null"
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1907,7 +2184,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1946,7 +2230,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -1975,7 +2266,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2014,7 +2312,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2055,7 +2360,13 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2087,14 +2398,21 @@
     "推車友善"
    ],
    "intro": "從大貓熊、企鵝到穿山甲，走一整天也看不完，園裡還有遊客列車可以坐。",
-   "tripLine": "大貓熊翻了一個身，我們在外面跟著翻了四個。",
+   "tripLine": "爸爸要吃香蕉，玻璃後面每一隻都在看。",
    "sources": [
     "https://www.zoo.gov.taipei/cp.aspx?n=7D54CBE2525F75B8",
     "https://www.laws.taipei.gov.tw/Law/File/0000124923"
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2129,7 +2447,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2167,7 +2492,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2202,7 +2534,13 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2241,7 +2579,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2271,14 +2616,21 @@
     "推車友善"
    ],
    "intro": "海浪和風刻出來的石頭公園，女王頭、仙女鞋都在這裡，邊走邊猜像什麼。",
-   "tripLine": "女王頭的脖子好細，爸爸找了好久，找不到自己的脖子。",
+   "tripLine": "風好大，合照裡的爸爸只剩一頂帽子。",
    "sources": [
     "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice",
     "https://www.ylgeopark.org.tw/ServeAndShopView/Accessibility"
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2314,7 +2666,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2353,7 +2712,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2390,7 +2756,13 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2424,7 +2796,13 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2459,7 +2837,14 @@
    ],
    "checked": "2026-12-25",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2495,7 +2880,14 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2537,7 +2929,13 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2582,7 +2980,13 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2607,7 +3011,13 @@
    "checked": "2026-12-26",
    "pictures": {
     "together": 2,
-    "alone": 2
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2649,7 +3059,13 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2682,7 +3098,14 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2708,7 +3131,13 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2737,7 +3166,7 @@
    "price": "全票440元",
    "tags": [],
    "intro": "一座山谷裡住著天鵝、草泥馬和好多鳥，還能走進空中步道看雨林。",
-   "tripLine": "鵜鶘的嘴巴好大，爸爸比了一下，還差一點點。",
+   "tripLine": "草泥馬親了爸爸一下，整張臉都是口水。",
    "sources": [
     "https://www.green-world.com.tw/ticket.php",
     "https://www.green-world.com.tw/",
@@ -2746,7 +3175,14 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2788,7 +3224,14 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "alone": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2825,7 +3268,13 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   },
   {
@@ -2862,7 +3311,13 @@
    ],
    "checked": "2026-12-26",
    "pictures": {
-    "together": 2
+    "together": 2,
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
    }
   }
  ],
