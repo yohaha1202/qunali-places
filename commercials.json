@@ -75,6 +75,21 @@
     "tv-ad-rooster-3.jpg"
    ],
    "revision": 1
+  },
+  {
+   "id": "hedgehog",
+   "lines": [
+    "需要抱抱嗎？",
+    "超軟，怎麼抱都舒服。",
+    "抱枕，不是抱我。"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-hedgehog-1.jpg",
+    "tv-ad-hedgehog-2.jpg",
+    "tv-ad-hedgehog-3.jpg"
+   ],
+   "revision": 1
   }
  ]
 }
