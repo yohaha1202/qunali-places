@@ -3,99 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>去哪狸 隱私權說明</title>
+<meta name="color-scheme" content="light dark">
+<title>去哪狸隱私權說明</title>
+<link rel="icon" href="icon.png">
 <style>
-body { margin: 0 auto; max-width: 640px; padding: 28px 20px 48px; background: #fffaf0; color: #4a3428; font: 17px/1.75 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; }
-h1 { margin: 0; font-size: 28px; line-height: 1.35; }
-h2 { margin: 36px 0 8px; font-size: 21px; }
-p, ul { margin: 8px 0; }
-ul { padding-left: 1.3em; }
-a { color: #9a4a1f; overflow-wrap: anywhere; }
-.small { font-size: 15px; opacity: .8; }
+:root { --back: #fff8ee; --card: #f5e6cc; --ink: #5b4636; --soft: #8a7463; --coral: #e8736a; }
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 680px; padding: 32px 20px 40px; background: var(--back); color: var(--ink); font: 16px/1.8 "Huninn", "jf-openhuninn-2.0", ui-rounded, "PingFang TC", "Noto Sans TC", sans-serif; overflow-wrap: break-word; -webkit-text-size-adjust: 100%; }
+.tree { display: block; width: 120px; height: 120px; margin: 0 auto; border-radius: 27px; }
+h1 { margin: 12px 0 0; font-size: 26px; line-height: 1.4; font-weight: 700; text-align: center; }
+.date { margin: 4px 0 24px; font-size: 14px; color: var(--soft); text-align: center; }
+.card { padding: 20px; background: var(--card); border-radius: 16px; }
+.card p { margin: 0; }
+.card p + p { margin-top: 12px; }
+h2 { display: flex; align-items: center; gap: 8px; margin: 40px 0 10px; font-size: 18px; line-height: 1.5; font-weight: 700; }
+h2::before { content: ""; flex: none; width: 24px; height: 19px; background: url(privacy-leaf.png) center / contain no-repeat; }
+p { margin: 10px 0; }
+ul { margin: 10px 0; padding: 0; list-style: none; }
+li { position: relative; margin: 8px 0; padding-left: 18px; }
+li::before { content: ""; position: absolute; left: 3px; top: .67em; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+span, .mail { white-space: nowrap; }
+a { color: var(--coral); text-decoration: none; }
+a:hover { text-decoration: underline; }
+footer { margin-top: 48px; text-align: center; }
+.home { display: inline-block; padding: 10px 28px; color: #5b4636; background: #f5e6cc; border: 1.5px solid #d9bd90; border-radius: 16px; }
+.home:hover { text-decoration: none; }
+.right { margin: 16px 0 0; font-size: 13px; color: var(--soft); }
+@media (prefers-color-scheme: dark) { :root { --back: #2b2118; --card: #3a2e22; --ink: #f5ead9; --soft: #c4b199; } }
 </style>
 </head>
 <body>
-<h1>去哪狸 隱私權說明</h1>
-<p class="small">最後更新：2026 年 12 月 28 日</p>
+<img class="tree" src="privacy-tree.png" width="120" height="120" alt="">
+<h1>去哪狸隱私權說明</h1>
+<p class="date">最後更新：2026 年 12 月 29 日</p>
 
-<p>這頁說明去哪狸會用到哪些資料、放在哪裡、怎麼刪除。</p>
+<div class="card">
+<p>去哪狸（以下稱「本服務」）依下列政策處理使用者使用本服務時提供的<span>個人資料。</span></p>
+<p>本服務取得的資料，只用於提供行事曆、便條、手帳的同步與共用，以及景點推薦功能。不登入時，資料只保存在使用者的裝置上；登入後，資料會備份至雲端，以便在不同裝置與共用成員間同步。廣告由 Google AdMob 提供，Google 會依其政策收集裝置資料以顯示廣告，詳見<span>「廣告」一節。</span></p>
+</div>
 
 <h2>不登入也能用</h2>
-<p>不登入時，你寫的行事曆、便條、手帳、打卡和設定都存在你的手機裡，不會傳到我們的雲端。</p>
-<p>按「備份」會產生一個檔案，存到哪裡由你決定。</p>
+<ul>
+<li>不登入時，你寫的行事曆、便條、手帳、打卡和設定都存在你的手機裡，不會傳到我們<span>的雲端。</span></li>
+<li>按「備份」會產生一個檔案，存到哪裡<span>由你決定。</span></li>
+</ul>
 
 <h2>你的位置</h2>
 <ul>
-<li>你允許之後，App 會用位置查天氣，和算景點離你多遠。</li>
-<li>查天氣時，會把大約 1 公里範圍的位置傳給 Apple。算距離只在手機裡進行。</li>
-<li>手機會留著上一次的天氣和縣市名稱，方便下次更快顯示。有些版本也會留著當時的大約位置（約 1 公里範圍）。準確的位置不會存下來，也不會傳到我們的雲端。</li>
-<li>不允許也能用，會改成顯示台北的天氣。</li>
+<li>位置只用來查天氣，和算景點離你<span>多遠。</span></li>
+<li>你允許之後才會使用。不允許也能用，會改成顯示<span>台北的天氣。</span></li>
+<li>查天氣時，會把大約 1 公里範圍的位置傳給 Apple。算距離只在手機<span>裡進行。</span></li>
+<li>手機會留著上一次的天氣和縣市名稱，方便下次更快顯示。有些版本也會留著當時的大約位置（約 1 公里<span>範圍）。</span></li>
+<li>準確的位置不會存下來，也不會傳到我們的雲端，也不會<span>交給廣告。</span></li>
 </ul>
 
-<h2>登入</h2>
-<p>登入是為了自動備份，和讓你的每支手機看到一樣的內容。</p>
+<h2>登入與雲端備份</h2>
 <ul>
-<li><b>使用 Apple 登入：</b>我們會收到你的帳號代號、名字和 email。你可以在 Apple 的畫面選擇隱藏 email。</li>
-<li><b>使用 Google 登入：</b>我們會收到你的帳號代號、名字和 email，有時也包含大頭照網址。</li>
-<li>這些資料只用來登入和顯示你的名字。不會拿去做廣告，也不會賣給別人。</li>
-<li>我們不會看到你的 Apple 或 Google 密碼。</li>
+<li>登入是為了自動備份，和讓你的每支手機看到一樣的內容。之後 Android 版也會用<span>同一套帳號。</span></li>
+<li><b>使用 Apple 登入：</b>Apple 會給我們你的帳號代號、名字和 email。你可以在 Apple 的畫面選擇<span>隱藏 email。</span></li>
+<li><b>使用 Google 登入：</b>Google 會給我們你的帳號代號、名字和 email，有時也包含<span>大頭照網址。</span></li>
+<li>這些只用來登入和顯示你的名字。我們不會看到你的 Apple 或 Google <span>密碼。</span></li>
+<li>登入後，你寫的內容會備份到雲端：行事曆、便條、手帳、打卡、想去的景點、規劃好的行程，還有核桃、家具這些使用進度。生日、喜歡的顏色這類你自己填的資料也一樣。手機的時區（例如台北時間）會一起存，讓每支手機上的果子狸一家<span>作息一樣。</span></li>
+<li>雲端由 Supabase 提供，資料放在日本東京，傳送時會加密。Supabase 也會記下登入時的 email、名字、IP 位址和<span>手機類型。</span></li>
+<li>登出後，這支手機裡已備份的內容會清掉，再登入<span>就會回來。</span></li>
 </ul>
-
-<h2>雲端備份</h2>
-<p>登入後，這些內容會存到雲端：</p>
-<ul>
-<li>行事曆、標籤、便條</li>
-<li>手帳、旅遊打卡（評分、心得、日期）、想去和不要再推薦的景點</li>
-<li>生日、喜歡的顏色、喜歡去哪裡</li>
-<li>規劃好的行程，和選過的時間、地區、風格</li>
-<li>使用進度，例如今天看過哪些推薦</li>
-<li>核桃收支、爸爸的接案、家具和擺飾</li>
-<li>手機的時區（例如台北時間），讓每支手機上的果子狸一家作息一樣</li>
-</ul>
-<p>登出後，這支手機裡已備份的內容會清掉，再登入就會回來。</p>
-<p>雲端由 Supabase 提供，資料放在日本東京。傳送時會加密。Supabase 也會記下登入時的 email、名字、IP 位址和手機類型。</p>
 
 <h2>共用</h2>
 <ul>
-<li>加入共用後，成員會看到彼此的名字，和共用的行事曆、便條。</li>
-<li>每位成員都可以修改、刪除共用的內容。</li>
-<li>沒有共用的內容，其他成員看不到。</li>
+<li>加入共用後，成員會看到彼此的名字，和共用的行事曆、<span>便條。</span></li>
+<li>每位成員都可以修改、刪除共用的<span>內容。</span></li>
+<li>沒有共用的內容，其他成員<span>看不到。</span></li>
 </ul>
 
 <h2>廣告</h2>
-<p>「旅遊」、「便條」、「行事曆」和「手帳」裡會有標著「廣告」的卡片，由 Google AdMob 提供。點開電視也會看到廣告卡。在『雜貨店』按『看廣告』，會播放完整的廣告。</p>
 <ul>
-<li>Google 可能會收集 IP 位址（可推估大概的地區）、裝置識別碼、你和廣告的互動，以及當機和效能資料，用來顯示廣告、分析和改善服務。</li>
-<li>使用一陣子後，iPhone 會問你要不要允許追蹤。回答之前，只會看到一般廣告。允許後，會看到比較符合你興趣的廣告。</li>
-<li>不允許也能照常使用，只會看到一般廣告。</li>
+<li>「旅遊」、「便條」、「行事曆」和「手帳」裡會有標著「廣告」的卡片，由 Google AdMob 提供。點開電視也會看到廣告卡。在『雜貨店』按『看廣告』，會播放<span>完整的廣告。</span></li>
+<li>我們不會把你的行事曆、便條、手帳，或你允許 App 使用的位置<span>交給廣告。</span></li>
+<li>Google 可能會收集 IP 位址（可推估大概的地區）、裝置識別碼、你和廣告的互動，以及當機和效能資料，用來顯示廣告、分析和<span>改善服務。</span></li>
+<li>使用一陣子後，iPhone 會問你要不要允許追蹤。回答之前，只會看到一般廣告。允許後，會看到比較符合你<span>興趣的廣告。</span></li>
+<li>不允許也能照常使用，只會看到<span>一般廣告。</span></li>
 <li>之後想改，可以到 iPhone 的「設定」→「隱私權與安全性」→「追蹤」。</li>
-<li>我們不會把你的行事曆、便條、手帳，或你允許 App 使用的位置交給廣告。</li>
+<li>Google 如何使用這些資料：<a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/<wbr>technologies/<wbr>partner-sites</a></li>
 </ul>
-<p><a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW">Google 如何使用這些資料</a></p>
 
 <h2>其他連線</h2>
 <ul>
-<li>景點和圖片從 Cloudflare 或 GitHub 下載。市集活動從文化部的開放資料下載，地圖由 Apple 提供。連線時，對方會收到你的 IP 位址。</li>
-<li>按導航或分享時，才會打開地圖或你選的 App。</li>
-<li>分享的圖可以存到你的照片。App 只會存圖，不會看你的照片。</li>
-<li>行事曆和便條的提醒由手機自己發出。共用通知會經過我們的雲端和 Apple，裡面有名字和標題。我們會存這支手機的通知代碼，登出或刪除帳號就刪掉。</li>
+<li>景點和圖片從 Cloudflare 或 GitHub 下載。市集活動從文化部的開放資料下載，地圖由 Apple 提供。連線時，對方會收到你的 <span>IP 位址。</span></li>
+<li>按導航或分享時，才會打開地圖或<span>你選的 App。</span></li>
+<li>分享的圖可以存到你的照片。App 只會存圖，不會看<span>你的照片。</span></li>
+<li>行事曆和便條的提醒由手機自己發出。共用通知會經過我們的雲端和 Apple，裡面有名字和標題。我們會存這支手機的通知代碼，登出或刪除帳號<span>就刪掉。</span></li>
 </ul>
 
 <h2>資料留多久、怎麼刪除</h2>
 <ul>
-<li><b>沒登入：</b>刪掉 App，手機裡的資料就會一起刪除。你自己存的備份檔要自己刪。</li>
-<li><b>有登入：</b>雲端資料會留到你刪除內容或帳號為止。刪除單一內容後，雲端只留下「已刪除」的記號，讓你的其他手機也跟著刪除。</li>
-<li><b>刪除帳號：</b>到「設定」→「帳號管理」→「刪除帳號」。你的帳號、個人內容、核桃和家具，會從雲端和這支手機刪掉，不能復原。其他登入過的手機，請自己刪掉 App。</li>
-<li><b>登入和連線紀錄：</b>刪除帳號後，Supabase 最多再留 1 天。</li>
-<li><b>訂閱：</b>刪除帳號不會取消訂閱。請到 iPhone 的「設定」→ 你的名字 →「訂閱項目」取消。</li>
-<li><b>共用的內容：</b>刪除帳號後，共用的內容會留給其他成員。如果你是最後一位，會一起刪除。</li>
-<li><b>取消權限：</b>位置和追蹤可以在 iPhone 的「設定」關閉。Apple 或 Google 登入，可以在你的 Apple 或 Google 帳號裡取消。</li>
+<li><b>沒登入：</b>刪掉 App，手機裡的資料就會一起刪除。你自己存的備份檔要<span>自己刪。</span></li>
+<li><b>有登入：</b>雲端資料會留到你刪除內容或帳號為止。刪除單一內容後，雲端只留下「已刪除」的記號，讓你的其他手機也<span>跟著刪除。</span></li>
+<li><b>刪除帳號：</b>到「設定」→「帳號管理」→「刪除帳號」。你的帳號、個人內容、核桃和家具，會從雲端和這支手機刪掉，不能復原。其他登入過的手機，請自己<span>刪掉 App。</span></li>
+<li><b>登入和連線紀錄：</b>刪除帳號後，Supabase 最多再留 <span>1 天。</span></li>
+<li><b>訂閱：</b>刪除帳號不會取消訂閱。請到 iPhone 的「設定」→ 你的名字 →<span>「訂閱項目」取消。</span></li>
+<li><b>共用的內容：</b>刪除帳號後，共用的內容會留給其他成員。如果你是最後一位，會<span>一起刪除。</span></li>
+<li><b>取消權限：</b>位置和追蹤可以在 iPhone 的「設定」關閉。Apple 或 Google 登入，可以在你的 Apple 或 Google <span>帳號裡取消。</span></li>
 </ul>
 
 <h2>合作的服務</h2>
 <p>我們只在上面說的用途，使用這些服務。它們也必須保護你的資料，標準不能低於這一頁：</p>
 <ul>
-<li><a href="https://www.apple.com/legal/privacy/">Apple</a>：天氣、地圖、登入、訂閱和購買</li>
+<li><a href="https://www.apple.com/legal/privacy/">Apple</a>：天氣、地圖、登入、<span>訂閱和購買</span></li>
 <li><a href="https://policies.google.com/privacy?hl=zh-TW">Google</a>：廣告、登入</li>
 <li><a href="https://supabase.com/privacy">Supabase</a>：雲端備份</li>
 <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>：網站、下載景點資料</li>
@@ -103,13 +116,17 @@ a { color: #9a4a1f; overflow-wrap: anywhere; }
 </ul>
 
 <h2>兒童隱私</h2>
-<p>本 App 不針對未滿 13 歲兒童設計，也不會主動收集任何兒童資料。如有相關疑慮請與我們聯絡。</p>
+<p>本 App 不針對未滿 13 歲兒童設計，也不會主動收集任何兒童資料。如有相關疑慮請<span>與我們聯絡。</span></p>
 
 <h2>說明有更新時</h2>
-<p>我們會更新這一頁和上面的日期。</p>
+<p>我們會更新這一頁和上面的<span>日期。</span></p>
 
 <h2>聯絡我們</h2>
-<p>想問問題，或要我們幫忙刪除資料，請寫信到 <a href="mailto:yohaha1202@me.com">yohaha1202@me.com</a>。</p>
-<p><a href="./">回去哪狸首頁</a></p>
+<p>想問問題，或要我們幫忙刪除資料，請寫信到 <!--email_off--><a class="mail" href="mailto:support@qunaliapp.com">support@qunaliapp.com</a><!--/email_off-->。</p>
+
+<footer>
+<a class="home" href="./">回去哪狸首頁</a>
+<p class="right">© 2026 去哪狸</p>
+</footer>
 </body>
 </html>
