@@ -22,20 +22,98 @@
     "sat": "09:00-18:00",
     "sun": "09:00-18:00"
    },
-   "hoursNote": "寒暑假連假延長至20:00",
+   "hoursNote": "寒暑假、連假每天到20:00(收假日18:00)；除夕休",
    "parking": "汽車442格，平日30元/時",
    "price": "入園30元，一日券200元",
    "tags": [
     "推車友善"
    ],
-   "intro": "有十多項大型遊樂設施的親子樂園，入園與設施分開收費，也可買一日券。",
+   "intro": "臺北市立遊樂園，有摩天輪、單軌列車和碰碰車，入園和設施分開收費",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000351",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "摩天輪和單軌列車，幼兒有大人陪就能坐",
+     "main": true,
+     "sources": [
+      "https://www.tcap.taipei/cp.aspx?n=57F1A46B66881160"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000351",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "碰碰車、尋寶船要滿110公分才能玩",
+     "main": true,
+     "sources": [
+      "https://www.tcap.taipei/cp.aspx?n=57F1A46B66881160"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000351",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "叢林歷險館能爬繩網、溜滑梯、拼積木牆",
+     "main": true,
+     "sources": [
+      "https://www.tcap.taipei/cp.aspx?n=57F1A46B66881160&s=83E18EEAC085E5E5"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000351",
+     "for": [
+      "family"
+     ],
+     "text": "叢林歷險館要穿襪子，不收現金",
+     "main": false,
+     "sources": [
+      "https://www.tcap.taipei/cp.aspx?n=57F1A46B66881160&s=83E18EEAC085E5E5"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000351",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "進園右側的沙坑能玩沙玩水，不另收費",
+     "main": false,
+     "sources": [
+      "https://www.tcap.taipei/cp.aspx?n=57F1A46B66881160&s=96FDDCB90F3E7198"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000351",
+     "for": [
+      "stroller"
+     ],
+     "text": "1樓能借娃娃車，園內有8部無障礙電梯",
+     "main": false,
+     "sources": [
+      "https://www.tcap.taipei/cp.aspx?n=D3D2F0E62AC1A565"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcap.taipei/",
     "https://www.tcap.taipei/cp.aspx?n=EE083F2DED91AB99",
     "https://www.tcap.taipei/cp.aspx?n=1E39E09B4D64425C",
     "https://www.tcap.taipei/cp.aspx?n=D3D2F0E62AC1A565"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "tripLine": "坐了三次一樣的，因為第一次閉著眼睛。",
    "pictures": {
     "together": 2,
@@ -76,12 +154,68 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "可動手操作的科學展館，常設展在3到8樓，另有主題特展。",
+   "intro": "以動手操作為主的科學展館，常設展在3到6樓",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000021",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "空中腳踏車要超過127公分才能騎",
+     "main": true,
+     "sources": [
+      "https://www.ntsec.gov.tw/article/detail.aspx?a=23"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000021",
+     "for": [
+      "exhibit",
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "5樓能玩方輪腳踏車、看閃電球",
+     "main": true,
+     "sources": [
+      "https://www.ntsec.gov.tw/article/detail.aspx?a=64"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000021",
+     "for": [
+      "handsOn",
+      "rain"
+     ],
+     "text": "6樓能摸岩石標本、試著解九連環",
+     "main": false,
+     "sources": [
+      "https://www.ntsec.gov.tw/article/detail.aspx?a=63"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000021",
+     "for": [
+      "handsOn"
+     ],
+     "text": "空中腳踏車中午12點到1點不開放",
+     "main": false,
+     "sources": [
+      "https://www.ntsec.gov.tw/article/detail.aspx?a=23"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.ntsec.gov.tw/",
-    "https://www.ntsec.gov.tw/article/detail.aspx?a=22"
+    "https://www.ntsec.gov.tw/article/detail.aspx?a=22",
+    "https://www.ntsec.gov.tw/article/detail.aspx?a=64"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "tripLine": "摸了靜電球，全家變成四朵蒲公英。",
    "pictures": {
     "together": 2,
@@ -110,7 +244,62 @@
    "tags": [
     "免費"
    ],
-   "intro": "中央藝文公園內的遊戲場，有煙囪遊戲塔、滑索和沙坑。",
+   "intro": "中央藝文公園裡的鐵道主題遊戲場，旁邊就是華山大草原",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_002217",
+     "for": [
+      "park",
+      "photo",
+      "family"
+     ],
+     "text": "煙囪造型的遊戲塔，蓋在綠色山坡上",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/316963"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002217",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "沙坑能玩水，帶小鏟子和玩具車來",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/316963"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002217",
+     "for": [
+      "park"
+     ],
+     "text": "有滑索、大坡面滑梯和飛天鞦韆",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/316963"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002217",
+     "for": [
+      "park",
+      "free"
+     ],
+     "text": "沙坑、滑索和大滑梯都能免費玩",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/139900",
+      "https://supertaste.tvbs.com.tw/travel/316963"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/article/139900",
     "https://travel.yam.com/article/118704"
@@ -153,7 +342,63 @@
     "免費",
     "推車友善"
    ],
-   "intro": "天母運動公園內的棒球主題遊戲場，有高大的滑梯和沙坑。",
+   "intro": "天母棒球場旁的棒球主題遊戲場，有沙坑、溜索和地景滑梯",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_002214",
+     "for": [
+      "park",
+      "photo",
+      "family"
+     ],
+     "text": "四顆大棒球疊成的滑梯，有9公尺高",
+     "main": true,
+     "sources": [
+      "https://playing.ltn.com.tw/article/7762/1"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002214",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "共融遊具適合2到12歲的孩子",
+     "main": true,
+     "sources": [
+      "https://travel.yam.com/article/139900"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002214",
+     "for": [
+      "stroller",
+      "family"
+     ],
+     "text": "推車能沿緩坡一路走到磨石子滑梯",
+     "main": false,
+     "sources": [
+      "https://playing.ltn.com.tw/article/7762/1"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002214",
+     "for": [
+      "park",
+      "free"
+     ],
+     "text": "棒球滑梯、溜索和沙坑，全部不收費",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/139900",
+      "https://playing.ltn.com.tw/article/7762/1"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/article/139900",
     "https://travel.yam.com/article/118963",
@@ -197,7 +442,75 @@
    "tags": [
     "免費"
    ],
-   "intro": "花博美術園區的共融遊戲場，有蝴蝶造型遊具和輪椅鞦韆。",
+   "intro": "花博美術園區的大型共融遊戲場，有蝴蝶造型遊具和攀爬設施",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_002250",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "坐輪椅的孩子也能盪鞦韆、玩沙坑",
+     "main": true,
+     "sources": [
+      "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002250",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "有觸覺地圖，視障的孩子也能自己逛",
+     "main": true,
+     "sources": [
+      "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002250",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "毛毛蟲遊戲牆是和小朋友一起設計的",
+     "main": false,
+     "sources": [
+      "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002250",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "孩子玩的時候，大人能在周邊野餐",
+     "main": false,
+     "sources": [
+      "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002250",
+     "for": [
+      "park",
+      "free"
+     ],
+     "text": "輪椅鞦韆和攀爬設施，都是免費開放",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/139900",
+      "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/article/139900",
     "https://pkl.gov.taipei/News_Content.aspx?n=43E05059FCC72525&sms=72544237BBE4C5F6&s=42593FC0B96CEC23",
@@ -235,7 +548,59 @@
    "tags": [
     "免費"
    ],
-   "intro": "新北大都會公園內的共融遊戲場，有約七公尺高的地景溜滑梯。",
+   "intro": "新北大都會公園裡，沿著河堤斜坡蓋的共融遊戲場",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_402867",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "七公尺高的滑梯，要滿100公分才能溜",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/402867"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402867",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "斜坡上還有磨石子滑梯、攀爬網和浮球",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/402867"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402867",
+     "for": [],
+     "text": "建議下午4點後來，晚上能逛重新橋市集",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/402867"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402867",
+     "for": [
+      "park",
+      "free"
+     ],
+     "text": "大滑梯、磨石子滑梯和攀爬網都免費",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/324761",
+      "https://newtaipei.travel/zh-tw/attractions/detail/402867"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/402867",
     "https://www.hrcm.ntpc.gov.tw/Topic/Assets/%E7%89%B9%E8%89%B2%E9%81%8A%E6%88%B2%E5%A0%B4/%E5%B9%B8%E9%81%8B%E8%8D%89%E6%BA%9C%E6%BB%91%E6%A2%AF",
@@ -285,7 +650,60 @@
     "尿布台",
     "雨天可去"
    ],
-   "intro": "以十三行遺址為主題的考古博物館，服務台可借嬰兒車。",
+   "intro": "臺灣第一座考古博物館，介紹會煉鐵的十三行人怎麼生活",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_109607",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "看得到一千多年前的人面陶罐",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109607"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109607",
+     "for": [
+      "photo"
+     ],
+     "text": "清水混凝土和砂岩蓋的展館，象徵山與海",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109607"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109607",
+     "for": [
+      "exhibit",
+      "family"
+     ],
+     "text": "館內有考古學習體驗室",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109607"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109607",
+     "for": [
+      "stroller",
+      "family"
+     ],
+     "text": "服務台借得到嬰兒車，還供應免費尿布",
+     "main": false,
+     "sources": [
+      "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244557578561230886"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244537366769376687",
     "https://www.sshm.ntpc.gov.tw/xmdoc/cont?xsmsid=0G244537677948124632",
@@ -338,7 +756,59 @@
     "雨天可去",
     "推車友善"
    ],
-   "intro": "介紹臺灣陶瓷發展的專題博物館，戶外陶瓷藝術園區免費。",
+   "intro": "鶯歌的陶瓷專業博物館，看臺灣近百年的陶瓷和生活",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_109616",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "兒童體驗室專門給4到10歲孩子玩",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109616"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109616",
+     "for": [
+      "photo"
+     ],
+     "text": "進館先走過水橋，旁邊是大片水牆",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109616"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109616",
+     "for": [
+      "stroller"
+     ],
+     "text": "大廳可借娃娃車，要押證件",
+     "main": false,
+     "sources": [
+      "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J151645318736764443"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109616",
+     "for": [
+      "exhibit"
+     ],
+     "text": "服務台能登記定時導覽，也借語音機",
+     "main": false,
+     "sources": [
+      "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0J151645318736764443"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0L196418676818644838&sid=0L196422589861814951",
     "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0L196418676818644838&sid=0L196423054308732923",
@@ -384,7 +854,74 @@
    "tags": [
     "免費"
    ],
-   "intro": "市中心的大型公園，有生態池和「森林之王」兒童遊戲場。",
+   "intro": "市中心的大型公園，有生態池和「森林之王」兒童遊戲場",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000190",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "遊戲場有三座滑梯，磨石子那座最簡單",
+     "main": true,
+     "sources": [
+      "https://news.tvbs.com.tw/life/2764271"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000190",
+     "for": [
+      "nature"
+     ],
+     "text": "公園復育螢火蟲，季節到了晚上看得到",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=r20&sNo=0001016"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000190",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "鞦韆有尿布式和能躺的圓網，小小孩能玩",
+     "main": false,
+     "sources": [
+      "https://news.tvbs.com.tw/life/2764271"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000190",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "東南邊種南洋植物，像走進熱帶椰林",
+     "main": false,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=r20&sNo=0001016"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000190",
+     "for": [
+      "park",
+      "free"
+     ],
+     "text": "公園和森林之王遊戲場，都不用門票",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/123373",
+      "https://travel.yam.com/article/139900"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/place/3347/",
     "https://travel.yam.com/article/123373",
@@ -426,19 +963,88 @@
    },
    "hoursNote": "16:30停售；部分週一開館",
    "parking": "院區停車區及周邊停車場",
-   "price": "全票350元",
+   "price": "全票350元，國人150元，未滿18歲免費",
    "tags": [
     "雨天可去",
     "推車友善"
    ],
-   "intro": "收藏大量歷代中華文物的博物院，適合花半天慢慢看。",
+   "intro": "收藏歷代玉器、銅器、瓷器和書畫的博物院，院內還有中式庭園",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000019",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "時間不多就看三樓的玉器和銅器",
+     "main": true,
+     "sources": [
+      "https://lmit.edu.tw/files/course_r/2._故宮學習單-初級_最終版_.pdf",
+      "https://travel.yam.com/post/2479"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000019",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "地下1樓兒童學藝中心，適合5歲以上",
+     "main": true,
+     "sources": [
+      "https://theme.npm.edu.tw/children/art/faq"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000019",
+     "for": [
+      "exhibit"
+     ],
+     "text": "翠玉白菜會換地方展，出發前先查",
+     "main": true,
+     "sources": [
+      "https://www.peoplenews.tw/articles/lifestyle/73994",
+      "https://travel.yam.com/post/2479"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000019",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "至善園能野餐、賞鳥，讓孩子跑一跑",
+     "main": false,
+     "sources": [
+      "https://theme.npm.edu.tw/children/art/faq"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000019",
+     "for": [
+      "stroller"
+     ],
+     "text": "正館1樓寄物處借得到嬰兒車",
+     "main": false,
+     "sources": [
+      "https://theme.npm.edu.tw/children/art/faq"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/post/2479",
     "https://travel.yam.com/article/140869",
     "https://theme.npm.edu.tw/npm100/visit/traffic",
-    "https://theme.npm.edu.tw/children/art/faq"
+    "https://theme.npm.edu.tw/children/art/faq",
+    "https://www.npm.edu.tw/Articles.aspx?sno=02007004&l=1"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "tripLine": "看了好多寶物，最記得的還是餓。",
    "pictures": {
     "together": 2,
@@ -480,7 +1086,47 @@
     "雨天可去",
     "推車友善"
    ],
-   "intro": "臺灣第一座現代美術館，週六開到晚上八點半。",
+   "intro": "臺灣第一座現代美術館，看當代藝術，也有專為孩子辦的展",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000030",
+     "for": [
+      "exhibit",
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "地下樓的兒藝中心，展覽能動手參與",
+     "main": true,
+     "sources": [
+      "https://www.tfam.museum/kid/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000030",
+     "for": [
+      "stroller",
+      "family"
+     ],
+     "text": "1樓能借嬰兒車，搭電梯到兒藝中心",
+     "main": true,
+     "sources": [
+      "https://www.tfam.museum/kid/Common/editor.aspx?id=247&ddlLang=zh-tw"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000030",
+     "for": [],
+     "text": "雙肩背包不論大小，都要先寄放",
+     "main": false,
+     "sources": [
+      "https://www.tfam.museum/Common/editor.aspx?id=230"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tfam.museum/",
     "https://www.tfam.museum/Common/editor.aspx?id=230",
@@ -522,21 +1168,91 @@
     "sat": "09:30-17:00",
     "sun": "09:30-17:00"
    },
-   "hoursNote": "閉館前30分停止售票",
+   "hoursNote": "閉館前30分停止售票；古蹟修復工坊關到2027年3月",
    "mrt": "北門站 2 號出口",
    "price": "全票100元",
    "tags": [
     "雨天可去",
     "推車友善"
    ],
-   "intro": "由日治時期鐵道部廳舍修復的展館，可看古蹟和鐵道文物。",
+   "intro": "日治時期鐵道部的辦公廳舍修復成展館，看古蹟也看鐵道文物",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_002576",
+     "for": [
+      "exhibit",
+      "rain",
+      "family"
+     ],
+     "text": "動態模型重現1970年代的台北車站一帶",
+     "main": true,
+     "sources": [
+      "https://city.gvm.com.tw/article/123333"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002576",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "戰時指揮中心是圓錐形，下層埋在地底",
+     "main": true,
+     "sources": [
+      "https://www.ntm.gov.tw/cp.aspx?n=5440"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002576",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "八角樓男廁的屋梁，像撐開的一把傘",
+     "main": false,
+     "sources": [
+      "https://www.ntm.gov.tw/cp.aspx?n=5440"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002576",
+     "for": [
+      "oldStreet",
+      "photo",
+      "rain"
+     ],
+     "text": "廳舍有少見的橢圓形天花板和灰泥雕飾",
+     "main": false,
+     "sources": [
+      "https://www.ntm.gov.tw/cp.aspx?n=5440"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_002576",
+     "for": [
+      "stroller",
+      "family"
+     ],
+     "text": "押證件就能借嬰兒車，館內也有哺乳室",
+     "main": false,
+     "sources": [
+      "https://www.ntm.gov.tw/News_Toggle.aspx?n=5630&sms=13480"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.ntm.gov.tw/",
     "https://www.ntm.gov.tw/cp.aspx?n=5465",
     "https://www.ntm.gov.tw/cp.aspx?n=5466",
-    "https://www.ntm.gov.tw/News_Toggle.aspx?n=5630&sms=14311"
+    "https://www.ntm.gov.tw/News_Toggle.aspx?n=5630&sms=14311",
+    "https://www.ntm.gov.tw/News_Content.aspx?n=5651&s=264642"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "tripLine": "爸爸說要當站長，哨子一吹，大家都摀住耳朵。",
    "pictures": {
     "together": 2,
@@ -577,7 +1293,61 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "專門收藏袖珍藝術品的博物館，能細看迷你房屋與場景。",
+   "intro": "專門收藏娃娃屋和迷你房間的博物館，展出兩百多件作品",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000057",
+     "for": [
+      "photo",
+      "exhibit",
+      "rain"
+     ],
+     "text": "縮小版白金漢宮餐廳，吊燈肖像畫都有",
+     "main": true,
+     "sources": [
+      "https://www.mmot.com.tw/exhibitions/permanent-collection/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000057",
+     "for": [
+      "exhibit",
+      "rain",
+      "family"
+     ],
+     "text": "童話區有恐龍和小船穿過拱橋的場景",
+     "main": true,
+     "sources": [
+      "https://www.mmot.com.tw/exhibitions/permanent-collection/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000057",
+     "for": [
+      "photo"
+     ],
+     "text": "歡迎拍照，但不能用閃光燈和自拍棒",
+     "main": false,
+     "sources": [
+      "https://www.mmot.com.tw/visit/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000057",
+     "for": [
+      "family"
+     ],
+     "text": "一位大人最多帶兩個未滿13歲的孩子",
+     "main": false,
+     "sources": [
+      "https://www.mmot.com.tw/visit/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.mmot.com.tw/"
    ],
@@ -614,19 +1384,86 @@
     "sat": "09:00-21:00",
     "sun": "09:00-21:00"
    },
-   "hoursNote": "國定假日休館(含12/25)",
+   "hoursNote": "國定假日休館(含12/25)；親子資料中心到19:00",
    "mrt": "永安市場站",
    "walkFromMRT": 5,
    "tags": [
     "雨天可去"
    ],
-   "intro": "四號公園內的國立圖書館，一樓設有親子資料中心。",
+   "intro": "四號公園旁的國立圖書館，親子資料中心就有三層樓",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_402791",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "地下1樓的繪本森林區，適合0到8歲",
+     "main": true,
+     "sources": [
+      "https://wwwacc.ntl.edu.tw/aboutchild.html"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402791",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "繪本書架排成一列列火車的樣子",
+     "main": true,
+     "sources": [
+      "https://wwwacc.ntl.edu.tw/aboutchild.html"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402791",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "「圖書醫院」修補舊書，定時開放參觀",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/402791"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402791",
+     "for": [
+      "photo"
+     ],
+     "text": "館外靜思長廊有一整排古典拱門",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/402791"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_402791",
+     "for": [
+      "family"
+     ],
+     "text": "親子資料中心晚上7點關，比其他區早",
+     "main": false,
+     "sources": [
+      "https://www.ntl.edu.tw/wSite/np?ctNode=3187&CtUnit=910&BaseDSD=7&mp=1"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.ntl.edu.tw/",
     "https://www.ntl.edu.tw/ct?xItem=58536&ctNode=1711&mp=1",
-    "https://www.ntl.edu.tw/ct?xItem=12776&ctNode=2906&mp=1"
+    "https://www.ntl.edu.tw/ct?xItem=12776&ctNode=2906&mp=1",
+    "https://wwwacc.ntl.edu.tw/aboutchild.html",
+    "https://www.ntl.edu.tw/wSite/np?ctNode=3187&CtUnit=910&BaseDSD=7&mp=1"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "tripLine": "我們都很安靜，最大聲的是爸爸打呼。",
    "pictures": {
     "together": 2,
@@ -668,7 +1505,96 @@
     "雨天可去",
     "推車友善"
    ],
-   "intro": "鶯歌溪畔的市立美術館，新北市民平日免票。",
+   "intro": "鶯歌溪畔的市立美術館，挑高大廳有自然光，外面是開放園區",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "photo"
+     ],
+     "text": "爬上15公尺高的橘紅立坏，看鶯歌三峽",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/403560"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "photo"
+     ],
+     "text": "外牆的管子高低錯落，像河岸的蘆葦叢",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/403560"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "photo"
+     ],
+     "text": "天黑後外牆會打燈，和白天是兩種樣子",
+     "main": false,
+     "sources": [
+      "https://www.bella.tw/articles/design&gadget/48858"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "nature"
+     ],
+     "text": "園區旁就是大漢溪左岸自行車道",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/403560"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "挑高大廳連著四大展區，雨天也能慢慢看",
+     "main": false,
+     "sources": [
+      "https://www.bella.tw/articles/design&gadget/48858"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "stroller",
+      "family"
+     ],
+     "text": "服務台能借嬰兒推車，手推三輪車不能進館",
+     "main": false,
+     "sources": [
+      "https://ntcart.museum/info.aspx"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403560",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "戶外有戲水沙坑，只在夏天開放",
+     "main": false,
+     "sources": [
+      "https://ntcart.museum/info.aspx"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/403560",
     "https://www.ceramics.ntpc.gov.tw/xmdoc/cont?xsmsid=0G289653561917500445",
@@ -716,7 +1642,73 @@
     "雨天可去",
     "推車友善"
    ],
-   "intro": "以3C與動漫、科技體驗為主的商場，鄰近光華商場。",
+   "intro": "以3C和動漫為主的商場，走到光華商場很近",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000394",
+     "for": [
+      "shopping",
+      "rain"
+     ],
+     "text": "6樓有鋼彈基地和任天堂專賣店",
+     "main": true,
+     "sources": [
+      "https://www.syntrend.com.tw/floor.html?id=6"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000394",
+     "for": [
+      "shopping",
+      "rain",
+      "family"
+     ],
+     "text": "7樓能逛TOMICA小汽車、拼圖和桌遊",
+     "main": true,
+     "sources": [
+      "https://www.syntrend.com.tw/floor.html?id=7"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000394",
+     "for": [
+      "handsOn"
+     ],
+     "text": "8樓有空間能動手組電競主機",
+     "main": false,
+     "sources": [
+      "https://www.syntrend.com.tw/floor.html?id=8"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000394",
+     "for": [
+      "stroller"
+     ],
+     "text": "顧客服務中心可以租借嬰兒車",
+     "main": false,
+     "sources": [
+      "https://www.syntrend.com.tw/service.html"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000394",
+     "for": [
+      "coffee"
+     ],
+     "text": "7樓有動漫主題咖啡，1樓有星巴克",
+     "main": false,
+     "sources": [
+      "https://www.syntrend.com.tw/floor.html?id=7",
+      "https://www.syntrend.com.tw/floor.html"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.syntrend.com.tw/",
     "https://www.syntrend.com.tw/traffic.html",
@@ -763,7 +1755,61 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "兩館相連的暢貨商場，有品牌店、餐廳和電影院。",
+   "intro": "兩館相連的暢貨商場，兩邊加起來約三百家店，也有電影院",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_403309",
+     "for": [
+      "shopping",
+      "rain"
+     ],
+     "text": "兩館有空橋相通，下雨也不用淋到",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350331"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403309",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "二館美食街有兒童區，邊吃邊看著孩子",
+     "main": true,
+     "sources": [
+      "https://www.bella.tw/articles/travel%26foodies/48506"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403309",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "二館有湯姆熊，孩子逛累了能去玩",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350331"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_403309",
+     "for": [
+      "shopping",
+      "family"
+     ],
+     "text": "二館1樓有無印良品和嬰幼兒用品大店",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350331"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/403309",
     "https://travel.yam.com/article/136080",
@@ -806,7 +1852,46 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "中山到雙連之間的地下書街，下雨天可以邊走邊看書。",
+   "intro": "中山站到雙連站之間的地下書街，邊走邊看書和文創小店",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001557",
+     "for": [
+      "shopping",
+      "rain"
+     ],
+     "text": "整條書街約300公尺，下雨也能走到雙連",
+     "main": true,
+     "sources": [
+      "https://www.bnext.com.tw/article/92882/eslite-zhongshan-mrt-station-store-2027"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001557",
+     "for": [
+      "shopping"
+     ],
+     "text": "常有動漫和角色快閃店，去之前先查檔期",
+     "main": true,
+     "sources": [
+      "https://travel.yam.com/place/10739"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001557",
+     "for": [
+      "coffee"
+     ],
+     "text": "旁邊爵士廣場有咖啡、披薩和客家菜",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/141512"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/place/10739",
     "https://www.bnext.com.tw/article/92882/eslite-zhongshan-mrt-station-store-2027"
@@ -856,7 +1941,95 @@
     "寵物友善",
     "免費"
    ],
-   "intro": "舊菸廠改成的園區，紅磚廠房、長廊和水池都好拍，戶外空間全天開放。",
+   "intro": "日治時期的菸草工廠改成的文創園區，有生態池和大片綠地",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "老廠房一樓整排廊柱，二樓做過長壽菸",
+     "main": true,
+     "sources": [
+      "https://www.songshanculturalpark.org/about"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "古蹟廠房之間，有一座巴洛克花園",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260310cnt002"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "exhibit"
+     ],
+     "text": "文創大街旁的舊倉庫，輪流辦各種展覽",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260310cnt002"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "pets"
+     ],
+     "text": "戶外能帶寵物，要牽繩或放進籠子",
+     "main": false,
+     "sources": [
+      "https://www.songshanculturalpark.org/service/qa"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "stroller"
+     ],
+     "text": "服務中心能換證借嬰兒車",
+     "main": false,
+     "sources": [
+      "https://www.songshanculturalpark.org/service/qa"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "free"
+     ],
+     "text": "進園區不用錢，展覽票價看各主辦單位",
+     "main": false,
+     "sources": [
+      "https://www.songshanculturalpark.org/service/qa"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001809",
+     "for": [
+      "shopping"
+     ],
+     "text": "園裡的風格小店，賣台灣設計的小東西",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260310cnt002"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.songshanculturalpark.org/",
     "https://www.songshanculturalpark.org/about",
@@ -903,7 +2076,94 @@
    "tags": [
     "免費"
    ],
-   "intro": "日治酒廠改建的園區，老廠房、草地和展覽適合散步拍照。",
+   "intro": "日治時期的酒廠改成的文創園區，老廠房裡有展覽、書店和餐廳",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "週末有40分鐘定時導覽，不用先預約",
+     "main": true,
+     "sources": [
+      "https://www.huashan1914.com/w/huashan1914/FAQ"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "exhibit",
+      "shopping"
+     ],
+     "text": "各棟老廠房同時有好幾檔展覽和快閃店",
+     "main": true,
+     "sources": [
+      "https://www.huashan1914.com/w/huashan1914/exhibition"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "coffee"
+     ],
+     "text": "園區裡有書店咖啡館和黑膠咖啡館",
+     "main": false,
+     "sources": [
+      "https://www.huashan1914.com/w/huashan1914/store"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "family"
+     ],
+     "text": "繪本之森和賽先生科學工廠適合帶孩子",
+     "main": false,
+     "sources": [
+      "https://www.huashan1914.com/w/huashan1914/store"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "free"
+     ],
+     "text": "逛園區和老建築免費，有些展要另外買票",
+     "main": false,
+     "sources": [
+      "https://www.huashan1914.com/w/huashan1914/FAQ"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "photo"
+     ],
+     "text": "古蹟建築前有草地，可以坐著休息拍照",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260310cnt002"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001592",
+     "for": [
+      "pets"
+     ],
+     "text": "狗狗在園區要牽繩，進展館先問主辦單位",
+     "main": false,
+     "sources": [
+      "https://www.huashan1914.com/w/huashan1914/FAQ"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.huashan1914.com/w/huashan1914/Traffic",
     "https://www.huashan1914.com/w/huashan1914/FAQ"
@@ -949,7 +2209,77 @@
    "tags": [
     "免費"
    ],
-   "intro": "保留下來的眷村房舍，背景就是台北101，新舊同框很好拍。",
+   "intro": "保留四棟老眷舍的眷村公園，裡面有眷村展覽、親子館和書店",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000045",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "低矮老眷舍和後方101大樓反差很大",
+     "main": true,
+     "sources": [
+      "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000045",
+     "for": [
+      "oldStreet",
+      "exhibit",
+      "rain"
+     ],
+     "text": "B館看眷村生活、眷村美食和舊時遊戲展示",
+     "main": true,
+     "sources": [
+      "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F",
+      "https://today.line.me/tw/v2/article/JPraexP"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000045",
+     "for": [
+      "handsOn",
+      "rain",
+      "free",
+      "family"
+     ],
+     "text": "A館親子館免費，玩天然素材的手作玩具",
+     "main": true,
+     "sources": [
+      "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000045",
+     "for": [
+      "family"
+     ],
+     "text": "親子館分場次，散場前半小時就不能進",
+     "main": false,
+     "sources": [
+      "https://xydo.gov.taipei/ct.asp?xItem=1126886&CtNode=37744&mp=124091"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000045",
+     "for": [
+      "shopping",
+      "rain"
+     ],
+     "text": "D館白天是書店，有六千本書和設計小物",
+     "main": false,
+     "sources": [
+      "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://xydo.gov.taipei/ct.asp?xItem=1126886&CtNode=37744&mp=124091",
     "https://xydo.gov.taipei/News_Content.aspx?n=51D1E85EF9360CD6&sms=27C846034DA03BCB&s=0201A7D2F0B08B2F"
@@ -993,7 +2323,97 @@
    "tags": [
     "免費"
    ],
-   "intro": "淡水河口的漁港，傍晚看夕陽，情人橋是最常入鏡的地標。",
+   "intro": "淡水河口的漁港，傍晚看夕陽，走白色情人橋跨過港區",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [
+      "nightView",
+      "photo"
+     ],
+     "text": "天黑後情人橋打上彩色燈光，過橋看夜景",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109659"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [],
+     "text": "可搭渡輪到八里或淡水老街",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109659"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [],
+     "text": "浮動碼頭跟著潮水升降，能停150艘漁船",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109659"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [
+      "shopping",
+      "coffee"
+     ],
+     "text": "木棧道旁有伴手禮店，堤岸有咖啡店",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109659"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [
+      "nature",
+      "photo",
+      "family"
+     ],
+     "text": "退潮時去看心型石滬，旁邊有潮間帶生物",
+     "main": false,
+     "sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/5471829",
+      "https://www.ettoday.net/news/20260614/3183406.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [
+      "park",
+      "free",
+      "family"
+     ],
+     "text": "幾米溜溜帽遊樂場免費玩，有兩道溜滑梯",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/kids/335243",
+      "https://news.ltn.com.tw/news/life/breakingnews/5471829"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109659",
+     "for": [
+      "free"
+     ],
+     "text": "逛碼頭、走情人橋都不用門票",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109659"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/109659",
     "https://bobbytravel.tw/fishermans-wharf/",
@@ -1040,7 +2460,81 @@
    "tags": [
     "免費"
    ],
-   "intro": "爬一小段階梯就能從高處拍台北101和信義區夜景。",
+   "intro": "爬一段石階，就能從高處拍台北101和信義區夜景",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000185",
+     "for": [
+      "nightView",
+      "photo"
+     ],
+     "text": "新的攝手平台視野開闊，看得到台北101",
+     "main": true,
+     "sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/5612320"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000185",
+     "for": [],
+     "text": "從靈雲宮口往上爬，約20分鐘到觀景平台",
+     "main": true,
+     "sources": [
+      "https://www.geo.gov.taipei/News_Content.aspx?n=23285747C0511EC4&sms=72544237BBE4C5F6&s=C7E739E2932D3C51"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000185",
+     "for": [],
+     "text": "步道有些路段窄，下過雨容易滑",
+     "main": false,
+     "sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/5612320"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000185",
+     "for": [
+      "photo"
+     ],
+     "text": "觀景台常常很擠，避開假日比較好拍",
+     "main": false,
+     "sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/5612320",
+      "https://health.tvbs.com.tw/life/340315"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000185",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "過了攝手平台再爬五分鐘，看六塊大巨石",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/hot/338270",
+      "https://news.ltn.com.tw/news/life/breakingnews/5612320"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000185",
+     "for": [
+      "free"
+     ],
+     "text": "步道免費走，爬上去就能看台北101",
+     "main": false,
+     "sources": [
+      "https://www.geo.gov.taipei/News_Content.aspx?n=23285747C0511EC4&sms=72544237BBE4C5F6&s=C7E739E2932D3C51"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/article/125073",
     "https://www.geo.gov.taipei/News_Content.aspx?n=23285747C0511EC4&sms=72544237BBE4C5F6&s=C7E739E2932D3C51",
@@ -1092,7 +2586,62 @@
    "tags": [
     "免費"
    ],
-   "intro": "清代街型的紅磚老街屋，騎樓和窗框很適合拍照，也有展覽。",
+   "intro": "清代留下的紅磚街屋，有拱形騎樓和雕花窗，也有展覽",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000087",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "老旅社「日祥旅社」是最多人拍的老屋",
+     "main": true,
+     "sources": [
+      "https://today.line.me/tw/v3/article/GgLV6LY"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000087",
+     "for": [
+      "photo"
+     ],
+     "text": "街上有彩繪牆和復古電影看板可以拍",
+     "main": true,
+     "sources": [
+      "https://today.line.me/tw/v3/article/GgLV6LY"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000087",
+     "for": [
+      "exhibit"
+     ],
+     "text": "老屋裡輪流辦藝文和歷史特展",
+     "main": false,
+     "sources": [
+      "https://today.line.me/tw/v3/article/wJYzEgE",
+      "https://travel.yam.com/article/137503"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000087",
+     "for": [
+      "exhibit",
+      "rain",
+      "free"
+     ],
+     "text": "老街屋裡的展覽免費看，下雨也能逛",
+     "main": false,
+     "sources": [
+      "https://today.line.me/tw/v3/article/wJYzEgE",
+      "https://travel.yam.com/article/137503"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.bopiliao.taipei/",
     "https://www.bopiliao.taipei/Information",
@@ -1139,7 +2688,60 @@
    "tags": [
     "免費"
    ],
-   "intro": "百年木造車站遷回北投重組，可以看老車廂和屋頂老虎窗。",
+   "intro": "臺北市僅存的百年木造車站，曾拆到彰化，2017年才回到北投",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001740",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "走進當年跑淡水線的普通車廂",
+     "main": true,
+     "sources": [
+      "https://www.xbths.taipei/about.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001740",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "屋簷下有雕花托座，屋頂有四扇老虎窗",
+     "main": true,
+     "sources": [
+      "https://www.xbths.taipei/about.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001740",
+     "for": [],
+     "text": "館內不能飲食，也不能帶寵物",
+     "main": false,
+     "sources": [
+      "https://www.xbths.taipei/info.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001740",
+     "for": [
+      "exhibit",
+      "rain",
+      "free"
+     ],
+     "text": "站內展覽免費看，介紹老車站的歷史",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/340593",
+      "https://www.xbths.taipei/about.php"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.xbths.taipei/info.php"
    ],
@@ -1184,7 +2786,90 @@
    "tags": [
     "免費"
    ],
-   "intro": "山城窄巷和石階，傍晚點起紅燈籠後最好拍，還能遠望海景。",
+   "intro": "山城窄巷和石階，傍晚紅燈籠亮起最好拍，還能遠望海景",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_109990",
+     "for": [
+      "nightView",
+      "oldStreet",
+      "photo"
+     ],
+     "text": "紅燈籠階梯在豎崎路，路口就是昇平戲院",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/341057",
+      "https://udn.com/news/story/7323/9648223"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109990",
+     "for": [
+      "oldStreet",
+      "coffee"
+     ],
+     "text": "邊走邊吃芋圓、肉圓和草仔粿",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109990",
+      "https://supertaste.tvbs.com.tw/pack/341057"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109990",
+     "for": [
+      "oldStreet",
+      "exhibit",
+      "rain",
+      "free"
+     ],
+     "text": "昇平戲院免費進場，看老售票口和電影海報",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/341057",
+      "https://newtaipei.travel/zh-tw/attractions/detail/109990"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109990",
+     "for": [
+      "coffee"
+     ],
+     "text": "累了找間茶坊坐下，泡茶配糕點",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109990"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109990",
+     "for": [
+      "shopping"
+     ],
+     "text": "老街上有古董小物和台灣味紀念品可挑",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109990"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109990",
+     "for": [
+      "free"
+     ],
+     "text": "逛老街不用門票，吃的和伴手禮另外付",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109990"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/109990",
     "https://travel.yam.com/place/818"
@@ -1227,7 +2912,82 @@
    "tags": [
     "免費"
    ],
-   "intro": "淡紫色龍骨造型吊橋橫跨山谷，走上去可看山景和田園。",
+   "intro": "淡紫色龍骨造型吊橋橫跨山谷，走上去可看山景和田園",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000231",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "橋長116公尺，沒有高橋塔擋住視線",
+     "main": true,
+     "sources": [
+      "https://nhdo.gov.taipei/ct.asp?xItem=68028702&ctNode=69261&mp=124051"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000231",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "過橋走到夫妻樹平台，往下看整個山谷",
+     "main": true,
+     "sources": [
+      "https://nhdo.gov.taipei/ct.asp?xItem=68028702&ctNode=69261&mp=124051"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000231",
+     "for": [
+      "nature"
+     ],
+     "text": "對岸有湧泉生態池，池邊有步道和平台",
+     "main": false,
+     "sources": [
+      "https://nhdo.gov.taipei/ct.asp?xItem=68028702&ctNode=69261&mp=124051"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000231",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "冬天草莓季，對岸農家開放採草莓",
+     "main": false,
+     "sources": [
+      "https://newtalk.tw/news/view/2025-11-14/1004555"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000231",
+     "for": [],
+     "text": "沒開車要從內湖站轉小2公車上山",
+     "main": false,
+     "sources": [
+      "https://nhdo.gov.taipei/ct.asp?xItem=68028702&ctNode=69261&mp=124051"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000231",
+     "for": [
+      "free"
+     ],
+     "text": "過吊橋不用門票，對岸生態池也免費逛",
+     "main": false,
+     "sources": [
+      "https://nhdo.gov.taipei/ct.asp?xItem=68028702&ctNode=69261&mp=124051"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/place/6065",
     "https://bobowin.blog/p4155/",
@@ -1265,7 +3025,70 @@
    "tags": [
     "免費"
    ],
-   "intro": "陽明山上的大草原，能看到牛隻和山稜線，晴天視野開闊。",
+   "intro": "陽明山上的大草原，能看到水牛和山稜線，晴天視野開闊",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_000246",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "走中央步道，隔著圍欄看水牛吃草",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/318448",
+      "https://news.ltn.com.tw/news/life/breakingnews/2728448"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000246",
+     "for": [
+      "stroller"
+     ],
+     "text": "推車走停車場旁坡道，可到草坪和涼亭",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/318448"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000246",
+     "for": [],
+     "text": "看牛要保持距離，別摸別逗，也別開閃光燈",
+     "main": false,
+     "sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/2728448"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000246",
+     "for": [
+      "pets"
+     ],
+     "text": "可以帶狗，要繫牽繩，別讓狗驚擾水牛",
+     "main": false,
+     "sources": [
+      "https://news.ltn.com.tw/news/life/breakingnews/2728448"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_000246",
+     "for": [
+      "free"
+     ],
+     "text": "草原和步道免費走，停車場要收費",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/318448",
+      "https://travel.yam.com/article/127974"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://travel.yam.com/article/121537",
     "https://travel.yam.com/article/127974",
@@ -1307,7 +3130,70 @@
    "hoursNote": "各攤時間不一",
    "mrt": "劍潭站",
    "tags": [],
-   "intro": "台北規模很大的夜市，小吃、服飾和遊戲攤集中在劍潭站附近。",
+   "intro": "台北占地最大的夜市，慈諴宮周邊老攤多，另有地下美食街",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001536",
+     "for": [
+      "nightMarket",
+      "rain"
+     ],
+     "text": "地下美食街有冷氣，三十多攤、六百個座位",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/hot/354408"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001536",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "端碗阿輝麵線，坐在慈諴宮廟口階梯上吃",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260208food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001536",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "大餅包小餅，軟大餅裹著敲碎的炸小餅",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260208food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001536",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "忠誠號賣蚵仔煎五十多年，蚵仔來自東石",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20260208food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001536",
+     "for": [
+      "shopping"
+     ],
+     "text": "除了吃，也能買便宜衣服和玩具",
+     "main": false,
+     "sources": [
+      "https://www.tcma.gov.taipei/News_Content.aspx?n=9B6A9939FFA87091&s=DC5787F870F8AB1E&sms=635C98D675173C4C"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcma.gov.taipei/News_Content.aspx?n=9B6A9939FFA87091&s=DC5787F870F8AB1E&sms=635C98D675173C4C"
    ],
@@ -1349,7 +3235,68 @@
    "mrt": "松山站 1 號出口",
    "walkFromMRT": 3,
    "tags": [],
-   "intro": "一條直直的夜市街，一端是松山慈祐宮，攤位集中好逛。",
+   "intro": "一條直直的夜市街，一端是松山慈祐宮，攤位集中好逛",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001538",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "廟旁的福州世祖胡椒餅，用窯爐現烤",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/356346"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001538",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "陳董藥燉排骨，十多種中藥材慢燉",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/356346"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001538",
+     "for": [
+      "nightView",
+      "photo"
+     ],
+     "text": "吃飽走到彩虹橋，看基隆河上的燈光倒影",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/356346"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001538",
+     "for": [],
+     "text": "慈祐宮的地磚裡藏著史努比，可以找找看",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/356346"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001538",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "晚上六、七點後人變多，想少排隊就早到",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/356346"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=0CFD6ED2C96E9CC4"
    ],
@@ -1391,7 +3338,45 @@
    "mrt": "中山站 5 號出口",
    "walkFromMRT": 8,
    "tags": [],
-   "intro": "以傳統台灣小吃為主的夜市，距離短，適合專程去吃。",
+   "intro": "短短一條路都是台灣老小吃，蚵仔煎、豬肝湯、芋餅一次吃得到",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001560",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "圓環邊蚵仔煎，用台南每天直送的蚵仔",
+     "main": true,
+     "sources": [
+      "https://guide.michelin.com/tw/zh_TW/article/dining-out/michelin-eateries-da-dao-cheng-neighborhood-guide"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001560",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "劉芋仔的蛋黃芋餅現包現炸，常賣光",
+     "main": true,
+     "sources": [
+      "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/article/dining-out/supper-in-taipei"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001560",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "很多攤賣完就收，晚上10點前到較穩",
+     "main": true,
+     "sources": [
+      "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/article/dining-out/supper-in-taipei"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=0C985156C3DB7335"
    ],
@@ -1432,7 +3417,58 @@
    "mrt": "信義安和站 4 號出口",
    "walkFromMRT": 10,
    "tags": [],
-   "intro": "又叫通化夜市，藏在住宅區裡，小吃和日常用品都有。",
+   "intro": "又叫通化夜市，藏在住宅區裡，小吃和日常用品都有",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001562",
+     "for": [
+      "nightMarket",
+      "coffee"
+     ],
+     "text": "御品元冰火湯圓，熱湯圓放在桂花蜜清冰上",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/346789"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001562",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "天香臭豆腐炸兩次，外酥內嫩配泡菜",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/346789"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001562",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "傳奇地瓜球要拿號碼，先點再去逛",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/346789"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001562",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "駱記小炒的炒螺肉鑊氣足，一盤分量不大",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/food/346789"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=9A5FBF2E607D28CA"
    ],
@@ -1463,7 +3499,69 @@
    "lon": 121.50591,
    "hoursNote": "攤商多傍晚起，各攤不一",
    "tags": [],
-   "intro": "國宅旁的在地夜市，以台式小吃聞名，離捷運站有段距離。",
+   "intro": "國宅旁的在地夜市，以台式小吃聞名，離捷運站有段距離",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001564",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "臭老闆的臭豆腐是現蒸的，全店素食",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/345349"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001564",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "阿男麻油雞的雞腿，常常兩小時就賣完",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/345349"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001564",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "入口的曉迪筒仔米糕，配芋頭排骨酥湯",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/345349"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001564",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "吾旺再季潤餅先拿號碼牌，時間到再來拿",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/345349"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001564",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "潤餅和麻油雞都休週一，別挑那天去",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/345349"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=8B537F8C6C708E0E"
    ],
@@ -1504,7 +3602,45 @@
    "mrt": "南京復興站 2 號出口",
    "walkFromMRT": 4,
    "tags": [],
-   "intro": "長度不長的在地夜市，以小吃和海鮮熱炒為主。",
+   "intro": "只有一條街的小夜市，以小吃和海鮮熱炒為主",
+   "highlights": [
+    {
+     "id": "Attraction_379000000A_001567",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "鵝肉城門口擺活海鮮，選好再決定怎麼煮",
+     "main": true,
+     "sources": [
+      "https://travel.yam.com/article/139472"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001567",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "有有1969的百花油條，塞滿蝦漿和墨魚漿",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/360513"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_379000000A_001567",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "勝利號蚵仔煎用東石蚵仔，外脆內軟",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/139472"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.tcma.gov.taipei/News_Content.aspx?n=FAC14AD2DE4E01A4&sms=32F7BA052C5CA548&s=378B3348E6FD63C5"
    ],
@@ -1544,7 +3680,57 @@
    "hoursNote": "官方列全年無休",
    "mrt": "頂溪站",
    "tags": [],
-   "intro": "永和的大型夜市，小吃在永平路兩端，中段多服飾鞋店。",
+   "intro": "永和的大型夜市，小吃在永平路兩端，中段多服飾鞋店",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_107161",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "官記涼拌青木瓜絲，酸甜爽脆，常要排隊",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358024"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107161",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "蚵仔煎配的是空心菜，不是常見的茼蒿",
+     "main": true,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/107161"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107161",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "現炸月亮蝦餅包蝦肉和花枝，吃起來很厚",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358024"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107161",
+     "for": [
+      "shopping"
+     ],
+     "text": "早點到可先逛頂溪站旁韓國街，買韓國零食",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358024"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/107161"
    ],
@@ -1585,7 +3771,67 @@
    "hoursNote": "官方列全年無休",
    "mrt": "府中站",
    "tags": [],
-   "intro": "板橋老字號夜市，又叫南雅夜市，適合吃宵夜。",
+   "intro": "板橋最大的夜市，又叫南雅夜市，五百公尺長、近三百攤",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_109711",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "王記麻油雞腿一撥就離骨，湯可以免費續",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/333684"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109711",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "石頭悶熟再火烤的玉米，刷上濃醬汁",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/333684"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109711",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "入口附近的碗粿之家，純米碗粿配甜醬油膏",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/amp/pack/333684"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109711",
+     "for": [
+      "shopping"
+     ],
+     "text": "除了小吃，也有衣服攤和遊戲攤",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109711"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_109711",
+     "for": [],
+     "text": "找廁所往津渡橋下、板城路旁走",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/109711"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/109711"
    ],
@@ -1606,7 +3852,8 @@
    "name": "三和夜市",
    "category": "night",
    "interests": [
-    "nightMarket"
+    "nightMarket",
+    "shopping"
    ],
    "city": "新北市",
    "district": "三重區",
@@ -1626,11 +3873,87 @@
    "mrt": "台北橋站",
    "walkFromMRT": 2,
    "tags": [],
-   "intro": "三重的在地夜市，老字號小吃多，離台北橋站很近。",
+   "intro": "三重的在地夜市，白天是菜市場，晚上老字號小吃多",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_110341",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "萬粒肉圓只賣肉圓和貢丸湯，外皮很Q",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/354405"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_110341",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "阿文餛飩湯圓，一碗吃到餛飩和鹹湯圓",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/354405"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_110341",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "蚵四海兩個煎台一起煎，假日還是要排",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/354405"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_110341",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "小籠湯包現點現包現蒸，皮薄多汁",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/354405"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_110341",
+     "for": [
+      "shopping"
+     ],
+     "text": "也有賣鞋襪、飾品和生活雜貨",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/110341"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_110341",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "布拉夾親子樂園在室內，打彈珠、夾娃娃",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/hot/359147",
+      "https://supertaste.tvbs.com.tw/hot/359290"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/110341"
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-29",
    "tripLine": "吃完去量體重，爸爸說是機器壞了。",
    "pictures": {
     "together": 2,
@@ -1666,7 +3989,69 @@
    },
    "hoursNote": "各攤公休不一",
    "tags": [],
-   "intro": "湧蓮寺周邊的小吃商圈，切仔麵很有名。",
+   "intro": "湧蓮寺周邊的小吃商圈，早上是菜市場，晚上變夜市",
+   "highlights": [
+    {
+     "id": "Attraction_382000000A_107424",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "周烏豬切仔麵賣了八十年，用豬大骨熬湯",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358052"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107424",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "總讚蔥餅現擀現煎，每人限購還要排隊",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358052"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107424",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "廟口街角的福州包，底部煎出一層脆皮",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358052"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107424",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "周烏豬週三休，晚上八點多就收，早點去",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358052"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "Attraction_382000000A_107424",
+     "for": [
+      "shopping"
+     ],
+     "text": "下午街上多賣生活百貨，可先逛再吃",
+     "main": false,
+     "sources": [
+      "https://newtaipei.travel/zh-tw/attractions/detail/107424"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://newtaipei.travel/zh-tw/attractions/detail/107424"
    ],
@@ -1707,7 +4092,65 @@
    },
    "hoursNote": "打烊時間偶有調整",
    "tags": [],
-   "intro": "武昌街的老咖啡館，有俄式點心，窗邊適合兩個人慢慢坐。",
+   "intro": "1949年創立的俄式咖啡館，早年許多作家在這裡寫稿",
+   "highlights": [
+    {
+     "id": "cafe-astoria",
+     "for": [
+      "coffee"
+     ],
+     "text": "俄羅斯軟糖照沙皇御廚的食譜手工做",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20250212food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-astoria",
+     "for": [],
+     "text": "牆上老照片看得到黃春明、林懷民",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20250212food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-astoria",
+     "for": [],
+     "text": "羅宋湯用甜菜根熬，正宗吃法加酸奶油",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20250212food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-astoria",
+     "for": [
+      "coffee"
+     ],
+     "text": "俄羅斯咖啡用虹吸壺現煮",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20250212food001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-astoria",
+     "for": [
+      "coffee"
+     ],
+     "text": "一樓只賣麵包西點，喝咖啡要上二樓",
+     "main": false,
+     "sources": [
+      "https://www.astoria.com.tw/astoria/public/public/page/14/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.astoria.com.tw/astoria/public/public/page/14/",
     "https://www.astoria.com.tw/astoria/",
@@ -1746,7 +4189,71 @@
    "walkFromMRT": 15,
    "parking": "周邊收費停車場",
    "tags": [],
-   "intro": "日式老屋裡用餐喝下午茶，入內請穿襪子。",
+   "intro": "日式老屋改的餐廳，有正餐和下午茶，進屋要穿襪子",
+   "highlights": [
+    {
+     "id": "cafe-qingtian76",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "1931年蓋的檜木宅，還留著榻榻米",
+     "main": true,
+     "sources": [
+      "https://vita.tw/%E7%9F%B3%E7%89%86%E7%95%B6%E6%95%99%E6%9D%90-%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD%E7%94%A8%E9%A4%90%E4%B9%9F%E8%83%BD%E5%AD%B8%E5%9C%B0%E8%B3%AA/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-qingtian76",
+     "for": [
+      "exhibit"
+     ],
+     "text": "屋外岩石牆嵌著台灣各地的石頭標本",
+     "main": true,
+     "sources": [
+      "https://vita.tw/%E7%9F%B3%E7%89%86%E7%95%B6%E6%95%99%E6%9D%90-%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD%E7%94%A8%E9%A4%90%E4%B9%9F%E8%83%BD%E5%AD%B8%E5%9C%B0%E8%B3%AA/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-qingtian76",
+     "for": [
+      "coffee"
+     ],
+     "text": "下午茶只到五點，之後就換晚餐時段",
+     "main": true,
+     "sources": [
+      "https://www.qingtian76.tw/%e7%87%9f%e6%a5%ad%e8%88%87%e4%ba%a4%e9%80%9a%e8%b3%87%e8%a8%8a/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-qingtian76",
+     "for": [
+      "oldStreet",
+      "family"
+     ],
+     "text": "老屋導覽免費，會出題讓小孩找特色",
+     "main": false,
+     "sources": [
+      "https://vita.tw/%E7%9F%B3%E7%89%86%E7%95%B6%E6%95%99%E6%9D%90-%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD%E7%94%A8%E9%A4%90%E4%B9%9F%E8%83%BD%E5%AD%B8%E5%9C%B0%E8%B3%AA/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-qingtian76",
+     "for": [
+      "handsOn",
+      "rain"
+     ],
+     "text": "老屋裡有和菓子、索拉花等手作課",
+     "main": false,
+     "sources": [
+      "https://vita.tw/%E7%9F%B3%E7%89%86%E7%95%B6%E6%95%99%E6%9D%90-%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD%E7%94%A8%E9%A4%90%E4%B9%9F%E8%83%BD%E5%AD%B8%E5%9C%B0%E8%B3%AA/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.qingtian76.tw/%e7%87%9f%e6%a5%ad%e8%88%87%e4%ba%a4%e9%80%9a%e8%b3%87%e8%a8%8a/",
     "https://vita.tw/%E7%9F%B3%E7%89%86%E7%95%B6%E6%95%99%E6%9D%90-%E9%9D%92%E7%94%B0%E4%B8%83%E5%85%AD%E7%94%A8%E9%A4%90%E4%B9%9F%E8%83%BD%E5%AD%B8%E5%9C%B0%E8%B3%AA/",
@@ -1782,7 +4289,80 @@
     "不限時",
     "寵物友善"
    ],
-   "intro": "老屋裡喝台灣咖啡，空間不大，寵物不能落地。",
+   "intro": "大稻埕老屋裡的咖啡館，只賣台灣種的咖啡",
+   "highlights": [
+    {
+     "id": "cafe-sanformosan-dadaocheng",
+     "for": [
+      "coffee"
+     ],
+     "text": "每杯都是手沖，濃淡可以跟店員討論",
+     "main": true,
+     "sources": [
+      "https://sancoffee.shop/shop-dadaocheng/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-sanformosan-dadaocheng",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "這棟樓開過台灣人的第一間咖啡館",
+     "main": true,
+     "sources": [
+      "https://sancoffee.shop/shop-dadaocheng/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-sanformosan-dadaocheng",
+     "for": [
+      "pets"
+     ],
+     "text": "寵物可以進店，但不能放到地上",
+     "main": false,
+     "sources": [
+      "https://sancoffee.shop/shop-dadaocheng/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-sanformosan-dadaocheng",
+     "for": [
+      "family"
+     ],
+     "text": "小孩有無咖啡因飲料，一樣要算低消",
+     "main": false,
+     "sources": [
+      "https://sancoffee.shop/shop-dadaocheng/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-sanformosan-dadaocheng",
+     "for": [],
+     "text": "假日不能訂位，店裡也沒有插座",
+     "main": false,
+     "sources": [
+      "https://sancoffee.shop/shop-dadaocheng/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-sanformosan-dadaocheng",
+     "for": [
+      "stroller",
+      "family"
+     ],
+     "text": "推嬰兒車來，店家會特別安排座位",
+     "main": false,
+     "sources": [
+      "https://sancoffee.shop/shop-dadaocheng/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://sancoffee.shop/shop-dadaocheng/",
     "https://sancoffee.shop/coffeeshop/",
@@ -1818,7 +4398,81 @@
    "walkFromMRT": 10,
    "parking": "水源路收費停車場",
    "tags": [],
-   "intro": "文學森林裡的茶館，也有咖啡，旁邊有日式古蹟可看。",
+   "intro": "紀州庵文學森林裡的茶館，也有咖啡，隔壁是日式古蹟",
+   "highlights": [
+    {
+     "id": "cafe-kishuan",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "隔壁百年料亭有60疊榻榻米大廳",
+     "main": true,
+     "sources": [
+      "https://kishuan.org.tw/aboutus_detail14.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-kishuan",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "古蹟免費進去看，週末下午有導覽",
+     "main": true,
+     "sources": [
+      "https://kishuan.org.tw/aboutus_detail12.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-kishuan",
+     "for": [
+      "coffee"
+     ],
+     "text": "有功夫茶，也有拿鐵和冰淇淋鬆餅",
+     "main": true,
+     "sources": [
+      "https://kishuan.org.tw/teashop_detail154.htm",
+      "https://kishuan.org.tw/teashop_detail157.htm",
+      "https://kishuan.org.tw/teashop_detail534.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-kishuan",
+     "for": [
+      "rain"
+     ],
+     "text": "茶館和文創書店都在新館一樓",
+     "main": false,
+     "sources": [
+      "https://travel.udn.com/travel/story/7205/9713457"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-kishuan",
+     "for": [
+      "family"
+     ],
+     "text": "每月第二、四個週六下午說繪本",
+     "main": false,
+     "sources": [
+      "https://kishuan.org.tw/aboutus_detail14.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "cafe-kishuan",
+     "for": [],
+     "text": "進古蹟要脫鞋穿襪，裡面不能吃喝",
+     "main": false,
+     "sources": [
+      "https://travel.udn.com/travel/story/7205/9713457"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://kishuan.org.tw/aboutus_detail12.htm",
     "https://kishuan.org.tw/aboutus_detail14.htm",
@@ -1855,7 +4509,67 @@
    "tags": [
     "寵物友善"
    ],
-   "intro": "地中海風味的烤起司料理，早午餐時段也能吃，店內提供嬰兒座椅。",
+   "intro": "賣烤起司帕尼尼和中東燉蛋的地中海餐廳，店內有嬰兒椅",
+   "highlights": [
+    {
+     "id": "brunch-toasteria-yongkang",
+     "for": [
+      "brunch"
+     ],
+     "text": "招牌夏卡蘇卡，小鐵鍋番茄煮半熟蛋",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/313378"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-yongkang",
+     "for": [
+      "brunch"
+     ],
+     "text": "早餐到宵夜整本菜單，任何時間都能點",
+     "main": true,
+     "sources": [
+      "https://www.toasteriacafe.com/about-us-1"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-yongkang",
+     "for": [
+      "pets"
+     ],
+     "text": "帶寵物要先說，店家會排合適的位子",
+     "main": false,
+     "sources": [
+      "https://www.toasteriacafe.com/location"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-yongkang",
+     "for": [],
+     "text": "訂位只保留10分鐘",
+     "main": false,
+     "sources": [
+      "https://www.toasteriacafe.com/location"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-yongkang",
+     "for": [
+      "family"
+     ],
+     "text": "店家備有嬰兒座椅，寶寶也能同桌",
+     "main": false,
+     "sources": [
+      "https://www.toasteriacafe.com/location"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.toasteriacafe.com/location",
     "https://restaurant-week.flavornews.com.tw/en/restaurant/62",
@@ -1886,7 +4600,75 @@
    },
    "hoursNote": "供餐至 20:00",
    "tags": [],
-   "intro": "美式早午餐品牌的南港分店，供應班尼迪克蛋和漢堡。",
+   "intro": "美式餐廳樂子的南港分店，早午餐全天都點得到",
+   "highlights": [
+    {
+     "id": "brunch-thediner-nangang",
+     "for": [
+      "brunch"
+     ],
+     "text": "班尼迪克蛋配挪威煙燻鮭魚和酪梨",
+     "main": true,
+     "sources": [
+      "https://thediner.com.tw/tw/menu"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-thediner-nangang",
+     "for": [],
+     "text": "花生培根醬牛肉堡，裡面夾炸洋蔥圈",
+     "main": true,
+     "sources": [
+      "https://thediner.com.tw/tw/menu"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-thediner-nangang",
+     "for": [
+      "brunch"
+     ],
+     "text": "藍莓煎餅有兩片，淋自製藍莓醬",
+     "main": false,
+     "sources": [
+      "https://thediner.com.tw/tw/menu"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-thediner-nangang",
+     "for": [],
+     "text": "美式冰紅茶可以無限續杯",
+     "main": false,
+     "sources": [
+      "https://thediner.com.tw/tw/menu"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-thediner-nangang",
+     "for": [],
+     "text": "菜單會標蔬食、堅果和海鮮，過敏先看",
+     "main": false,
+     "sources": [
+      "https://thediner.com.tw/tw/menu"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-thediner-nangang",
+     "for": [
+      "coffee"
+     ],
+     "text": "濾沖熱咖啡可以續杯，甜點有胡蘿蔔蛋糕",
+     "main": false,
+     "sources": [
+      "https://thediner.com.tw/tw/menu"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://thediner.com.tw/",
     "https://www.ttfb-admin.com/bs/api/v1/web/thediner/tw/shop",
@@ -1918,7 +4700,56 @@
    },
    "hoursNote": "中午才開門",
    "tags": [],
-   "intro": "位在臺北表演藝術中心七樓，全天供應早午餐，適合看展演前後坐坐。",
+   "intro": "臺北表演藝術中心七樓的餐廳，早午餐從中午供應到晚上",
+   "highlights": [
+    {
+     "id": "brunch-acme-tpac",
+     "for": [
+      "photo"
+     ],
+     "text": "兩層樓高的曲面落地窗，就在球劇場旁",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/335888"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-acme-tpac",
+     "for": [
+      "brunch"
+     ],
+     "text": "招牌是班尼迪克鮪魚塔和法式吐司",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/335888"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-acme-tpac",
+     "for": [],
+     "text": "線上訂位每天0點開放，只開未來7天",
+     "main": false,
+     "sources": [
+      "https://acmetaipei.com/pages/acme-cafe-bar-restaurant_"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-acme-tpac",
+     "for": [
+      "coffee"
+     ],
+     "text": "也賣咖啡，甜點有野莓全麥鬆餅",
+     "main": false,
+     "sources": [
+      "https://acmetaipei.com/pages/acme-cafe-bar-restaurant_",
+      "https://supertaste.tvbs.com.tw/food/335888"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://acmetaipei.com/pages/acme-cafe-bar-restaurant_",
     "https://supertaste.tvbs.com.tw/food/354107",
@@ -1948,7 +4779,67 @@
     "sun": "11:00-21:30"
    },
    "tags": [],
-   "intro": "蔬食餐廳的信義分店，有大早餐盤等早午餐，看得到台北101。",
+   "intro": "得過米其林綠星的蔬食餐廳，在微風南山六樓",
+   "highlights": [
+    {
+     "id": "brunch-littletree-nanshan",
+     "for": [
+      "photo"
+     ],
+     "text": "露台正對台北101，坐著吃就看得到",
+     "main": true,
+     "sources": [
+      "https://www.ctee.com.tw/news/20240928700225-439902"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-littletree-nanshan",
+     "for": [
+      "brunch"
+     ],
+     "text": "早午餐首選是小樹雙人大早餐盤",
+     "main": true,
+     "sources": [
+      "https://www.ctee.com.tw/news/20240928700225-439902"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-littletree-nanshan",
+     "for": [
+      "brunch"
+     ],
+     "text": "穀物酪梨蔬菜碗、溏心薯絲塔塔餅無肉",
+     "main": false,
+     "sources": [
+      "https://www.bella.tw/articles/travel&foodies/48162"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-littletree-nanshan",
+     "for": [],
+     "text": "想吃熱食，有紅油皮蛋豆腐餃和燉飯",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/354107"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-littletree-nanshan",
+     "for": [
+      "coffee"
+     ],
+     "text": "甜點有黑糖紅茶戚風和焦糖香蕉磅蛋糕",
+     "main": false,
+     "sources": [
+      "https://www.marieclaire.com.tw/lifestyle/taste/81713"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.littletreefood.com/contactus",
     "https://supertaste.tvbs.com.tw/food/354107",
@@ -1984,7 +4875,69 @@
    "tags": [
     "寵物友善"
    ],
-   "intro": "在大都會廣場六樓的早午餐店，離淡水站近，逛老街前後都方便。",
+   "intro": "淡水捷運站對面大樓六樓的早午餐店，看得到淡水河",
+   "highlights": [
+    {
+     "id": "brunch-secondfloor-tamsui",
+     "for": [
+      "photo"
+     ],
+     "text": "天氣好可以坐露台，遠望觀音山",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358246"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-secondfloor-tamsui",
+     "for": [
+      "brunch"
+     ],
+     "text": "橙香法式丹麥吐司配舒肥牛排",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358246"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-secondfloor-tamsui",
+     "for": [
+      "family"
+     ],
+     "text": "會給小孩圖畫紙、蠟筆和彈珠汽水",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358246"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-secondfloor-tamsui",
+     "for": [
+      "photo"
+     ],
+     "text": "門口布置成飯店櫃台，還有行李推車",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358246"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-secondfloor-tamsui",
+     "for": [
+      "pets"
+     ],
+     "text": "帶寵物訂位時先說，進商場要裝袋",
+     "main": false,
+     "sources": [
+      "https://www.secondfloorcafe.com/%E6%B7%A1%E6%B0%B4%E7%AB%99%E5%89%8D%E5%BA%97.php"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.secondfloorcafe.com/%E6%B7%A1%E6%B0%B4%E7%AB%99%E5%89%8D%E5%BA%97.php",
     "https://supertaste.tvbs.com.tw/food/358246",
@@ -2018,7 +4971,57 @@
    "tags": [
     "寵物友善"
    ],
-   "intro": "在林口三井 Outlet 裡的地中海風味早午餐，逛街時順道用餐。",
+   "intro": "林口三井Outlet裡的地中海餐廳，靠烤帕尼尼起家",
+   "highlights": [
+    {
+     "id": "brunch-toasteria-linkou",
+     "for": [
+      "shopping"
+     ],
+     "text": "在1館2樓戶外區，逛到一半就能進來吃",
+     "main": true,
+     "sources": [
+      "https://www.ctee.com.tw/news/20251001701394-431207"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-linkou",
+     "for": [
+      "brunch"
+     ],
+     "text": "帕尼尼、義大利麵和地中海早餐都有",
+     "main": true,
+     "sources": [
+      "https://www.ctee.com.tw/news/20251001701394-431207"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-linkou",
+     "for": [
+      "pets"
+     ],
+     "text": "毛小孩可以陪吃，但不能爬上餐桌椅",
+     "main": false,
+     "sources": [
+      "https://www.toasteriacafe.com/location"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "brunch-toasteria-linkou",
+     "for": [
+      "family"
+     ],
+     "text": "小小孩來吃飯，店裡備有嬰兒座椅",
+     "main": false,
+     "sources": [
+      "https://www.toasteriacafe.com/location"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "sources": [
     "https://www.toasteriacafe.com/location",
     "https://restaurant-week.flavornews.com.tw/en/restaurant/62",
@@ -2048,17 +5051,137 @@
     "sat": "09:00-17:00",
     "sun": "09:00-17:00"
    },
-   "hoursNote": "16:00停售；暑假天天開",
+   "hoursNote": "16:00停售；暑假、連假週一照開；除夕和前一日休",
    "mrt": "台鐵海科館站",
+   "price": "主題館全票200元",
    "tags": [
     "雨天可去"
    ],
-   "intro": "八斗子海邊的海洋博物館，從深海生物看到大船，雨天也能玩一整天。",
+   "intro": "八斗子的海洋博物館，用大模型和互動遊戲認識海洋",
+   "highlights": [
+    {
+     "id": "place-nmmst",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "穿過十分之一大的貨櫃船，看機艙構造",
+     "main": true,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/contenttab/220/1598/0"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "走過黑暗隧道，看深海魚和沉底的鯨屍",
+     "main": true,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/contenttab/220/1597/0"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "兒童廳有迷你漁船，能開船、釣魚",
+     "main": true,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/contenttab/220/1593/0"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "exhibit",
+      "handsOn"
+     ],
+     "text": "水產廳可以體驗群游和鏢旗魚",
+     "main": false,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/content/314",
+      "https://www.nmmst.gov.tw/chhtml/contenttab/220/1592/0"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [],
+     "text": "這裡看的是模型，活魚在潮境智能館",
+     "main": false,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/content/537",
+      "https://www.nmmst.gov.tw/chhtml/contenttab/220/1596/0"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "family"
+     ],
+     "text": "兒童廳分三場開放，適合4到8歲，要脫鞋",
+     "main": false,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/content/206",
+      "https://www.nmmst.gov.tw/chhtml/contenttab/220/1593/0"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "nature",
+      "park",
+      "family"
+     ],
+     "text": "園區的潮境公園有大草皮和滑沙池",
+     "main": false,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/content/537"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "photo"
+     ],
+     "text": "復育公園的掃把裝置像要飛天，旁邊就是海",
+     "main": false,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/content/537"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmst",
+     "for": [
+      "coffee"
+     ],
+     "text": "主題館五樓有下午茶，看得到海",
+     "main": false,
+     "sources": [
+      "https://www.nmmst.gov.tw/chhtml/content/368"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "爸爸當上船長，全家馬上暈船，船還沒開。",
    "sources": [
-    "https://www.nmmst.gov.tw/"
+    "https://www.nmmst.gov.tw/",
+    "https://www.nmmst.gov.tw/chhtml/content/216"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-29",
    "pictures": {
     "together": 2,
     "alone": 2,
@@ -2086,7 +5209,109 @@
    "tags": [
     "免費"
    ],
-   "intro": "和平路上整排雕花立面的老街屋，抬頭看比低頭吃還忙，豆干是必買伴手禮。",
+   "intro": "和平路、中山路一帶的百年老街，整排牌樓雕花都不同",
+   "highlights": [
+    {
+     "id": "place-daxi",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "中山路建成商行有圓頂，上面寫簡字",
+     "main": true,
+     "sources": [
+      "https://health.tvbs.com.tw/strong/349516"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [
+      "photo"
+     ],
+     "text": "大溪橋只給人走，橋頭做得像城堡",
+     "main": true,
+     "sources": [
+      "https://health.tvbs.com.tw/strong/349516"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [
+      "shopping"
+     ],
+     "text": "老街買得到豆干和麥芽花生糖",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358242",
+      "https://supertaste.tvbs.com.tw/hot/344973"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [
+      "nightView"
+     ],
+     "text": "晚上大溪橋的鋼索會亮燈變色",
+     "main": false,
+     "sources": [
+      "https://health.tvbs.com.tw/strong/349516"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [],
+     "text": "車停河西，走過大溪橋再上老街",
+     "main": false,
+     "sources": [
+      "https://health.tvbs.com.tw/strong/349516"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [
+      "free"
+     ],
+     "text": "逛老街和木藝博物館都免費，吃買另計",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358242"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [
+      "oldStreet",
+      "exhibit",
+      "rain"
+     ],
+     "text": "下雨可以進木藝博物館，展覽就在老屋裡",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358242"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-daxi",
+     "for": [
+      "oldStreet",
+      "shopping",
+      "coffee"
+     ],
+     "text": "新南老街有老宅改成的咖啡館和文創店",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/pack/358242"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "爸爸的陀螺飛出去，最後在哥哥頭上轉。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001107&id=2488"
@@ -2130,7 +5355,60 @@
    "tags": [
     "推車友善"
    ],
-   "intro": "大樹很多、走一圈剛剛好的動物園，小小孩也逛得完，園內可以借嬰兒推車。",
+   "intro": "1936年開園的小動物園，看動物沒有鐵籠擋著",
+   "highlights": [
+    {
+     "id": "place-hsinchu-zoo",
+     "for": [
+      "family"
+     ],
+     "text": "河馬樂樂家有矮窗，小孩不用抱就看到",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/321167"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hsinchu-zoo",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "舊鳥籠改成繩網，換小朋友進去爬",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/321167"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hsinchu-zoo",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "看得到狐獴家族，2026年生了兩隻寶寶",
+     "main": true,
+     "sources": [
+      "https://cna.com.tw/postwrite/chi/439402"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hsinchu-zoo",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "地下通道隔著玻璃，可以近看孟加拉虎",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/321167"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "全家要自拍，嘴巴最大的是河馬。",
    "sources": [
     "https://zoo.hccg.gov.tw/newzoo/app/artwebsite?module=artwebsite&id=40&serno=null"
@@ -2168,21 +5446,111 @@
     "sat": "09:00-17:00",
     "sun": "09:00-17:00"
    },
-   "hoursNote": "16:30停售；逢國定假日照開",
+   "hoursNote": "16:30停售；逢國定假日照開；除夕和前一日休",
    "mrt": "台鐵頭城站",
    "walkFromMRT": 20,
    "parking": "館外收費停車場",
-   "price": "常設展100元",
+   "price": "常設展100元，兒童考古廳另收50元",
    "tags": [
     "雨天可去"
    ],
-   "intro": "像一塊大石頭從水邊斜斜長出來的博物館，裡面從山上一路逛到海邊，把宜蘭走一遍。",
+   "intro": "外形像海邊單面山的博物館，從宜蘭的山一路看到海",
+   "highlights": [
+    {
+     "id": "place-lanyang",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "室內四層，看得到檜木林、水車和漁船",
+     "main": true,
+     "sources": [
+      "https://www.lym.gov.tw/ch/exhibition/permanent-exhibition/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lanyang",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "兒童考古廳可以動手體驗發掘和修復",
+     "main": true,
+     "sources": [
+      "https://www.lym.gov.tw/ch/exhibition/permanent-exhibition/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lanyang",
+     "for": [
+      "photo"
+     ],
+     "text": "外牆石材照韋瓦第四季的旋律排列",
+     "main": true,
+     "sources": [
+      "https://www.lym.gov.tw/ch/about/architectural/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lanyang",
+     "for": [
+      "family"
+     ],
+     "text": "考古廳現場抽號碼牌，還要穿襪子",
+     "main": false,
+     "sources": [
+      "https://www.lym.gov.tw/ch/audience-service/visit/lym-kids/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lanyang",
+     "for": [
+      "stroller"
+     ],
+     "text": "一樓免費借兒童推車，電梯到各展廳",
+     "main": false,
+     "sources": [
+      "https://www.lym.gov.tw/ch/audience-service/facility/lym/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lanyang",
+     "for": [
+      "coffee"
+     ],
+     "text": "館內恐龍咖啡廳有咖啡和每日蛋糕",
+     "main": false,
+     "sources": [
+      "https://www.lym.gov.tw/ch/audience-service/shop/restaurant/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lanyang",
+     "for": [
+      "nature"
+     ],
+     "text": "館外是烏石港濕地，環水步道1.7公里",
+     "main": false,
+     "sources": [
+      "https://www.lym.gov.tw/ch/about/wushih-wet-land/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "房子是斜的，全家也跟著斜了一個下午。",
    "sources": [
     "https://www.lym.gov.tw/ch/audience-service/visit/",
-    "https://www.lym.gov.tw/ch/audience-service/traffic/"
+    "https://www.lym.gov.tw/ch/audience-service/traffic/",
+    "https://www.lym.gov.tw/ch/audience-service/visit/lym-kids/"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-29",
    "pictures": {
     "together": 2,
     "alone": 2,
@@ -2216,19 +5584,102 @@
     "sat": "09:00-17:00",
     "sun": "09:00-17:00"
    },
-   "hoursNote": "16:30停售；逢假日週一照開",
+   "hoursNote": "16:30停售；逢假日週一照開；科學中心3、5樓暫停開放",
    "parking": "三處停車場，持票有優惠",
+   "price": "展示場全票120元",
    "tags": [
     "雨天可去",
     "推車友善"
    ],
-   "intro": "會動的恐龍、太空和人體一次看個夠的科學博物館，旁邊還有熱帶雨林溫室植物園。",
+   "intro": "恐龍、人體和太空劇場都有的科學博物館，旁邊還有熱帶雨林溫室",
+   "highlights": [
+    {
+     "id": "place-nmns",
+     "for": [
+      "exhibit",
+      "rain",
+      "family"
+     ],
+     "text": "7公尺長的機械暴龍，會動也會叫",
+     "main": true,
+     "sources": [
+      "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmns",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "生命科學廳看得到古埃及木乃伊",
+     "main": true,
+     "sources": [
+      "https://www.nmns.edu.tw/ch/exhibitions/galleries/life-science-hall/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmns",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "科學中心地下樓能玩光影互動機台",
+     "main": true,
+     "sources": [
+      "https://www.nmns.edu.tw/ch/exhibitions/galleries/science-center/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmns",
+     "for": [
+      "nature"
+     ],
+     "text": "溫室約40公尺高，走進去是熱帶雨林",
+     "main": false,
+     "sources": [
+      "https://www.nmns.edu.tw/ch/exhibitions/galleries/botanical-garden/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmns",
+     "for": [
+      "nature"
+     ],
+     "text": "園區有小黑蚊，要穿長袖或噴防蚊液",
+     "main": false,
+     "sources": [
+      "https://www.nmns.edu.tw/ch/visit/hours/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmns",
+     "for": [
+      "stroller"
+     ],
+     "text": "服務中心能借娃娃車，植物園停車場有電梯",
+     "main": false,
+     "sources": [
+      "https://www.nmns.edu.tw/ch/visit/space/helpdesk/index.html",
+      "https://www.nmns.edu.tw/ch/visit/traffic/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "恐龍叫了一聲，全家抱在一起，只有妹妹問牠叫什麼名字。",
    "sources": [
     "https://www.nmns.edu.tw/ch/visit/hours/",
-    "https://www.nmns.edu.tw/ch/visit/traffic/"
+    "https://www.nmns.edu.tw/ch/visit/traffic/",
+    "https://www.nmns.edu.tw/ch/visit/ticket/index.html",
+    "https://www.nmns.edu.tw/ch/exhibitions/galleries/science-center/"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-29",
    "pictures": {
     "together": 2,
     "alone": 2,
@@ -2257,7 +5708,107 @@
    "tags": [
     "免費"
    ],
-   "intro": "走上木棧道，腳下是螃蟹，前面是風車和夕陽，水面會把天空整個倒過來。",
+   "intro": "大甲溪出海口的濕地，沿木棧道走進去看風車和夕陽",
+   "highlights": [
+    {
+     "id": "place-gaomei",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "木棧道邊就看得到招潮蟹和彈塗魚",
+     "main": true,
+     "sources": [
+      "https://news.pts.org.tw/article/701661"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "沿海堤的自行車道也能看夕陽、賞鳥",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001112&id=R117"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [
+      "nature"
+     ],
+     "text": "全台最大片的雲林莞草長在這裡",
+     "main": false,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001112&id=R117"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [],
+     "text": "漲潮前後1.5到2小時，木棧道不開放",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/349975",
+      "https://www.nownews.com/news/6416223"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [],
+     "text": "天黑後別闖木棧道，違規會被重罰",
+     "main": false,
+     "sources": [
+      "https://news.pts.org.tw/article/701661"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "木棧道盡頭的開放區可以玩水、玩沙",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/349975"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "濕地水面會映出天空和風車",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/349975"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gaomei",
+     "for": [
+      "free"
+     ],
+     "text": "看濕地、走木棧道免費，停車場在美堤街",
+     "main": false,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001112&id=R117",
+      "https://gaomei.com.tw/faq/traffic-parking/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "螃蟹橫著走，爸爸也橫著走，最後大家都橫著走。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001112&id=R117",
@@ -2304,7 +5855,125 @@
    "tags": [
     "免費"
    ],
-   "intro": "港邊的舊倉庫變成藝術園區，到處都是大型裝置，走到哪裡拍到哪裡。",
+   "intro": "港邊的舊倉庫變成藝術園區，到處都有大型裝置",
+   "highlights": [
+    {
+     "id": "place-pier2",
+     "for": [
+      "exhibit",
+      "rain",
+      "family"
+     ],
+     "text": "鐵道館有逾百坪火車模型，重現全台鐵路",
+     "main": true,
+     "sources": [
+      "https://pier2.khcc.gov.tw/hamasen/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "family"
+     ],
+     "text": "假日能坐貨車改成的哈瑪星號，現場買票",
+     "main": true,
+     "sources": [
+      "https://pier2.khcc.gov.tw/CoastalRailway/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "park",
+      "photo",
+      "family"
+     ],
+     "text": "草地和鐵軌上展示各式老火車",
+     "main": false,
+     "sources": [
+      "https://pier2.khcc.gov.tw/CoastalRailway/",
+      "https://travel.udn.com/travel/story/7209/9382624"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "family"
+     ],
+     "text": "未滿110公分的孩子搭哈瑪星號要大人陪",
+     "main": false,
+     "sources": [
+      "https://pier2.khcc.gov.tw/CoastalRailway/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "photo",
+      "free"
+     ],
+     "text": "戶外裝置免費看，當代館和駁二塔要買票",
+     "main": false,
+     "sources": [
+      "https://pier2.khcc.gov.tw/ticket/",
+      "https://pier2.khcc.gov.tw/about/",
+      "https://travel.ettoday.net/article/1495020.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "shopping"
+     ],
+     "text": "C5和C7倉庫的駁二選物，賣插畫和文創小物",
+     "main": false,
+     "sources": [
+      "https://pier2.khcc.gov.tw/news/163/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "shopping"
+     ],
+     "text": "假日常有市集，攤位沿著大義倉庫排開",
+     "main": false,
+     "sources": [
+      "https://travel.udn.com/travel/story/7209/9382624"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "stroller"
+     ],
+     "text": "各展場門口都有坡道，推車好進出",
+     "main": false,
+     "sources": [
+      "https://pier2.khcc.gov.tw/accessibility/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-pier2",
+     "for": [
+      "pets"
+     ],
+     "text": "寵物進展場不能落地，細節看各館門口公告",
+     "main": false,
+     "sources": [
+      "https://pier2.khcc.gov.tw/ticket/"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "哥哥說他是藝術品，站了五分鐘，真的有人來拍。",
    "sources": [
     "https://pier2.khcc.gov.tw/",
@@ -2344,7 +6013,7 @@
     "sat": "09:30-17:30",
     "sun": "09:30-17:30"
    },
-   "hoursNote": "16:30停售；戶外園區到18:30",
+   "hoursNote": "17:00前入場(特展16:30)；戶外園區到18:30",
    "mrt": "台鐵保安站",
    "parking": "館區有多處停車場",
    "price": "常設展200元",
@@ -2352,13 +6021,93 @@
     "雨天可去",
     "推車友善"
    ],
-   "intro": "像歐洲宮殿的博物館，裡面有名畫、樂器和動物標本，戶外園區免費參觀。",
+   "intro": "像歐洲宮殿的博物館，看得到名畫、樂器和動物標本",
+   "highlights": [
+    {
+     "id": "place-chimei",
+     "for": [
+      "photo",
+      "exhibit",
+      "rain",
+      "family"
+     ],
+     "text": "動物廳有北極熊獵海豹的立體場景，能合照",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/hot/326083"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chimei",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "樂器廳的提琴收藏是世界第一",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chimei",
+     "for": [
+      "park",
+      "photo"
+     ],
+     "text": "不買票也能在戶外園區散步、拍宮殿外觀",
+     "main": true,
+     "sources": [
+      "https://www.chimeimuseum.org/visit"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chimei",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "兵器廳展出世界各地的古兵器",
+     "main": false,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chimei",
+     "for": [
+      "stroller"
+     ],
+     "text": "館內可以借嬰兒推車，只有10台",
+     "main": false,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chimei",
+     "for": [
+      "coffee"
+     ],
+     "text": "2樓深藍咖啡館有甜點和飲品，週二週三休",
+     "main": false,
+     "sources": [
+      "https://www.chimeimuseum.org/visit/cafe"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "到了宮殿門口，爸爸堅持大家要叫他國王。",
    "sources": [
     "https://www.chimeimuseum.org/visit",
     "https://www.taiwan.net.tw/m1.aspx?id=2574&sNo=0001119"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-29",
    "pictures": {
     "together": 2,
     "friends": {
@@ -2397,7 +6146,98 @@
    "tags": [
     "推車友善"
    ],
-   "intro": "從大貓熊、企鵝到穿山甲，走一整天也看不完，園裡還有遊客列車可以坐。",
+   "intro": "從大貓熊、企鵝到穿山甲，走一整天也看不完的動物園",
+   "highlights": [
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "大貓熊、無尾熊、企鵝都有室內館，下雨能看",
+     "main": true,
+     "sources": [
+      "https://www.zoo.gov.taipei/News.aspx?n=0E2F1BDD15CF608D&sms=4B48AE9F06DCAA6F"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "family"
+     ],
+     "text": "先坐遊客列車到鳥園站，再一路往下逛",
+     "main": true,
+     "sources": [
+      "https://www.zoo.gov.taipei/cp.aspx?n=C58A7BEC6E745E89"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "family"
+     ],
+     "text": "只有一兩小時，就看無尾熊、大貓熊、穿山甲",
+     "main": false,
+     "sources": [
+      "https://www.zoo.gov.taipei/cp.aspx?n=C58A7BEC6E745E89"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "nature",
+      "stroller"
+     ],
+     "text": "四條步道沒有階梯，推車沿路看動物和植物",
+     "main": false,
+     "sources": [
+      "https://www.zoo.gov.taipei/cp.aspx?n=C58A7BEC6E745E89"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "family"
+     ],
+     "text": "幼兒三輪車、滑板和腳踏車不能帶進去",
+     "main": false,
+     "sources": [
+      "https://www.zoo.gov.taipei/News_Content.aspx?n=47AC69A18A120E02&sms=F3B2EF982C0582B3&s=A8DA5E918E98010F"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "兒童動物區能近看羊駝和迷你馬",
+     "main": false,
+     "sources": [
+      "https://www.zoo.gov.taipei/News_Content.aspx?n=27AD3418659070A4&sms=589C9E9F5E8CEAE4&s=6F9CDDCD0BDE957D"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-taipei-zoo",
+     "for": [
+      "exhibit",
+      "rain",
+      "family"
+     ],
+     "text": "教育中心有恐龍探索館和動物標本",
+     "main": false,
+     "sources": [
+      "https://www.zoo.gov.taipei/News_Content.aspx?n=A68317C56FC00CF7&sms=397FD6A88BDEB1EC&s=64BCD01F16472515"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "爸爸要吃香蕉，玻璃後面每一隻都在看。",
    "sources": [
     "https://www.zoo.gov.taipei/cp.aspx?n=7D54CBE2525F75B8",
@@ -2440,7 +6280,84 @@
    "hoursNote": "17:00停售；5到10月到19:00",
    "price": "全票120元",
    "tags": [],
-   "intro": "蕈狀岩和豆腐岩排在海邊，天氣好的時候，連海都藍得很認真。",
+   "intro": "蕈狀岩和豆腐岩排在海邊，夏天還能下海水池玩水",
+   "highlights": [
+    {
+     "id": "place-heping-island",
+     "for": [
+      "nature",
+      "photo",
+      "family"
+     ],
+     "text": "沿路找豬頭岩、海豹岩和人面獅身岩",
+     "main": true,
+     "sources": [
+      "https://www.hpigeopark.org/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-heping-island",
+     "for": [
+      "family"
+     ],
+     "text": "親親水池約60公分深，玩水要穿防滑鞋",
+     "main": true,
+     "sources": [
+      "https://www.hpigeopark.org/hours-admission"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-heping-island",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "可以帶食物野餐，小帳篷限草原和沙灘搭",
+     "main": false,
+     "sources": [
+      "https://www.hpigeopark.org/faq"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-heping-island",
+     "for": [],
+     "text": "門票不含阿拉寶灣秘境，那是另外的行程",
+     "main": false,
+     "sources": [
+      "https://www.hpigeopark.org/hours-admission"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-heping-island",
+     "for": [
+      "pets"
+     ],
+     "text": "寵物繫牽繩就能進來，還有寵物友善泳池",
+     "main": false,
+     "sources": [
+      "https://www.hpigeopark.org/faq"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-heping-island",
+     "for": [
+      "stroller"
+     ],
+     "text": "遊客中心免費借嬰兒車，步道平緩好走",
+     "main": false,
+     "sources": [
+      "https://www.hpigeopark.org/services",
+      "https://www.northguan-nsa.gov.tw/user/article.aspx?Lang=1&SNo=04005328",
+      "https://www.hpigeopark.org/accessible-tourism"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "海風好大，爸爸的毛全部往右邊跑。",
    "sources": [
     "https://www.hpigeopark.org/hours-admission"
@@ -2484,7 +6401,98 @@
     "推車友善",
     "免費"
    ],
-   "intro": "不用門票的大美術館，看完畫還有雕塑公園可以散步，也能借娃娃車。",
+   "intro": "不用門票的大美術館，看完畫還有雕塑公園可以散步",
+   "highlights": [
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "兒藝基地有五個洞穴主題區，給0到10歲玩",
+     "main": true,
+     "sources": [
+      "https://www.ntmofa.gov.tw/child/cp.aspx?n=2667"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "family"
+     ],
+     "text": "兒藝基地每場90分鐘，先預約或現場登記",
+     "main": true,
+     "sources": [
+      "https://event.culture.tw/NTMOFA/portal/ArtistSpace/R0502MAction?preview=Y&spaceId=2A001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "兒童繪本區有國內外得獎繪本，分場次進場",
+     "main": false,
+     "sources": [
+      "https://event.culture.tw/NTMOFA/portal/ArtistSpace/R0502MAction?spaceId=1A004"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "開館日10:30和14:30有定時導覽",
+     "main": false,
+     "sources": [
+      "https://www.ntmofa.gov.tw/cp.aspx?n=1421"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "stroller"
+     ],
+     "text": "館內免費借娃娃車，限15公斤以下的孩子",
+     "main": false,
+     "sources": [
+      "https://www.ntmofa.gov.tw/cp.aspx?n=1421"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "exhibit",
+      "free"
+     ],
+     "text": "全館免費看展，只有部分售票特展要另外買票",
+     "main": false,
+     "sources": [
+      "https://accessibility.moc.gov.tw/NTMOFA/cp.aspx?n=4726"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ntmofa",
+     "for": [
+      "park"
+     ],
+     "text": "戶外有48件雕塑，還規劃三條散步路線",
+     "main": false,
+     "sources": [
+      "https://accessibility.moc.gov.tw/NTMOFA/cp.aspx?n=4726"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "妹妹問這張畫在畫什麼，爸爸想了很久，說：星期三。",
    "sources": [
     "https://www.ntmofa.gov.tw/cp.aspx?n=1420",
@@ -2526,7 +6534,71 @@
    "hoursNote": "遊客中心時間；下雨屋頂不開放",
    "parking": "有停車場",
    "tags": [],
-   "intro": "兩道彎彎的清水模像手一樣抱著湖，旁邊就是環湖自行車道。",
+   "intro": "兩道彎彎的清水模像手一樣抱著湖，旁邊就是自行車道",
+   "highlights": [
+    {
+     "id": "place-sunmoonlake",
+     "for": [
+      "photo"
+     ],
+     "text": "水池映出湖光山色，適合拍倒影",
+     "main": true,
+     "sources": [
+      "https://www.sunmoonlake.gov.tw/attractions/Attractions?A=20&Id=78"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sunmoonlake",
+     "for": [
+      "nature"
+     ],
+     "text": "騎車經過同心橋、永結橋，一路到水社碼頭",
+     "main": true,
+     "sources": [
+      "https://www.sunmoonlake.gov.tw/attractions/Attractions?A=20&Id=78"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sunmoonlake",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "草坡從地面接到屋頂，晴天可以走上去",
+     "main": false,
+     "sources": [
+      "https://www.sunmoonlake.gov.tw/attractions/Attractions?A=20&Id=78"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sunmoonlake",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "遊客中心有3D影片，也展出水沙連的特產工藝",
+     "main": false,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=412&sNo=0001114"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sunmoonlake",
+     "for": [
+      "family"
+     ],
+     "text": "遊客中心有哺乳室、親子廁所和婦幼車位",
+     "main": false,
+     "sources": [
+      "https://www.sunmoonlake.gov.tw/attractions/Attractions?A=20&Id=78"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "說好騎車環湖，爸爸騎到第一棵樹就說到了。",
    "sources": [
     "https://www.sunmoonlake.gov.tw/attractions/Attractions?A=20&Id=78",
@@ -2570,7 +6642,99 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "從工業機器到氣候變遷，好幾層樓的科技展覽，還有大銀幕電影院。",
+   "intro": "從工業機器到氣候變遷，好幾層樓的科技展覽和大銀幕電影",
+   "highlights": [
+    {
+     "id": "place-nstm",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "Fun城市有小馬路和紅綠燈，適合3到8歲",
+     "main": true,
+     "sources": [
+      "https://www.nstm.gov.tw/Exhibition.aspx?KeyID=aae22bfe-37bb-4b50-bf1f-6b3700b8d5cc"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nstm",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "2樓看機械手臂，弄懂關節和連桿怎麼動",
+     "main": true,
+     "sources": [
+      "https://mobile.nstm.gov.tw/Tour?id=2F-1&page=1"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nstm",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "孩子能當小主播，錄交通安全廣播",
+     "main": false,
+     "sources": [
+      "https://www.nstm.gov.tw/Exhibition.aspx?KeyID=aae22bfe-37bb-4b50-bf1f-6b3700b8d5cc"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nstm",
+     "for": [
+      "family"
+     ],
+     "text": "兒童電動車限身高90到130公分，要拿號碼牌",
+     "main": false,
+     "sources": [
+      "https://www.nstm.gov.tw/Exhibition.aspx?KeyID=4c62aecc-749e-4795-8f7e-dc7ee52d5132"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nstm",
+     "for": [
+      "family"
+     ],
+     "text": "Fun城市每場50分鐘，最多100人",
+     "main": false,
+     "sources": [
+      "https://www.nstm.gov.tw/Exhibition.aspx?KeyID=aae22bfe-37bb-4b50-bf1f-6b3700b8d5cc"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nstm",
+     "for": [
+      "stroller"
+     ],
+     "text": "大廳右側服務台借嬰兒車，上下樓有電梯",
+     "main": false,
+     "sources": [
+      "https://www.nstm.gov.tw/Reference/Environment/FloorProfile.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nstm",
+     "for": [
+      "shopping",
+      "family"
+     ],
+     "text": "一樓易奇趣賣益智玩具，有些能先試玩",
+     "main": false,
+     "sources": [
+      "https://www.nstm.gov.tw/Reference/VisitorInformation/GiftInfo.htm"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "齒輪轉一圈，爸爸的眼睛也轉一圈。",
    "sources": [
     "https://www.nstm.gov.tw/",
@@ -2615,7 +6779,84 @@
    "tags": [
     "推車友善"
    ],
-   "intro": "海浪和風刻出來的石頭公園，女王頭、仙女鞋都在這裡，邊走邊猜像什麼。",
+   "intro": "海浪和風刻出來的奇岩公園，女王頭、仙女鞋都在這裡",
+   "highlights": [
+    {
+     "id": "place-yehliu",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "蕈狀岩從沒脖子、細脖子到斷脖子都看得到",
+     "main": true,
+     "sources": [
+      "https://www.ylgeopark.org.tw/AboutYehliuView/CenturyOldRocks"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-yehliu",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "有名的石頭都在第一、二區，約1小時走完",
+     "main": true,
+     "sources": [
+      "https://www.ylgeopark.org.tw/VisitInformationView/CommonProblem"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-yehliu",
+     "for": [
+      "stroller"
+     ],
+     "text": "坡道一路通到女王頭，也能借嬰兒推車",
+     "main": false,
+     "sources": [
+      "https://www.ylgeopark.org.tw/ServeAndShopView/Accessibility"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-yehliu",
+     "for": [
+      "nature"
+     ],
+     "text": "單面山步道約1.5小時，沿路植物很多",
+     "main": false,
+     "sources": [
+      "https://www.ylgeopark.org.tw/VisitInformationView/CommonProblem"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-yehliu",
+     "for": [
+      "family"
+     ],
+     "text": "園區不能玩水，也不能騎滑板車",
+     "main": false,
+     "sources": [
+      "https://www.ylgeopark.org.tw/VisitInformationView/CommonProblem"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-yehliu",
+     "for": [
+      "pets"
+     ],
+     "text": "可以帶寵物進來，全程要繫牽繩",
+     "main": false,
+     "sources": [
+      "https://www.ylgeopark.org.tw/VisitInformationView/CommonProblem",
+      "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "風好大，合照裡的爸爸只剩一頂帽子。",
    "sources": [
     "https://www.ylgeopark.org.tw/VisitInformationView/TicketPrice",
@@ -2658,7 +6899,103 @@
    "mrt": "阿里山車站",
    "price": "國人200元；搭客運來150元",
    "tags": [],
-   "intro": "坐小火車看日出、走進巨木森林，雲海常常就在腳下，記得多帶一件外套。",
+   "intro": "坐小火車看日出、走進巨木森林的高山園區，記得帶外套",
+   "highlights": [
+    {
+     "id": "place-alishan",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "祝山看日出，從阿里山站坐小火車約40分鐘",
+     "main": true,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [
+      "nature"
+     ],
+     "text": "巨木群棧道有近四十棵紅檜巨木",
+     "main": true,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [],
+     "text": "日出遊園車，前一天16:40前可以先買票",
+     "main": false,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [],
+     "text": "冬天平均只有6.4度，最冷會到零下",
+     "main": false,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [
+      "nature"
+     ],
+     "text": "祝山、沼平常有獼猴，不要餵也不要靠近",
+     "main": false,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [
+      "family"
+     ],
+     "text": "幼兒走各條步道都合適，但部分路段難推車",
+     "main": false,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "博物館和生態館開到16:30，下雨能進去看",
+     "main": false,
+     "sources": [
+      "https://www.forest.gov.tw/0000184"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-alishan",
+     "for": [
+      "shopping"
+     ],
+     "text": "旅客中心前的商店區賣木製品、茶葉和精油",
+     "main": false,
+     "sources": [
+      "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "天還沒亮就起床，太陽出來的時候，爸爸又睡著了。",
    "sources": [
     "https://recreation.forest.gov.tw/Forest/RA?typ=0&typ_id=0500001",
@@ -2704,7 +7041,101 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "從海底隧道抬頭看，魚從頭上游過去，還有企鵝可以看，館外就是墾丁的海。",
+   "intro": "走進海底隧道抬頭看魚，還有企鵝、海豹和白鯨的水族館",
+   "highlights": [
+    {
+     "id": "place-nmmba",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "每天有企鵝、海豹、海鸚鵡的餵食解說",
+     "main": true,
+     "sources": [
+      "https://www.nmmba.gov.tw/ActiveShow_D_Cus.aspx?n=33D045D1594ED637&sms=00C15C8CDECA96C3"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmba",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "觸摸池每天開3場，每場30分鐘",
+     "main": true,
+     "sources": [
+      "https://www.nmmba.gov.tw/ActiveShow_D_Cus.aspx?n=33D045D1594ED637&sms=00C15C8CDECA96C3"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmba",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "全台第一具藍鯨骨骼標本在這裡",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2242&sNo=0001122"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmba",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "大洋池餵食一天3場，每場15分鐘",
+     "main": false,
+     "sources": [
+      "https://www.nmmba.gov.tw/ActiveShow_D_Cus.aspx?n=33D045D1594ED637&sms=00C15C8CDECA96C3"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmba",
+     "for": [
+      "family"
+     ],
+     "text": "夏天門口能玩水不另收費，記得帶替換衣物",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/hot/355469"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmba",
+     "for": [
+      "stroller"
+     ],
+     "text": "三處服務台免費借嬰兒車，限15公斤以下",
+     "main": false,
+     "sources": [
+      "https://www.nmmba.gov.tw/News_Content.aspx?n=8588FEC0FA3DBDD1&sms=71BF036E2A0F6430&s=B15C89960B8791CF"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nmmba",
+     "for": [
+      "photo",
+      "rain",
+      "family"
+     ],
+     "text": "84公尺的海底隧道，抬頭就能拍到魚群",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/hot/355469",
+      "https://www.nmmba.gov.tw/cp.aspx?n=3A3E61574AC53193&s=D7F94F9DBC1C6F5D"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "企鵝排隊走路，妹妹很自然地排到最後面。",
    "sources": [
     "https://www.nmmba.gov.tw/cp.aspx?n=A6476B49BA86BBD5&s=B3CCAAE6060F5DB7",
@@ -2747,7 +7178,127 @@
    "hoursNote": "夜間延長看官網公告",
    "price": "普通票150元",
    "tags": [],
-   "intro": "紅磚老街裡有工藝、手作和戲可以看，逛累了還能坐渡船吹吹風。",
+   "intro": "紅磚老街裡有工藝、手作和戲可以看，還能坐渡船",
+   "highlights": [
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "老街上能自己做椪糖，也能玩彩噴手繪",
+     "main": true,
+     "sources": [
+      "https://www.px-sunmake.org.tw/plan/6"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "family"
+     ],
+     "text": "臨水劇場和廟埕有親子劇場、踩街遊行",
+     "main": true,
+     "sources": [
+      "https://www.px-sunmake.org.tw/plan/6"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "文昌街換上復古裝，再到黃舉人宅拍照",
+     "main": true,
+     "sources": [
+      "https://www.px-sunmake.org.tw/plan/1"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "park",
+      "photo",
+      "family"
+     ],
+     "text": "迷霧森林每半小時放水霧，孩子可以奔跑",
+     "main": false,
+     "sources": [
+      "https://www.px-sunmake.org.tw/time",
+      "https://www.px-sunmake.org.tw/plan/6",
+      "https://www.px-sunmake.org.tw/plan/1"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "pets"
+     ],
+     "text": "毛孩有專屬樂園，能不能落地各店規定不同",
+     "main": false,
+     "sources": [
+      "https://www.px-sunmake.org.tw/shop/75",
+      "https://www.px-sunmake.org.tw/plan/10"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "stroller"
+     ],
+     "text": "遊客資訊站免費借娃娃車",
+     "main": false,
+     "sources": [
+      "https://accessibility.moc.gov.tw/NCFTA/cp.aspx?n=4736"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "shopping"
+     ],
+     "text": "文昌街和巧藝館好買，有工藝品也有中藥材",
+     "main": false,
+     "sources": [
+      "https://www.px-sunmake.org.tw/plan/8",
+      "https://www.px-sunmake.org.tw/plan/2"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "室內的展示館每天10:30、15:30有導覽",
+     "main": false,
+     "sources": [
+      "https://www.px-sunmake.org.tw/time"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-ncfta-yilan",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "野外廣場的大草原可以野餐、吹泡泡",
+     "main": false,
+     "sources": [
+      "https://www.px-sunmake.org.tw/plan/2"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "看完戲回家，每個人走路都還在踏台步。",
    "sources": [
     "https://www.px-sunmake.org.tw/info",
@@ -2788,7 +7339,96 @@
    },
    "hoursNote": "各店家時間不一",
    "tags": [],
-   "intro": "彎彎的紅磚小巷和老房子，走慢一點，每個轉角都可以拍一張。",
+   "intro": "彎彎的紅磚小巷，兩旁是以前做生意的老街屋",
+   "highlights": [
+    {
+     "id": "place-lukang",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "半邊井一半在牆內給自家，一半在牆外分鄰居",
+     "main": true,
+     "sources": [
+      "https://tourism.chcg.gov.tw/AttractionsContent.aspx?id=152&chk=a85eda86-370a-434e-b612-b04b3dc848ab"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lukang",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "巷子彎來彎去，是為了擋九降風和防盜賊",
+     "main": true,
+     "sources": [
+      "https://tourism.chcg.gov.tw/AttractionsContent.aspx?id=152&chk=a85eda86-370a-434e-b612-b04b3dc848ab"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lukang",
+     "for": [
+      "shopping"
+     ],
+     "text": "鄭興珍餅舖賣鳳眼糕，是百年老餅店",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/amp/20250223tour003"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lukang",
+     "for": [
+      "oldStreet",
+      "exhibit"
+     ],
+     "text": "老醫院變成影像館，一樓免費看鹿港老照片",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/amp/20250223tour003"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lukang",
+     "for": [
+      "oldStreet",
+      "coffee"
+     ],
+     "text": "160年的丁家古厝裡有咖啡館，賣可頌和厚片",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/amp/20250223tour003"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lukang",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "不想走太多路，可以搭電動車邊逛邊聽導覽",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/review/360884"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-lukang",
+     "for": [
+      "handsOn"
+     ],
+     "text": "老街上的阿智捏麵人，可以自己動手捏公仔",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/321176"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "巷子窄窄的，爸爸吸了三次氣才走出來。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?id=C100_441&sNo=0001016",
@@ -2829,7 +7469,60 @@
    },
    "price": "全票70元，臺南市民免費",
    "tags": [],
-   "intro": "紅磚平台上站著一座白色瞭望塔，旁邊還留著很久以前的老城牆。",
+   "intro": "荷蘭人蓋的熱蘭遮堡原址，現在是紅磚平台和白色瞭望塔",
+   "highlights": [
+    {
+     "id": "place-anping-fort",
+     "for": [
+      "photo"
+     ],
+     "text": "爬樓梯上瞭望台，整個安平看得很遠",
+     "main": true,
+     "sources": [
+      "https://www.epochtimes.com/b5/25/2/15/n14437907.htm"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-anping-fort",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "荷蘭時期外城磚牆還在，爬滿老榕樹",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=147&sNo=0001119"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-anping-fort",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "博物館有古堡和市鎮模型，看四百年前樣貌",
+     "main": false,
+     "sources": [
+      "https://n.yam.com/Article/20230923840874"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-anping-fort",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "館內展出安平歷年挖出來的文物",
+     "main": false,
+     "sources": [
+      "https://n.yam.com/Article/20230923840874"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "爸爸說要守住城堡，守到一半就去買豆花了。",
    "sources": [
     "https://www.twtainan.net/zh-tw/attractions/detail/671/",
@@ -2871,7 +7564,67 @@
    "hoursNote": "17:00後停止入園",
    "price": "全票250元",
    "tags": [],
-   "intro": "高高的杉樹和竹林把太陽遮得剛剛好，大學池上的竹橋是一定要走的。",
+   "intro": "臺大管理的森林園區，一路走在高高的杉樹和竹林下",
+   "highlights": [
+    {
+     "id": "place-xitou",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "大學池的弓形竹橋，走起來會左右晃",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2101&sNo=0001114"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-xitou",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "空中走廊離地約8層樓高，平視樹冠",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?id=2101&sNo=0001114"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-xitou",
+     "for": [
+      "family"
+     ],
+     "text": "不想走可搭電動車到大學池，回程末班16:00",
+     "main": false,
+     "sources": [
+      "https://www.exfo.ntu.edu.tw/xitou/page.php?id=20"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-xitou",
+     "for": [],
+     "text": "獼猴會搶東西，手上的食物和包包要顧好",
+     "main": false,
+     "sources": [
+      "https://www.exfo.ntu.edu.tw/xitou/page.php?id=13"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-xitou",
+     "for": [],
+     "text": "狗、貓等哺乳類寵物都不能入園",
+     "main": false,
+     "sources": [
+      "https://www.exfo.ntu.edu.tw/xitou/page.php?id=13"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "走過竹橋的時候，水裡也有四個人在走。",
    "sources": [
     "https://www.exfo.ntu.edu.tw/xitou/page.php?id=16",
@@ -2918,7 +7671,108 @@
     "尿布台",
     "寵物友善"
    ],
-   "intro": "大片草地上有乳牛和小鴨，可以餵小牛喝奶，門票還能換一杯乳製品。",
+   "intro": "大片草地上有乳牛和綿羊，門票還能換一杯乳製品",
+   "highlights": [
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "拿大奶瓶餵小牛，奶量有限，餵完就沒了",
+     "main": true,
+     "sources": [
+      "https://www.flyingcow.com.tw/diy/index.php?index_m_id=2"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "小鴨聽鈴聲在草地遊行，會跑來吃手上飼料",
+     "main": true,
+     "sources": [
+      "https://www.flyingcow.com.tw/diy/ins.php?index_id=5"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "親手擠牛奶不用預約，要滿130公分",
+     "main": true,
+     "sources": [
+      "https://www.flyingcow.com.tw/diy/ins.php?index_id=2"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "pets"
+     ],
+     "text": "狗要牽繩、戴疫苗頸牌，室內餐廳不能進",
+     "main": false,
+     "sources": [
+      "https://www.flyingcow.com.tw/information/index.php?index_id=3"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [],
+     "text": "園區是丘陵地，有樓梯和斜坡，別帶滑步車",
+     "main": false,
+     "sources": [
+      "https://www.flyingcow.com.tw/information/index.php?index_id=3"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "大草原配紅屋頂木屋，像歐洲鄉村",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/336814"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "有兒童遊戲區和草原活動區，可以跑跳",
+     "main": false,
+     "sources": [
+      "https://www.flyingcow.com.tw/information/index.php?index_id=6"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-flyingcow",
+     "for": [
+      "coffee"
+     ],
+     "text": "吃得到自家鮮奶做的布丁、奶酪和優格",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/336814"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "小牛喝完奶打了一個嗝，爸爸也跟著打了一個。",
    "sources": [
     "https://www.flyingcow.com.tw/information/index.php?index_id=1",
@@ -2968,7 +7822,109 @@
     "推車友善",
     "免費"
    ],
-   "intro": "不用門票的大展館，有兒童館和客家生活展覽，下雨天也能慢慢逛。",
+   "intro": "介紹客家歷史和生活的大展館，另外有一區兒童館",
+   "highlights": [
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "兒童館有體感遊戲，10公尺寬的動畫牆",
+     "main": true,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/1258/7372/8011/"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "常設展講客家人怎麼遷徙、過日子",
+     "main": true,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/1258/1259/1811/post"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "地下一樓的好客劇場，一天放六場動畫片",
+     "main": false,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/1258/1261/167683/post"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "nature"
+     ],
+     "text": "戶外有2公里卵石步道和生態池",
+     "main": false,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/12339/1284/2526/post"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [],
+     "text": "卵石步道雨後很滑，要穿平底鞋",
+     "main": false,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/12339/1284/2526/post"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "stroller"
+     ],
+     "text": "娃娃車在1號服務台免費借，館內有坡道和電梯",
+     "main": false,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/1242/1247/1662/post",
+      "https://thcdc.hakka.gov.tw/1240/1241/1242/1248/1681/post"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "free"
+     ],
+     "text": "進館看展不用錢，好客劇場和停車另外收費",
+     "main": false,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1310/1327/5462/",
+      "https://thcdc.hakka.gov.tw/1240/1241/1242/1246/1639/post"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hakka-museum",
+     "for": [
+      "shopping"
+     ],
+     "text": "館旁店家賣客家醬菜、福菜和木雕",
+     "main": false,
+     "sources": [
+      "https://thcdc.hakka.gov.tw/1240/1241/12339/1286/2547/post"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "爸爸說擂茶很簡單，後來整張臉都是綠的。",
    "sources": [
     "https://thcdc.hakka.gov.tw/1240/1241/1242/1243/110119/post",
@@ -3003,7 +7959,58 @@
    "lon": 120.99928,
    "hoursNote": "老街全面開放，店家時間不一",
    "tags": [],
-   "intro": "山城裡的小巷子，一路都是桂花湯圓和客家點心，走幾步就想停下來吃。",
+   "intro": "山城裡的客家老街，小巷彎來彎去，一路都是桂花點心",
+   "highlights": [
+    {
+     "id": "place-nanzhuang",
+     "for": [
+      "coffee"
+     ],
+     "text": "桂花巷裡吃桂花冰鎮湯圓，配水果和冰",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358552"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nanzhuang",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "巷尾洗衫坑，居民還在石板上洗衣洗菜",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/review/323328"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nanzhuang",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "日治時期的木造老郵局還在，是老街起點",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358552"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-nanzhuang",
+     "for": [
+      "shopping"
+     ],
+     "text": "買得到桂花釀和手工桂花蛋捲當伴手禮",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/358552"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "說好一人一碗湯圓，爸爸的那碗一直見底。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00259"
@@ -3049,7 +8056,73 @@
     "雨天可去",
     "推車友善"
    ],
-   "intro": "圓弧轉角的老房子配上玻璃新館，還有讓小朋友邊玩邊看的藝術區。",
+   "intro": "1936年的公賣局老房子改成美術館，轉角是圓弧形",
+   "highlights": [
+    {
+     "id": "place-chiayi-art-museum",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "兒童互動區像座庭園，有奇石、松樹和池塘",
+     "main": true,
+     "sources": [
+      "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13505"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chiayi-art-museum",
+     "for": [
+      "photo"
+     ],
+     "text": "木頭梁柱撐起的玻璃屋，面對綠色庭院",
+     "main": true,
+     "sources": [
+      "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13495"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chiayi-art-museum",
+     "for": [
+      "oldStreet",
+      "shopping",
+      "rain"
+     ],
+     "text": "老公賣局的一樓開了誠品書店",
+     "main": false,
+     "sources": [
+      "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13505"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chiayi-art-museum",
+     "for": [
+      "stroller"
+     ],
+     "text": "全館有坡道和電梯，服務台可借嬰兒車",
+     "main": false,
+     "sources": [
+      "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13504"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-chiayi-art-museum",
+     "for": [
+      "exhibit"
+     ],
+     "text": "展覽導覽平日兩場、假日三場，每場限20人",
+     "main": false,
+     "sources": [
+      "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13504"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "我們坐在院子裡看房子，房子也彎彎地看著我們。",
    "sources": [
     "https://chiayiartmuseum.chiayi.gov.tw/cp.aspx?n=13504",
@@ -3090,7 +8163,56 @@
     "sun": "08:00-16:00"
    },
    "tags": [],
-   "intro": "坐船慢慢開進紅樹林，樹在頭上手牽手，水裡還有一條一樣的隧道。",
+   "intro": "坐竹筏開進800公尺長的水道，兩邊的紅樹林在頭上合起來",
+   "highlights": [
+    {
+     "id": "place-sicao",
+     "for": [
+      "photo"
+     ],
+     "text": "坐第一排或最後一排，最好拍水面倒影",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350075"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sicao",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "船上有人解說，沿路找招潮蟹和彈塗魚",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350075"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sicao",
+     "for": [],
+     "text": "坐滿30人才開船，不然約等30分鐘",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350075"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-sicao",
+     "for": [
+      "exhibit"
+     ],
+     "text": "船票留著，能免費看旁邊的抹香鯨陳列館",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/350075"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "船伕說低頭，爸爸低得太認真，下船才抬起來。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001119&id=A12-00487",
@@ -3124,7 +8246,94 @@
    "hoursNote": "遊客中心9至17時，週二休；店家時間不一",
    "parking": "園區有停車場",
    "tags": [],
-   "intro": "一排排日式老房子變成小店，大樹下慢慢走，看到喜歡的就進去坐坐。",
+   "intro": "一百多棟日式軍官老宿舍，改成餐廳、小店和書店",
+   "highlights": [
+    {
+     "id": "place-victory-village",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "木造日式房子配眷村紅色大門",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/esg/351141"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-victory-village",
+     "for": [
+      "shopping"
+     ],
+     "text": "老宿舍裡開了好幾間獨立書店",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/esg/351141"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-victory-village",
+     "for": [
+      "nightView",
+      "photo"
+     ],
+     "text": "修不回來的老屋留成公園，晚上會打燈",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/esg/351141"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-victory-village",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "孫立人行館混合日式和西洋建築",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/esg/351141"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-victory-village",
+     "for": [],
+     "text": "不少店週二、週三公休，別挑這兩天來",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/esg/351141"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-victory-village",
+     "for": [
+      "free"
+     ],
+     "text": "園區沒有圍牆，散步看老屋免費，吃買另計",
+     "main": false,
+     "sources": [
+      "https://www.bella.tw/articles/design&gadget/59323/pingtung-top-six-attractions-new-landmarks-you-should-visit"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-victory-village",
+     "for": [
+      "coffee"
+     ],
+     "text": "老宿舍裡有咖啡店、冰店和烘焙坊",
+     "main": false,
+     "sources": [
+      "https://udn.com/news/story/7327/9550655",
+      "https://supertaste.tvbs.com.tw/esg/351141"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "每一間院子都好像我們家，爸爸走進去三次。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=A12-00501"
@@ -3165,7 +8374,108 @@
    "hoursNote": "16:00停售",
    "price": "全票440元",
    "tags": [],
-   "intro": "一座山谷裡住著天鵝、草泥馬和好多鳥，還能走進空中步道看雨林。",
+   "intro": "整座山谷的動物農場，有天鵝湖、鳥園和蝴蝶園",
+   "highlights": [
+    {
+     "id": "place-green-world",
+     "for": [
+      "family"
+     ],
+     "text": "草泥馬遊行一天三場，下雨可能取消",
+     "main": true,
+     "sources": [
+      "https://www.green-world.com.tw/time.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "每天15:30有鵜鶘餵食秀",
+     "main": true,
+     "sources": [
+      "https://www.green-world.com.tw/time.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "走枕木步道，山羌和兔子就在旁邊",
+     "main": false,
+     "sources": [
+      "https://www.green-world.com.tw/guide1.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "綠野廣場是一大片草皮，小孩可以跑",
+     "main": false,
+     "sources": [
+      "https://www.green-world.com.tw/guide1.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [],
+     "text": "樓梯和斜坡多，要穿止滑的鞋",
+     "main": false,
+     "sources": [
+      "https://www.green-world.com.tw/ticket.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [
+      "photo",
+      "coffee"
+     ],
+     "text": "坐在天鵝湖邊喝咖啡，看天鵝和雁鴨",
+     "main": false,
+     "sources": [
+      "https://www.green-world.com.tw/guide1.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "百年客家三合院改成餐廳，還留著古灶",
+     "main": false,
+     "sources": [
+      "https://www.green-world.com.tw/food2.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-green-world",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "可愛動物區有固定時段，能體驗餵動物",
+     "main": false,
+     "sources": [
+      "https://www.green-world.com.tw/time.php"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "草泥馬親了爸爸一下，整張臉都是口水。",
    "sources": [
     "https://www.green-world.com.tw/ticket.php",
@@ -3213,7 +8523,75 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "看得到產線的穀物工廠，能自己推石磨做沖泡包，還有好多畫滿牆的房間。",
+   "intro": "馬玉山的穀物觀光工廠，看得到產線，也有畫滿牆的展區",
+   "highlights": [
+    {
+     "id": "place-redbarn",
+     "for": [
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "自己磨穀物，做成沖泡隨身包帶回家",
+     "main": true,
+     "sources": [
+      "https://www.redbarn709.com/environment.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-redbarn",
+     "for": [
+      "rain",
+      "family"
+     ],
+     "text": "3樓看鳳梨酥怎麼做，產線偶爾停工清潔",
+     "main": true,
+     "sources": [
+      "https://www.redbarn709.com/environment.php"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-redbarn",
+     "for": [
+      "photo",
+      "exhibit",
+      "rain"
+     ],
+     "text": "2樓的穀倉樂園展區，有大型噴繪和裝置",
+     "main": false,
+     "sources": [
+      "https://www.redbarn709.com/exhibition.php?id=36949"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-redbarn",
+     "for": [
+      "shopping",
+      "coffee"
+     ],
+     "text": "穀倉咖啡吃喝購物免門票，週一也有開",
+     "main": false,
+     "sources": [
+      "https://www.redbarn709.com/about.php?id=24419"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-redbarn",
+     "for": [
+      "stroller"
+     ],
+     "text": "每層樓都有電梯，咖啡廳門口有坡道",
+     "main": false,
+     "sources": [
+      "https://www.redbarn709.com/environment.php"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "石磨轉了一百圈，爸爸也跟著轉了一百圈。",
    "sources": [
     "https://www.redbarn709.com/about.php?id=24419",
@@ -3259,7 +8637,61 @@
    "hoursNote": "旅客服務中心週一休",
    "parking": "籃球場停車場150格",
    "tags": [],
-   "intro": "百年的紅磚火車隧道，裡面燈光會變色，外面是樹很多的步道。",
+   "intro": "1903年的火車隧道，現在能走進去，燈光會一直變色",
+   "highlights": [
+    {
+     "id": "place-gongweixu-tunnel",
+     "for": [
+      "photo"
+     ],
+     "text": "460公尺長的隧道，走在七彩燈光下",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00394"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gongweixu-tunnel",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "北口是紅磚砌的，上面還有百年前的題字",
+     "main": true,
+     "sources": [
+      "https://www.taiwan.net.tw/m1.aspx?sNo=0001110&id=A12-00394"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gongweixu-tunnel",
+     "for": [
+      "photo",
+      "family"
+     ],
+     "text": "南口停著退役柴電火車頭和平快車廂",
+     "main": false,
+     "sources": [
+      "https://tunnel.work.idv.tw/news_show.php?id=10",
+      "https://news.tvbs.com.tw/life/753491"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-gongweixu-tunnel",
+     "for": [
+      "nature",
+      "family"
+     ],
+     "text": "單車道旁的光蠟樹，夏天看得到獨角仙",
+     "main": false,
+     "sources": [
+      "https://tunnel.work.idv.tw/hot_spot_show.php?id=29"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "隧道裡的燈一直變色，爸爸也跟著變了七個顏色。",
    "sources": [
     "https://tunnel.work.idv.tw/news_show.php?id=59",
@@ -3303,7 +8735,46 @@
    "tags": [
     "雨天可去"
    ],
-   "intro": "新竹公園裡的老房子，裝滿亮晶晶的玻璃作品，看完還能去公園散步。",
+   "intro": "新竹公園裡的老會館，專門展出玻璃藝術作品",
+   "highlights": [
+    {
+     "id": "place-hsinchu-glass",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "看新竹在地師傅做的大小玻璃作品",
+     "main": true,
+     "sources": [
+      "https://roc-taiwan.org/jp_ja/album/17/photo/23634.html"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hsinchu-glass",
+     "for": [
+      "oldStreet"
+     ],
+     "text": "1936年的老會館，外牆貼著直紋磚",
+     "main": true,
+     "sources": [
+      "https://roc-taiwan.org/jp_ja/album/17/photo/23634.html"
+     ],
+     "checked": "2026-12-29"
+    },
+    {
+     "id": "place-hsinchu-glass",
+     "for": [
+      "family"
+     ],
+     "text": "公園裡還有動物園，可以排同一天",
+     "main": false,
+     "sources": [
+      "https://roc-taiwan.org/jp_ja/album/17/photo/23634.html"
+     ],
+     "checked": "2026-12-29"
+    }
+   ],
    "tripLine": "爸爸忙著看玻璃魚，沒發現尾巴頂到花瓶了。",
    "sources": [
     "https://culture.hccg.gov.tw/ch/home.jsp?id=164&parentpath=0,145,146",
