@@ -90,6 +90,36 @@
     "tv-ad-hedgehog-3.jpg"
    ],
    "revision": 1
+  },
+  {
+   "id": "penguin",
+   "lines": [
+    "怕冷？穿這件。",
+    "零下二十度也不怕。",
+    "我自己是沒在穿。"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-penguin-1.jpg",
+    "tv-ad-penguin-2.jpg",
+    "tv-ad-penguin-3.jpg"
+   ],
+   "revision": 1
+  },
+  {
+   "id": "kangaroo",
+   "lines": [
+    "包包不夠裝？",
+    "容量超大，什麼都能裝。",
+    "不好意思，這位不賣。"
+   ],
+   "ink": "brown",
+   "pictures": [
+    "tv-ad-kangaroo-1.jpg",
+    "tv-ad-kangaroo-2.jpg",
+    "tv-ad-kangaroo-3.jpg"
+   ],
+   "revision": 1
   }
  ]
 }
