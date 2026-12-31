@@ -823,10 +823,10 @@
    ],
    "checked": "2026-12-30",
    "updated": "2026-12-24",
-   "tripLine": "爸爸的花瓶站到一半，自己彎腰了。",
+   "tripLine": "爸爸做的花瓶歪了，妹妹也跟著歪。",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 2,
      "rabbit": 2,
@@ -1147,7 +1147,7 @@
    "tripLine": "站在一張畫前面想了很久，結論是：很大張。",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 1,
      "rabbit": 1,
@@ -1911,10 +1911,10 @@
     "https://www.bnext.com.tw/article/92882/eslite-zhongshan-mrt-station-store-2027"
    ],
    "checked": "2026-12-30",
-   "tripLine": "爸爸看得好認真，書是反的。",
+   "tripLine": "還以為爸爸很認真，才發現他書根本拿反了",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 2,
      "rabbit": 2,
@@ -2186,7 +2186,7 @@
    "tripLine": "草地剛好，太陽剛好，躺下去就不想起來。",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 2,
      "rabbit": 2,
@@ -2901,7 +2901,8 @@
      "rabbit": 2,
      "cat": 2,
      "dog": 2
-    }
+    },
+    "alone": 2
    }
   },
   {
@@ -3612,7 +3613,8 @@
      "rabbit": 1,
      "cat": 1,
      "dog": 1
-    }
+    },
+    "alone": 2
    }
   },
   {
@@ -7688,7 +7690,7 @@
      "checked": "2026-12-29"
     }
    ],
-   "tripLine": "走過竹橋的時候，水裡也有四個人在走。",
+   "tripLine": "往橋下一看，水裡也有四個人。",
    "sources": [
     "https://www.exfo.ntu.edu.tw/xitou/page.php?id=16",
     "https://www.exfo.ntu.edu.tw/xitou/page.php?id=5",
@@ -7697,7 +7699,7 @@
    "checked": "2026-12-30",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 2,
      "rabbit": 2,
@@ -8279,7 +8281,7 @@
      "checked": "2026-12-29"
     }
    ],
-   "tripLine": "船伕說低頭，爸爸低得太認真，下船才抬起來。",
+   "tripLine": "叫爸爸低頭他沒低，就掛在樹上了。",
    "sources": [
     "https://www.taiwan.net.tw/m1.aspx?sNo=0001119&id=A12-00487",
     "https://www.4grass.com/page.asp?orcaid={303DC2B3-C13A-4185-9871-6D98870888A4}",
@@ -8289,7 +8291,7 @@
    "updated": "2026-08-25",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 1,
      "rabbit": 1,
