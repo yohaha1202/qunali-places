@@ -10004,6 +10004,660 @@
      "dog": 1
     }
    }
+  },
+  {
+   "id": "brunch-oops-zhenxing",
+   "name": "歐浮找餐 振興總店",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "新竹市",
+   "district": "東區",
+   "road": "振興路83號",
+   "lat": 24.794923,
+   "lon": 120.961299,
+   "hours": {
+    "mon": "06:30-15:00",
+    "tue": "06:30-15:00",
+    "wed": "06:30-15:00",
+    "thu": "06:30-15:00",
+    "fri": "06:30-15:00",
+    "sat": "06:30-15:00",
+    "sun": "06:30-15:00"
+   },
+   "hoursNote": "每天開",
+   "tags": [],
+   "intro": "新竹在地的早午餐店，早上六點半就開，選擇很多",
+   "highlights": [
+    {
+     "id": "brunch-oops-zhenxing",
+     "for": [
+      "brunch"
+     ],
+     "text": "蛋餅、漢堡、咖哩飯、義大利麵都有",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/357042"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "brunch-oops-zhenxing",
+     "for": [
+      "brunch"
+     ],
+     "text": "酥皮千層蛋餅是很多人點的一道",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/357042"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "brunch-oops-zhenxing",
+     "for": [
+      "brunch"
+     ],
+     "text": "漢堡有黑糖口味，吃得到淡淡甜味",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/357042"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "brunch-oops-zhenxing",
+     "for": [
+      "brunch"
+     ],
+     "text": "店裡明亮舒服，不趕時間可以慢慢吃",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/357042"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "brunch-oops-zhenxing",
+     "for": [
+      "brunch",
+      "family"
+     ],
+     "text": "早上六點半就開，早起也吃得到",
+     "main": false,
+     "sources": [
+      "https://www.oopsfoody.com/"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.oopsfoody.com/",
+    "https://supertaste.tvbs.com.tw/food/357042"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-06-20",
+   "tripLine": "媽媽還沒睡醒，吸管就戳到臉了。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "cafe-222-beinan",
+   "name": "222 CAFÉ",
+   "category": "cafe",
+   "interests": [
+    "coffee",
+    "brunch"
+   ],
+   "city": "臺東縣",
+   "district": "卑南鄉",
+   "road": "賓朗路222號",
+   "lat": 22.7977114,
+   "lon": 121.1002889,
+   "hours": {
+    "mon": "10:00-18:00",
+    "tue": "closed",
+    "wed": "10:00-18:00",
+    "thu": "10:00-18:00",
+    "fri": "10:00-18:00",
+    "sat": "10:00-18:00",
+    "sun": "10:00-18:00"
+   },
+   "hoursNote": "週二休；早午餐到14:00，假日限2小時",
+   "parking": "店家停車場",
+   "tags": [],
+   "intro": "綠色隧道旁的木屋咖啡店，窗外一整排落羽松",
+   "highlights": [
+    {
+     "id": "cafe-222-beinan",
+     "for": [
+      "coffee",
+      "photo"
+     ],
+     "text": "窗外一整排落羽松，坐著就看得到",
+     "main": true,
+     "sources": [
+      "https://tw.trip.com/blog/taitung-cafe/",
+      "https://www.travelerluxe.com/article/desc/260012582"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-222-beinan",
+     "for": [
+      "coffee"
+     ],
+     "text": "肉桂捲裡有核桃，是招牌點心",
+     "main": true,
+     "sources": [
+      "https://tw.trip.com/blog/taitung-cafe/",
+      "https://nowhot01.com/222-cafe/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-222-beinan",
+     "for": [
+      "nature",
+      "photo"
+     ],
+     "text": "園區裡有落羽松步道，可以走一走",
+     "main": true,
+     "sources": [
+      "https://www.travelerluxe.com/article/desc/260012582"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-222-beinan",
+     "for": [
+      "brunch"
+     ],
+     "text": "早午餐賣到下午兩點，也有義大利麵",
+     "main": false,
+     "sources": [
+      "https://tw.trip.com/blog/taitung-cafe/",
+      "https://nowhot01.com/222-cafe/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-222-beinan",
+     "for": [
+      "rain",
+      "coffee"
+     ],
+     "text": "屋頂很高，座位寬，下雨天也好坐",
+     "main": false,
+     "sources": [
+      "https://www.travelerluxe.com/article/desc/260012582"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://tw.trip.com/blog/taitung-cafe/",
+    "https://www.travelerluxe.com/article/desc/260012582",
+    "https://nowhot01.com/222-cafe/"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-12-02",
+   "tripLine": "哥哥只想吃中間，就把外圈全拆了。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "cafe-guangfu-sugar",
+   "name": "花蓮觀光糖廠",
+   "category": "cafe",
+   "interests": [
+    "park"
+   ],
+   "city": "花蓮縣",
+   "district": "光復鄉",
+   "road": "糖廠街19號",
+   "lat": 23.6574343,
+   "lon": 121.4210106,
+   "hours": {
+    "mon": "08:00-19:00",
+    "tue": "08:00-19:00",
+    "wed": "08:00-19:00",
+    "thu": "08:00-19:00",
+    "fri": "08:00-19:00",
+    "sat": "08:00-20:00",
+    "sun": "08:00-20:00"
+   },
+   "hoursNote": "每天開；這是冰品部的時間，暑假會開更晚",
+   "parking": "園區免費停車場",
+   "price": "免費入園；冰品約15到55元",
+   "tags": [
+    "免費"
+   ],
+   "intro": "老糖廠改成的園區，大家都來吃冰、餵魚、看老房子",
+   "highlights": [
+    {
+     "id": "cafe-guangfu-sugar",
+     "for": [
+      "family"
+     ],
+     "text": "冰的口味超過三十種，付完錢拿票去領",
+     "main": true,
+     "sources": [
+      "https://sekainomys.com/hualien-tourism-sugar-factory-guangfu/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-guangfu-sugar",
+     "for": [
+      "family",
+      "nature"
+     ],
+     "text": "池塘邊有飼料機，錦鯉會整群游過來",
+     "main": true,
+     "sources": [
+      "https://sekainomys.com/hualien-tourism-sugar-factory-guangfu/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-guangfu-sugar",
+     "for": [
+      "family"
+     ],
+     "text": "紅豆鮮奶冰最多人點，上面一大匙紅豆",
+     "main": true,
+     "sources": [
+      "https://sekainomys.com/hualien-tourism-sugar-factory-guangfu/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-guangfu-sugar",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "留著日本時代的木造宿舍，可以散步",
+     "main": false,
+     "sources": [
+      "https://sekainomys.com/hualien-tourism-sugar-factory-guangfu/",
+      "https://www.hltravel.com.tw/guangfu-sugar-factory.html"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "cafe-guangfu-sugar",
+     "for": [
+      "family"
+     ],
+     "text": "月明冰加了蛋黃，吃起來特別滑",
+     "main": false,
+     "sources": [
+      "https://sekainomys.com/hualien-tourism-sugar-factory-guangfu/"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.taisugar.com.tw/chinese/Attractions_detail.aspx?n=10048&s=160&p=98",
+    "https://sekainomys.com/hualien-tourism-sugar-factory-guangfu/",
+    "https://www.hltravel.com.tw/guangfu-sugar-factory.html"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-12-30",
+   "tripLine": "哥哥倒太快，飼料一下就沒了。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "night-liuhe",
+   "name": "六合夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "高雄市",
+   "district": "新興區",
+   "road": "六合二路",
+   "lat": 22.632315,
+   "lon": 120.2998114,
+   "hours": {
+    "mon": "17:00-02:00",
+    "tue": "17:00-02:00",
+    "wed": "17:00-02:00",
+    "thu": "17:00-02:00",
+    "fri": "17:00-02:00",
+    "sat": "17:00-02:00",
+    "sun": "17:00-02:00"
+   },
+   "hoursNote": "每天開；各攤公休不一",
+   "mrt": "美麗島站 11 號出口",
+   "walkFromMRT": 5,
+   "parking": "中山橫路、中正自立停車場",
+   "tags": [],
+   "intro": "高雄最老牌的觀光夜市，走出美麗島站就快到了",
+   "highlights": [
+    {
+     "id": "night-liuhe",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "鄭老牌木瓜牛奶一杯60元，離入口不遠",
+     "main": true,
+     "sources": [
+      "https://www.tripool.app/articles/liuhe-night-market-travel-guide"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-liuhe",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "光頭老闆在大鐵板上炒飯，先抽號碼牌",
+     "main": true,
+     "sources": [
+      "https://www.tripool.app/articles/liuhe-night-market-travel-guide",
+      "https://www.hk01.com/article/60399435"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-liuhe",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "海鮮攤多，有海產粥和鱔魚意麵",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/350796"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-liuhe",
+     "for": [],
+     "text": "晚上整條路不走車，走到底約350公尺",
+     "main": false,
+     "sources": [
+      "https://www.krtc.com.tw/Information/travel_more?id=5df63f6fd63348faab6c2237574ca231",
+      "https://supertaste.tvbs.com.tw/food/350796"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-liuhe",
+     "for": [],
+     "text": "各攤公休不同，想吃哪一攤先查再去",
+     "main": false,
+     "sources": [
+      "https://www.hk01.com/article/60399435",
+      "https://www.tripool.app/articles/liuhe-night-market-travel-guide"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://www.hk01.com/article/60399435",
+    "https://www.tripool.app/articles/liuhe-night-market-travel-guide",
+    "https://www.krtc.com.tw/Information/travel_more?id=5df63f6fd63348faab6c2237574ca231",
+    "https://supertaste.tvbs.com.tw/food/350796"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-10-20",
+   "tripLine": "哥哥一口氣喝完木瓜牛奶，還想再來一杯。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "place-taiwan-glass-gallery",
+   "name": "台灣玻璃館",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "彰化縣",
+   "district": "鹿港鎮",
+   "road": "鹿工南四路30號",
+   "lat": 24.06846,
+   "lon": 120.394777,
+   "hours": {
+    "mon": "08:00-17:30",
+    "tue": "08:00-17:30",
+    "wed": "08:00-17:00",
+    "thu": "08:00-17:00",
+    "fri": "08:00-17:30",
+    "sat": "08:00-18:00",
+    "sun": "08:00-18:00"
+   },
+   "hoursNote": "這是11到3月的時間；4到10月會晚半小時關",
+   "parking": "有停車場",
+   "price": "免費入館；黃金隧道另外收費",
+   "tags": [
+    "免費",
+    "雨天可去"
+   ],
+   "intro": "免費看玻璃作品，還有會讓人迷路的鏡子隧道",
+   "highlights": [
+    {
+     "id": "place-taiwan-glass-gallery",
+     "for": [
+      "family",
+      "photo"
+     ],
+     "text": "黃金隧道四面都是鏡子，很容易走錯路",
+     "main": true,
+     "sources": [
+      "https://gofunit.com/%E5%8F%B0%E7%81%A3%E7%8E%BB%E7%92%83%E9%A4%A8_%E7%8E%BB%E7%92%83%E5%AA%BD%E7%A5%96%E5%BB%9F/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-taiwan-glass-gallery",
+     "for": [
+      "photo"
+     ],
+     "text": "旁邊有一座用玻璃蓋的媽祖廟",
+     "main": true,
+     "sources": [
+      "https://www.timingjump.com.tw/",
+      "https://gofunit.com/%E5%8F%B0%E7%81%A3%E7%8E%BB%E7%92%83%E9%A4%A8_%E7%8E%BB%E7%92%83%E5%AA%BD%E7%A5%96%E5%BB%9F/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-taiwan-glass-gallery",
+     "for": [
+      "handsOn"
+     ],
+     "text": "假日可以現場報名吹玻璃，先預約更好",
+     "main": true,
+     "sources": [
+      "https://www.timingjump.com.tw/opening-attention"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-taiwan-glass-gallery",
+     "for": [
+      "family"
+     ],
+     "text": "進隧道要穿館方的止滑拖鞋",
+     "main": false,
+     "sources": [
+      "https://www.timingjump.com.tw/opening-attention"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-taiwan-glass-gallery",
+     "for": [
+      "nightView"
+     ],
+     "text": "媽祖廟晚上會點燈，亮到九點",
+     "main": false,
+     "sources": [
+      "https://www.timingjump.com.tw/opening-attention"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.timingjump.com.tw/opening-attention",
+    "https://www.timingjump.com.tw/",
+    "https://gofunit.com/%E5%8F%B0%E7%81%A3%E7%8E%BB%E7%92%83%E9%A4%A8_%E7%8E%BB%E7%92%83%E5%AA%BD%E7%A5%96%E5%BB%9F/"
+   ],
+   "checked": "2026-12-31",
+   "tripLine": "爸爸往前走，就撞到玻璃了。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "place-xpark",
+   "name": "Xpark",
+   "category": "rainy",
+   "interests": [
+    "exhibit",
+    "nature"
+   ],
+   "city": "桃園市",
+   "district": "中壢區",
+   "road": "春德路105號",
+   "lat": 25.017191,
+   "lon": 121.214072,
+   "hours": {
+    "mon": "10:00-18:00",
+    "tue": "10:00-18:00",
+    "wed": "10:00-18:00",
+    "thu": "10:00-18:00",
+    "fri": "10:00-18:00",
+    "sat": "10:00-20:00",
+    "sun": "10:00-18:00"
+   },
+   "hoursNote": "關門前1小時停止入場；連假和暑假會延長",
+   "mrt": "高鐵桃園站",
+   "walkFromMRT": 8,
+   "parking": "桃園置地廣場停車場，每小時60元",
+   "price": "全票600、學生430、4到11歲270元",
+   "tags": [
+    "雨天可去"
+   ],
+   "intro": "高鐵站旁邊的水族館，看企鵝、海豹和水母",
+   "highlights": [
+    {
+     "id": "place-xpark",
+     "for": [
+      "family"
+     ],
+     "text": "海豹從頭頂游過去，小小孩也看得到",
+     "main": true,
+     "sources": [
+      "https://vivianexplore.tw/xpark-taiwan/",
+      "https://supertaste.tvbs.com.tw/travel/355916"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xpark",
+     "for": [
+      "photo"
+     ],
+     "text": "水母區燈光會變色，地板像鏡子",
+     "main": true,
+     "sources": [
+      "https://vivianexplore.tw/xpark-taiwan/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xpark",
+     "for": [
+      "family",
+      "coffee"
+     ],
+     "text": "咖啡廳裡有企鵝走的空橋和水管",
+     "main": true,
+     "sources": [
+      "https://vivianexplore.tw/xpark-taiwan/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xpark",
+     "for": [
+      "family"
+     ],
+     "text": "一張成人票可以折抵2小時停車",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/355916",
+      "https://vivianexplore.tw/xpark-taiwan/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xpark",
+     "for": [
+      "family"
+     ],
+     "text": "未滿4歲有大人陪，不用買票",
+     "main": false,
+     "sources": [
+      "https://www.xpark.com.tw/ticket"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.xpark.com.tw/",
+    "https://www.xpark.com.tw/ticket",
+    "https://supertaste.tvbs.com.tw/travel/355916",
+    "https://vivianexplore.tw/xpark-taiwan/"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-06-24",
+   "tripLine": "哥哥抬頭看海豹，看到一屁股坐在地上。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
   }
  ],
  "removed": []
