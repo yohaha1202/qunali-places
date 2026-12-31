@@ -2302,12 +2302,12 @@
    "updated": "2026-05-22",
    "tripLine": "爸爸拍了好多張，就是沒辦法把 101 拍完整。",
    "pictures": {
-    "alone": 2,
+    "alone": 3,
     "friends": {
-     "bear": 1,
-     "rabbit": 1,
-     "cat": 1,
-     "dog": 1
+     "bear": 2,
+     "rabbit": 2,
+     "cat": 2,
+     "dog": 2
     }
    }
   },
@@ -3407,15 +3407,16 @@
    ],
    "checked": "2026-12-30",
    "updated": "2024-05-31",
-   "tripLine": "路不長，爸爸的釦子先飛出去了。",
+   "tripLine": "最小的妹妹，吃了最多碗。",
    "pictures": {
     "together": 2,
     "friends": {
-     "bear": 1,
-     "rabbit": 1,
-     "cat": 1,
-     "dog": 1
-    }
+     "bear": 2,
+     "rabbit": 2,
+     "cat": 2,
+     "dog": 2
+    },
+    "alone": 2
    }
   },
   {
@@ -9365,6 +9366,86 @@
    "checked": "2026-12-30",
    "updated": "2026-06-30",
    "tripLine": "說好只咬一口，整根剩一小截。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "cafe-lily-fruit",
+   "name": "莉莉水果店",
+   "category": "cafe",
+   "interests": [
+    "coffee"
+   ],
+   "city": "臺南市",
+   "district": "中西區",
+   "road": "府前路一段199號",
+   "lat": 22.9890421,
+   "lon": 120.204062,
+   "hours": {
+    "mon": "11:00-22:00",
+    "tue": "11:00-22:00",
+    "wed": "closed",
+    "thu": "11:00-22:00",
+    "fri": "11:00-22:00",
+    "sat": "11:00-22:00",
+    "sun": "11:00-22:00"
+   },
+   "tags": [],
+   "intro": "1947年開到現在的水果店，賣切盤、果汁和刨冰",
+   "highlights": [
+    {
+     "id": "cafe-lily-fruit",
+     "for": [
+      "coffee"
+     ],
+     "text": "番茄切盤沾特製醬，是店裡招牌",
+     "main": true,
+     "sources": [
+      "https://travel.yam.com/article/138959",
+      "https://udn.com/news/story/7270/9126401"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "cafe-lily-fruit",
+     "for": [
+      "coffee"
+     ],
+     "text": "刨冰有水果、蜜豆、紅豆花生牛奶口味",
+     "main": true,
+     "sources": [
+      "https://udn.com/news/story/7270/9126401"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "cafe-lily-fruit",
+     "for": [
+      "coffee"
+     ],
+     "text": "水果看季節，去的時候有什麼吃什麼",
+     "main": false,
+     "sources": [
+      "https://travel.yam.com/article/138959"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://www.lilyfruit.com.tw/lili_about.php",
+    "https://travel.yam.com/article/138959",
+    "https://wanderlog.com/place/details/3531709/lily-fruit",
+    "https://udn.com/news/story/7270/9126401"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2025-11-28",
+   "tripLine": "才喝一口檸檬汁，媽媽就被酸到睜不開眼。",
    "pictures": {
     "friends": {
      "bear": 1,
