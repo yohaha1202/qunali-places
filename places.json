@@ -2051,9 +2051,10 @@
     "https://www.songshanculturalpark.org/service/qa"
    ],
    "checked": "2026-12-30",
-   "tripLine": "在長廊走過來又走過去，假裝在拍電影。",
+   "tripLine": "假裝在拍電影，媽媽演得最認真。",
    "pictures": {
     "together": 2,
+    "alone": 2,
     "friends": {
      "bear": 2,
      "rabbit": 2,
@@ -7598,7 +7599,7 @@
    "updated": "2025-02-08",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 1,
      "rabbit": 1,
