@@ -617,10 +617,10 @@
     "together": 2,
     "alone": 3,
     "friends": {
-     "bear": 1,
-     "rabbit": 1,
-     "cat": 1,
-     "dog": 1
+     "bear": 2,
+     "rabbit": 2,
+     "cat": 2,
+     "dog": 2
     }
    }
   },
