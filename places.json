@@ -9454,6 +9454,555 @@
      "dog": 1
     }
    }
+  },
+  {
+   "id": "brunch-laojiang-nantai",
+   "name": "老江紅茶牛奶",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "高雄市",
+   "district": "新興區",
+   "road": "南台路51號",
+   "lat": 22.6311393,
+   "lon": 120.3002231,
+   "hours": {
+    "mon": "00:00-24:00",
+    "tue": "00:00-24:00",
+    "wed": "00:00-24:00",
+    "thu": "00:00-24:00",
+    "fri": "00:00-24:00",
+    "sat": "00:00-24:00",
+    "sun": "00:00-24:00"
+   },
+   "hoursNote": "24小時；蛋餅等熱食有供應時段",
+   "mrt": "美麗島站",
+   "price": "火腿蛋吐司57元、紅茶牛奶57元",
+   "tags": [],
+   "intro": "1953年開到現在，隨時都能吃到吐司配紅茶牛奶",
+   "highlights": [
+    {
+     "id": "brunch-laojiang-nantai",
+     "for": [
+      "brunch"
+     ],
+     "text": "火腿煎蛋吐司夾半熟蛋，紅茶牛奶必點",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20261216food004",
+      "https://udn.com/news/story/7327/9294686"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-laojiang-nantai",
+     "for": [
+      "brunch"
+     ],
+     "text": "蛋餅有起司口味，太晚去就沒有了",
+     "main": true,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20261216food004"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-laojiang-nantai",
+     "for": [
+      "brunch"
+     ],
+     "text": "想吃剛出爐的蔥麵包，下午3點前到",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20261216food004"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-laojiang-nantai",
+     "for": [],
+     "text": "不能訂位，早上人多要現場排",
+     "main": false,
+     "sources": [
+      "https://www.mirrormedia.mg/story/20261216food004"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://www.mirrormedia.mg/story/20261216food004",
+    "https://travel.yam.com/place/16718",
+    "https://supertaste.tvbs.com.tw/food/333249",
+    "https://udn.com/news/story/7327/9294686"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-12-19",
+   "tripLine": "哥哥先喝完，一直看妹妹那杯。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "night-dongdamen",
+   "name": "東大門夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket"
+   ],
+   "city": "花蓮縣",
+   "district": "花蓮市",
+   "road": "中山路50號",
+   "lat": 23.972542,
+   "lon": 121.611311,
+   "hours": {
+    "mon": "18:00-24:00",
+    "tue": "18:00-24:00",
+    "wed": "18:00-24:00",
+    "thu": "18:00-24:00",
+    "fri": "18:00-24:00",
+    "sat": "18:00-24:00",
+    "sun": "18:00-24:00"
+   },
+   "hoursNote": "每天開；有的攤17:00就擺，各攤公休不同",
+   "parking": "重慶路東大門停車場；路邊格半小時10元",
+   "tags": [
+    "推車友善"
+   ],
+   "intro": "花蓮最大的夜市，走道寬，吃的玩的一次逛完",
+   "highlights": [
+    {
+     "id": "night-dongdamen",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "原住民一條街吃得到竹筒飯和馬告料理",
+     "main": true,
+     "sources": [
+      "https://atsunny.tw/dongdamen-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-dongdamen",
+     "for": [
+      "nightMarket",
+      "family"
+     ],
+     "text": "想套圈圈、撈魚、射氣球，去福町那區",
+     "main": true,
+     "sources": [
+      "https://atsunny.tw/dongdamen-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-dongdamen",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "炭烤玉米秤重算錢，點之前先問總價",
+     "main": true,
+     "sources": [
+      "https://atsunny.tw/dongdamen-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-dongdamen",
+     "for": [
+      "family",
+      "park"
+     ],
+     "text": "旁邊的共融公園不用錢，有八種遊具",
+     "main": false,
+     "sources": [
+      "https://atsunny.tw/dongdamen-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-dongdamen",
+     "for": [
+      "stroller"
+     ],
+     "text": "走道很寬，兩台推車並排也走得過",
+     "main": false,
+     "sources": [
+      "https://atsunny.tw/dongdamen-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.linego.me/news/6851",
+    "https://atsunny.tw/dongdamen-night-market-guide/",
+    "https://bobbytravel.tw/dongdamen-night-market/",
+    "https://supertaste.tvbs.com.tw/hot/359898"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-12-21",
+   "tripLine": "哥哥射了三輪，氣球一顆都沒破。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "night-wenhua-chiayi",
+   "name": "文化路夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket",
+    "shopping"
+   ],
+   "city": "嘉義市",
+   "district": "東區",
+   "road": "文化路",
+   "lat": 23.478558,
+   "lon": 120.449874,
+   "hours": {
+    "mon": "16:00-23:00",
+    "tue": "16:00-23:00",
+    "wed": "16:00-23:00",
+    "thu": "16:00-23:00",
+    "fri": "16:00-23:00",
+    "sat": "16:00-23:00",
+    "sun": "16:00-23:00"
+   },
+   "hoursNote": "每天開；平日19:00、假日18:00後封街",
+   "parking": "西市場停車場（忠義街、國華街入口）",
+   "tags": [],
+   "intro": "嘉義市中心的夜市，雞肉飯有名，晚上封街好走",
+   "highlights": [
+    {
+     "id": "night-wenhua-chiayi",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "郭家雞肉飯就在街上，常常要排隊",
+     "main": true,
+     "sources": [
+      "https://atsunny.tw/chiayi-wenhua-road-night-market-guide/",
+      "https://www.adamstartliving.com/post/chiayi-wenhua-night-market"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-wenhua-chiayi",
+     "for": [
+      "nightMarket",
+      "family"
+     ],
+     "text": "晚上封街，可以慢慢走在馬路中間",
+     "main": true,
+     "sources": [
+      "https://atsunny.tw/chiayi-wenhua-road-night-market-guide/",
+      "https://www.cna.com.tw/postwrite/chi/414449"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-wenhua-chiayi",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "現烤魷魚攤，邊走邊吃剛剛好",
+     "main": true,
+     "sources": [
+      "https://www.adamstartliving.com/post/chiayi-wenhua-night-market"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-wenhua-chiayi",
+     "for": [
+      "family"
+     ],
+     "text": "中央廣場有小孩可以玩的攀岩",
+     "main": false,
+     "sources": [
+      "https://atsunny.tw/chiayi-wenhua-road-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "night-wenhua-chiayi",
+     "for": [
+      "shopping"
+     ],
+     "text": "衣服、鞋子店白天就開到晚上",
+     "main": false,
+     "sources": [
+      "https://atsunny.tw/chiayi-wenhua-road-night-market-guide/"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://atsunny.tw/chiayi-wenhua-road-night-market-guide/",
+    "https://www.adamstartliving.com/post/chiayi-wenhua-night-market",
+    "https://www.cna.com.tw/postwrite/chi/414449"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-08-17",
+   "tripLine": "三個人都吃光了，一起看著媽媽那碗。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "place-taichung-cpark-center",
+   "name": "中央公園遊客中心",
+   "category": "family",
+   "interests": [
+    "exhibit",
+    "handsOn"
+   ],
+   "city": "臺中市",
+   "district": "西屯區",
+   "road": "中科路2966號",
+   "lat": 24.1793666,
+   "lon": 120.6560414,
+   "hours": {
+    "mon": "09:00-17:00",
+    "tue": "09:00-17:00",
+    "wed": "09:00-17:00",
+    "thu": "09:00-17:00",
+    "fri": "09:00-17:00",
+    "sat": "09:00-17:00",
+    "sun": "09:00-17:00"
+   },
+   "hoursNote": "每天開；春節休館另公告，颱風天不開",
+   "mrt": "文華高中站",
+   "walkFromMRT": 15,
+   "parking": "中央公園地下停車場",
+   "price": "免費",
+   "tags": [
+    "免費",
+    "雨天可去"
+   ],
+   "intro": "裡面像機場，能走進飛機、坐上機長的位子",
+   "highlights": [
+    {
+     "id": "place-taichung-cpark-center",
+     "for": [
+      "exhibit",
+      "handsOn",
+      "rain",
+      "family"
+     ],
+     "text": "走進737機艙，坐機長位子摸操作桿",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/kids/353052",
+      "https://cpark.taichung.gov.tw/main_site/main.php?main_id=678&event_id=1"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "place-taichung-cpark-center",
+     "for": [
+      "free"
+     ],
+     "text": "不用門票，直接走進去就能玩",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/kids/353052",
+      "https://bunnyann.tw/aircraft-museum/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "place-taichung-cpark-center",
+     "for": [
+      "exhibit",
+      "rain"
+     ],
+     "text": "沉浸影片每天10點開始，一次25人",
+     "main": true,
+     "sources": [
+      "https://cpark.taichung.gov.tw/main_site/main.php?main_id=678&event_id=1"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "place-taichung-cpark-center",
+     "for": [
+      "photo"
+     ],
+     "text": "樓梯口有企鵝和北極熊的立體畫可以合照",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/kids/353052"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "place-taichung-cpark-center",
+     "for": [],
+     "text": "館內不能吃東西，寵物也不能進去",
+     "main": false,
+     "sources": [
+      "https://cpark.taichung.gov.tw/main_site/main.php?main_id=678&event_id=1"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "place-taichung-cpark-center",
+     "for": [
+      "park",
+      "family"
+     ],
+     "text": "外面還有戶外遊戲場，逛完再去跑跳",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/kids/353052"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://cpark.taichung.gov.tw/main_site/main.php?main_id=678&event_id=1",
+    "https://cpark.taichung.gov.tw/main/757",
+    "https://supertaste.tvbs.com.tw/kids/353052",
+    "https://bunnyann.tw/aircraft-museum/"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-07-05",
+   "tripLine": "說好換妹妹開，爸爸就是不下來。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "place-xinglong-towel",
+   "name": "興隆毛巾觀光工廠",
+   "category": "rainy",
+   "interests": [
+    "handsOn",
+    "shopping"
+   ],
+   "city": "雲林縣",
+   "district": "虎尾鎮",
+   "road": "埒內里84-1號",
+   "lat": 23.725563,
+   "lon": 120.443499,
+   "hours": {
+    "mon": "08:00-18:00",
+    "tue": "08:00-18:00",
+    "wed": "08:00-18:00",
+    "thu": "08:00-18:00",
+    "fri": "08:00-18:00",
+    "sat": "08:00-18:00",
+    "sun": "08:00-18:00"
+   },
+   "hoursNote": "每天開；NG毛巾販賣部只有假日9:00到16:00",
+   "price": "免費參觀；毛巾DIY每份160元起",
+   "tags": [
+    "免費",
+    "雨天可去"
+   ],
+   "intro": "把毛巾做成蛋糕和小動物的工廠，可以自己動手做",
+   "highlights": [
+    {
+     "id": "place-xinglong-towel",
+     "for": [
+      "shopping",
+      "photo"
+     ],
+     "text": "毛巾捲成蛋糕的樣子，擺滿一整櫃",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/358105"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xinglong-towel",
+     "for": [
+      "handsOn",
+      "family"
+     ],
+     "text": "自己動手做小狗、兔子造型的毛巾",
+     "main": true,
+     "sources": [
+      "https://www.sltowel.com.tw/news1_mobil.php?id=89"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xinglong-towel",
+     "for": [
+      "exhibit"
+     ],
+     "text": "隔著大玻璃看毛巾怎麼做出來",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/358105"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xinglong-towel",
+     "for": [
+      "handsOn"
+     ],
+     "text": "假日的DIY不用預約，平日要先打電話",
+     "main": false,
+     "sources": [
+      "https://www.sltowel.com.tw/news1_mobil.php?id=69"
+     ],
+     "checked": "2026-12-31"
+    },
+    {
+     "id": "place-xinglong-towel",
+     "for": [
+      "shopping"
+     ],
+     "text": "假日有NG毛巾販賣部，下午四點關",
+     "main": false,
+     "sources": [
+      "https://www.sltowel.com.tw/news1_mobil.php?id=69"
+     ],
+     "checked": "2026-12-31"
+    }
+   ],
+   "sources": [
+    "https://www.sltowel.com.tw/news1_mobil.php?id=69",
+    "https://www.sltowel.com.tw/news1_mobil.php?id=89",
+    "https://supertaste.tvbs.com.tw/travel/358105"
+   ],
+   "checked": "2026-12-31",
+   "updated": "2026-07-02",
+   "tripLine": "妹妹差點咬下去，那個蛋糕是毛巾。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
   }
  ],
  "removed": []
