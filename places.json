@@ -9268,6 +9268,109 @@
      "dog": 1
     }
    }
+  },
+  {
+   "id": "night-fengjia",
+   "name": "逢甲夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket",
+    "shopping"
+   ],
+   "city": "臺中市",
+   "district": "西屯區",
+   "road": "文華路",
+   "lat": 24.1773506,
+   "lon": 120.6466003,
+   "hours": {
+    "mon": "17:00-24:00",
+    "tue": "17:00-24:00",
+    "wed": "17:00-24:00",
+    "thu": "17:00-24:00",
+    "fri": "17:00-24:00",
+    "sat": "17:00-24:00",
+    "sun": "17:00-24:00"
+   },
+   "hoursNote": "每天開；多數攤位傍晚才擺",
+   "parking": "福星路立體停車場、星享道停車場",
+   "tags": [],
+   "intro": "逢甲大學旁的大夜市，小吃、衣服和遊戲攤都逛得到",
+   "highlights": [
+    {
+     "id": "night-fengjia",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "大腸包小腸名攤官芝霖，創始店就在這裡",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/351458"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-fengjia",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "明倫蛋餅現煎，先拿號碼牌再等",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/351458"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-fengjia",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "懶人蝦免剝殼，常要排隊約15分鐘",
+     "main": false,
+     "sources": [
+      "https://bunnyann.tw/universitymarket2025/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-fengjia",
+     "for": [
+      "shopping"
+     ],
+     "text": "衣服、手機配件、小東西都有得逛",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/351458"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-fengjia",
+     "for": [],
+     "text": "晚上7點到10點人最多，早點到比較好走",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/351458"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://www.economic.taichung.gov.tw/1008239/post",
+    "https://supertaste.tvbs.com.tw/food/351458",
+    "https://bunnyann.tw/universitymarket2025/"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-06-30",
+   "tripLine": "說好只咬一口，整根剩一小截。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
   }
  ],
  "removed": []
