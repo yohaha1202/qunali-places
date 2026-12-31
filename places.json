@@ -8861,6 +8861,413 @@
      "dog": 2
     }
    }
+  },
+  {
+   "id": "brunch-tianle-park",
+   "name": "田樂 小公園店",
+   "category": "brunch",
+   "interests": [
+    "brunch"
+   ],
+   "city": "臺中市",
+   "district": "西區",
+   "road": "大忠南街82巷36號",
+   "lat": 24.138635,
+   "lon": 120.6561676,
+   "hours": {
+    "mon": "09:00-18:00",
+    "tue": "09:00-18:00",
+    "wed": "09:00-18:00",
+    "thu": "09:00-18:00",
+    "fri": "09:00-18:00",
+    "sat": "09:00-18:00",
+    "sun": "09:00-18:00"
+   },
+   "parking": "特約日月亭土庫、美村停車場",
+   "tags": [],
+   "intro": "老房子改的早午餐店，招牌是鬆餅和手作漢堡",
+   "highlights": [
+    {
+     "id": "brunch-tianle-park",
+     "for": [
+      "brunch"
+     ],
+     "text": "三層鬆餅夾唐揚雞、起司和太陽蛋",
+     "main": true,
+     "sources": [
+      "https://omofood.com/farmwork/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-tianle-park",
+     "for": [
+      "brunch",
+      "family"
+     ],
+     "text": "店家公告有兒童餐，不限用餐時間",
+     "main": true,
+     "sources": [
+      "https://foolish.tw/forfarmburger/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-tianle-park",
+     "for": [
+      "brunch"
+     ],
+     "text": "經典原味鬆餅有三片，附鮮奶油和蜂蜜",
+     "main": false,
+     "sources": [
+      "https://foolish.tw/forfarmburger/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-tianle-park",
+     "for": [],
+     "text": "樓梯比較陡，推車不好上二樓",
+     "main": false,
+     "sources": [
+      "https://foolish.tw/forfarmburger/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-tianle-park",
+     "for": [],
+     "text": "消費滿400元，特約停車場折抵1小時",
+     "main": false,
+     "sources": [
+      "https://foolish.tw/forfarmburger/"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://foolish.tw/forfarmburger/",
+    "https://omofood.com/farmwork/"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-08-13",
+   "tripLine": "鬆餅疊太高，大家都不敢切。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "cafe-miyahara",
+   "name": "宮原眼科",
+   "category": "cafe",
+   "interests": [
+    "coffee",
+    "oldStreet"
+   ],
+   "city": "臺中市",
+   "district": "中區",
+   "road": "中山路20號",
+   "lat": 24.1378509,
+   "lon": 120.6835697,
+   "hours": {
+    "mon": "10:00-21:00",
+    "tue": "10:00-21:00",
+    "wed": "10:00-21:00",
+    "thu": "10:00-21:00",
+    "fri": "10:00-21:00",
+    "sat": "10:00-21:00",
+    "sun": "10:00-21:00"
+   },
+   "parking": "附近有收費停車場",
+   "price": "單球冰淇淋100元起",
+   "tags": [],
+   "intro": "不是看眼睛的，是1927年老診所改的冰淇淋店",
+   "highlights": [
+    {
+     "id": "cafe-miyahara",
+     "for": [
+      "coffee"
+     ],
+     "text": "冰淇淋有六十多種，可以先試吃再選",
+     "main": true,
+     "sources": [
+      "https://www.funliday.com/posts/?p=119833"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "cafe-miyahara",
+     "for": [
+      "coffee"
+     ],
+     "text": "點冰淇淋送配料，鳳梨酥、起司蛋糕自己挑",
+     "main": true,
+     "sources": [
+      "https://www.funliday.com/posts/?p=119833"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "cafe-miyahara",
+     "for": [
+      "oldStreet",
+      "photo"
+     ],
+     "text": "1927年蓋的紅磚診所，裡面是挑高大書櫃",
+     "main": true,
+     "sources": [
+      "https://www.funliday.com/posts/?p=119833"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "cafe-miyahara",
+     "for": [
+      "shopping"
+     ],
+     "text": "同一棟就能買鳳梨酥當伴手禮",
+     "main": false,
+     "sources": [
+      "https://www.funliday.com/posts/?p=119833"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "cafe-miyahara",
+     "for": [],
+     "text": "從臺中車站沿中山路走，大約5分鐘",
+     "main": false,
+     "sources": [
+      "https://bunnyann.tw/taichung-ice-shop/",
+      "https://www.funliday.com/posts/?p=119833"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://www.miyahara.com.tw/",
+    "https://travel.yam.com/place/14000",
+    "https://bunnyann.tw/taichung-ice-shop/",
+    "https://www.funliday.com/posts/?p=119833"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-07-05",
+   "tripLine": "爸爸以為真的要檢查眼睛。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "brunch-komeda-pingshi",
+   "name": "客美多 平實公園店",
+   "category": "brunch",
+   "interests": [
+    "brunch",
+    "coffee"
+   ],
+   "city": "臺南市",
+   "district": "東區",
+   "road": "小東路476號左棟",
+   "lat": 22.9943107,
+   "lon": 120.2363239,
+   "hours": {
+    "mon": "07:30-20:00",
+    "tue": "07:30-20:00",
+    "wed": "07:30-20:00",
+    "thu": "07:30-20:00",
+    "fri": "07:30-20:00",
+    "sat": "07:30-20:00",
+    "sun": "07:30-20:00"
+   },
+   "parking": "平實公園地下停車場",
+   "tags": [],
+   "intro": "公園裡的小木屋咖啡店，早餐和甜點都有",
+   "highlights": [
+    {
+     "id": "brunch-komeda-pingshi",
+     "for": [
+      "brunch"
+     ],
+     "text": "11點以前點杯喝的，就附一份烤吐司",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/350457"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-komeda-pingshi",
+     "for": [
+      "coffee"
+     ],
+     "text": "招牌冰與火：熱丹麥麵包加霜淇淋",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/350457"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-komeda-pingshi",
+     "for": [
+      "photo"
+     ],
+     "text": "店像森林小木屋，裡面有松鼠裝飾",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/350457"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "brunch-komeda-pingshi",
+     "for": [
+      "nature"
+     ],
+     "text": "出門就是平實公園，有大草地和老樹",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/food/350457",
+      "https://travel.yam.com/article/136302"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://www.komeda.com.tw/store",
+    "https://supertaste.tvbs.com.tw/food/351820",
+    "https://supertaste.tvbs.com.tw/food/350457",
+    "https://travel.yam.com/article/136302"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-07-08",
+   "tripLine": "爸爸說他不吃，湯匙拿最大支。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
+  },
+  {
+   "id": "night-dadongdong",
+   "name": "大東東夜市",
+   "category": "night",
+   "interests": [
+    "nightMarket",
+    "shopping"
+   ],
+   "city": "臺南市",
+   "district": "東區",
+   "road": "林森路一段276號",
+   "lat": 22.9824949,
+   "lon": 120.2188806,
+   "hours": {
+    "mon": "18:00-01:00",
+    "tue": "18:00-01:00",
+    "wed": "closed",
+    "thu": "closed",
+    "fri": "18:00-01:00",
+    "sat": "closed",
+    "sun": "closed"
+   },
+   "hoursNote": "只開週一、二、五；其他天休",
+   "parking": "周邊路邊停車，開車難停",
+   "tags": [],
+   "intro": "廣場型的大夜市，吃的、玩的、買的分區擺",
+   "highlights": [
+    {
+     "id": "night-dadongdong",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "一週只開三天：週一、週二、週五",
+     "main": true,
+     "sources": [
+      "https://marketoffice.tainan.gov.tw/News_Content.aspx?n=44674&s=8747664",
+      "https://www.twtainan.net/zh-tw/attractions/detail/6109/"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-dadongdong",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "雞蛋糕攤「和の屋」是2026四星名攤",
+     "main": true,
+     "sources": [
+      "https://marketoffice.tainan.gov.tw/News_Content.aspx?n=44674&s=8747664"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-dadongdong",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "五七蚵仔煎是三星名攤",
+     "main": false,
+     "sources": [
+      "https://marketoffice.tainan.gov.tw/News_Content.aspx?n=44674&s=8747664"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-dadongdong",
+     "for": [
+      "nightMarket"
+     ],
+     "text": "有彈珠台和夾娃娃機的遊戲區",
+     "main": true,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/347668"
+     ],
+     "checked": "2026-12-30"
+    },
+    {
+     "id": "night-dadongdong",
+     "for": [
+      "shopping"
+     ],
+     "text": "另有百貨區，賣衣服和玩具",
+     "main": false,
+     "sources": [
+      "https://supertaste.tvbs.com.tw/travel/347668",
+      "https://www.housefeel.com.tw/article/%E5%A4%A7%E6%9D%B1%E5%A4%9C%E5%B8%82-%E5%A4%A7%E6%9D%B1%E6%9D%B1%E5%A4%9C%E5%B8%82-%E5%8F%B0%E5%8D%97%E5%A4%9C%E5%B8%82-%E5%A4%A7%E5%A4%A7%E6%AD%A6%E8%8A%B1%E5%A4%A7%E6%AD%A6%E8%8A%B1/"
+     ],
+     "checked": "2026-12-30"
+    }
+   ],
+   "sources": [
+    "https://marketoffice.tainan.gov.tw/News_Content.aspx?n=44674&s=8747664",
+    "https://www.twtainan.net/zh-tw/attractions/detail/6109/",
+    "https://supertaste.tvbs.com.tw/travel/347668",
+    "https://www.housefeel.com.tw/article/%E5%A4%A7%E6%9D%B1%E5%A4%9C%E5%B8%82-%E5%A4%A7%E6%9D%B1%E6%9D%B1%E5%A4%9C%E5%B8%82-%E5%8F%B0%E5%8D%97%E5%A4%9C%E5%B8%82-%E5%A4%A7%E5%A4%A7%E6%AD%A6%E8%8A%B1%E5%A4%A7%E6%AD%A6%E8%8A%B1/"
+   ],
+   "checked": "2026-12-30",
+   "updated": "2026-12-28",
+   "tripLine": "爸爸打了一晚彈珠，換到一顆糖。",
+   "pictures": {
+    "friends": {
+     "bear": 1,
+     "rabbit": 1,
+     "cat": 1,
+     "dog": 1
+    }
+   }
   }
  ],
  "removed": []
