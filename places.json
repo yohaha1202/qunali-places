@@ -529,7 +529,8 @@
      "rabbit": 2,
      "cat": 2,
      "dog": 2
-    }
+    },
+    "alone": 2
    }
   },
   {
@@ -3118,12 +3119,12 @@
    "updated": "2020-11-27",
    "tripLine": "風好大，風箏差點把爸爸帶走。",
    "pictures": {
-    "alone": 2,
+    "alone": 3,
     "friends": {
-     "bear": 2,
-     "rabbit": 2,
-     "cat": 2,
-     "dog": 2
+     "bear": 3,
+     "rabbit": 3,
+     "cat": 3,
+     "dog": 3
     }
    }
   },
@@ -5607,10 +5608,10 @@
     "together": 2,
     "alone": 2,
     "friends": {
-     "bear": 1,
-     "rabbit": 1,
-     "cat": 1,
-     "dog": 1
+     "bear": 2,
+     "rabbit": 2,
+     "cat": 2,
+     "dog": 2
     }
    }
   },
@@ -6551,7 +6552,7 @@
      "checked": "2026-12-29"
     }
    ],
-   "tripLine": "妹妹問這張畫在畫什麼，爸爸想了很久，說：星期三。",
+   "tripLine": "妹妹問這張在畫什麼，爸爸想了好久，還是看不懂。",
    "sources": [
     "https://www.ntmofa.gov.tw/cp.aspx?n=1420",
     "https://www.ntmofa.gov.tw/cp.aspx?n=1421",
@@ -6561,7 +6562,7 @@
    "updated": "2024-12-19",
    "pictures": {
     "together": 2,
-    "alone": 2,
+    "alone": 3,
     "friends": {
      "bear": 2,
      "rabbit": 2,
