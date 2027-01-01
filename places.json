@@ -1835,10 +1835,10 @@
    "pictures": {
     "together": 2,
     "friends": {
-     "bear": 3,
-     "rabbit": 3,
-     "cat": 3,
-     "dog": 3
+     "bear": 4,
+     "rabbit": 4,
+     "cat": 4,
+     "dog": 4
     }
    }
   },
@@ -5374,10 +5374,10 @@
     "together": 2,
     "alone": 2,
     "friends": {
-     "bear": 3,
-     "rabbit": 3,
-     "cat": 3,
-     "dog": 3
+     "bear": 4,
+     "rabbit": 4,
+     "cat": 4,
+     "dog": 4
     }
    }
   },
@@ -5609,10 +5609,10 @@
     "together": 2,
     "alone": 2,
     "friends": {
-     "bear": 3,
-     "rabbit": 3,
-     "cat": 3,
-     "dog": 3
+     "bear": 4,
+     "rabbit": 4,
+     "cat": 4,
+     "dog": 4
     }
    }
   },
@@ -6167,10 +6167,10 @@
    "pictures": {
     "together": 2,
     "friends": {
-     "bear": 3,
-     "rabbit": 3,
-     "cat": 3,
-     "dog": 3
+     "bear": 4,
+     "rabbit": 4,
+     "cat": 4,
+     "dog": 4
     }
    }
   },
@@ -7601,10 +7601,10 @@
     "together": 2,
     "alone": 3,
     "friends": {
-     "bear": 2,
-     "rabbit": 2,
-     "cat": 2,
-     "dog": 2
+     "bear": 3,
+     "rabbit": 3,
+     "cat": 3,
+     "dog": 3
     }
    }
   },
